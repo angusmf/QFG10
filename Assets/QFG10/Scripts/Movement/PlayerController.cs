@@ -1,0 +1,55 @@
+using System;
+using UnityEngine;
+
+public class PlayerController : PhysicsObject
+{
+    public float maxSpeed = 4;
+    public float jumpForce = 7;
+
+    private SpriteRenderer spriteRenderer;
+    private Animator animator;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    private void Awake()
+    {
+        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+        animator = GetComponentInChildren<Animator>();
+    }
+
+    protected override void DoUpdate()
+    {
+        SetAnimationProperties();
+        Vector2 move = Vector2.zero;
+
+        move = InputManager.Movement;
+
+        if (InputManager.JumpWasPressed && grounded)
+        {
+            velocity.y = jumpForce;
+        }
+        else if (InputManager.JumpWasReleased)
+        {
+            if (velocity.y > 0) velocity.y = 0.5f;
+        }
+
+        FlipCharacter(move);
+
+        targetVelocity = move * maxSpeed;
+    }
+
+    private void FlipCharacter(Vector2 move)
+    {
+        bool flipSprite = Mathf.Abs(move.x) > .01f && spriteRenderer.flipX ? move.x > 0 : move.x < 0;
+        if (flipSprite)
+            spriteRenderer.flipX = !spriteRenderer.flipX;
+
+
+    }
+
+
+
+    private void SetAnimationProperties()
+    {
+        animator.SetFloat("Speed", Mathf.Abs(velocity.x));
+    }
+}

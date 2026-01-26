@@ -1,0 +1,5188 @@
+fileFormatVersion: 2
+guid: 85b04e114108d654a9bfd9f4f7eb8538
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8726904330242532414
+    second: rocks2_0
+  - first:
+      213: 49461173754034318
+    second: rocks2_1
+  - first:
+      213: 19255745974337637
+    second: rocks2_2
+  - first:
+      213: 6834884809498716385
+    second: rocks2_3
+  - first:
+      213: 6462924504896119951
+    second: rocks2_4
+  - first:
+      213: -3232881874979951454
+    second: rocks2_5
+  - first:
+      213: 472330752190525580
+    second: rocks2_6
+  - first:
+      213: 6900346732598261710
+    second: rocks2_7
+  - first:
+      213: 8346293590516800072
+    second: rocks2_8
+  - first:
+      213: 6620395350305859518
+    second: rocks2_9
+  - first:
+      213: -6191738481348185012
+    second: rocks2_10
+  - first:
+      213: -4089940363143206298
+    second: rocks2_11
+  - first:
+      213: -2843599183597535814
+    second: rocks2_12
+  - first:
+      213: 5755148540938282381
+    second: rocks2_13
+  - first:
+      213: -6149262759653204894
+    second: rocks2_14
+  - first:
+      213: -7598659081150755900
+    second: rocks2_15
+  - first:
+      213: 7164942704965195097
+    second: rocks2_16
+  - first:
+      213: -8380010137313605825
+    second: rocks2_17
+  - first:
+      213: 3542734961465001136
+    second: rocks2_18
+  - first:
+      213: 8240977572772127815
+    second: rocks2_19
+  - first:
+      213: 7145697676907049869
+    second: rocks2_20
+  - first:
+      213: -8746883536044089982
+    second: rocks2_21
+  - first:
+      213: -4981753475270014098
+    second: rocks2_22
+  - first:
+      213: 347765795172151286
+    second: rocks2_23
+  - first:
+      213: 5140892885521688905
+    second: rocks2_24
+  - first:
+      213: 6719184521414651330
+    second: rocks2_25
+  - first:
+      213: -9113279708934442882
+    second: rocks2_26
+  - first:
+      213: 4789714346742034815
+    second: rocks2_27
+  - first:
+      213: 3209177514575361775
+    second: rocks2_28
+  - first:
+      213: 7745419797739743047
+    second: rocks2_29
+  - first:
+      213: -4456728304301857844
+    second: rocks2_30
+  - first:
+      213: -3986896780738587915
+    second: rocks2_31
+  - first:
+      213: -6648189756021455897
+    second: rocks2_32
+  - first:
+      213: 9118977585597192637
+    second: rocks2_33
+  - first:
+      213: -7775209347353384618
+    second: rocks2_34
+  - first:
+      213: 6398168233767820004
+    second: rocks2_35
+  - first:
+      213: -2705597995764985619
+    second: rocks_0
+  - first:
+      213: 8032301891362702160
+    second: rocks_1
+  - first:
+      213: -1916236507332333500
+    second: rocks_2
+  - first:
+      213: -3327394054111465296
+    second: rocks_3
+  - first:
+      213: -4801779533427383079
+    second: rocks_4
+  - first:
+      213: 7298283456765205186
+    second: rocks_5
+  - first:
+      213: 6121542324556834107
+    second: rocks_6
+  - first:
+      213: 7099062288176452497
+    second: rocks_7
+  - first:
+      213: -8333436651470688534
+    second: rocks_8
+  - first:
+      213: -8501297529017742733
+    second: rocks_9
+  - first:
+      213: -5748061094662017199
+    second: rocks_10
+  - first:
+      213: 6353385552450186822
+    second: rocks_11
+  - first:
+      213: 6750611467916827374
+    second: rocks_12
+  - first:
+      213: 281760726442044659
+    second: rocks_13
+  - first:
+      213: 5395025830516228126
+    second: rocks_14
+  - first:
+      213: 1146189245206979319
+    second: rocks_15
+  - first:
+      213: -5877506413909735477
+    second: rocks_16
+  - first:
+      213: 2397543651997770057
+    second: rocks_17
+  - first:
+      213: -6279317893585579963
+    second: rocks_18
+  - first:
+      213: 4633743580835569794
+    second: rocks_19
+  - first:
+      213: 654399432496466302
+    second: rocks_20
+  - first:
+      213: 3184120798885481848
+    second: rocks_21
+  - first:
+      213: 1901294962745628600
+    second: rocks_22
+  - first:
+      213: -4196514101131072696
+    second: rocks_23
+  - first:
+      213: 4684843303557127733
+    second: rocks_24
+  - first:
+      213: -1514167740159850766
+    second: rocks_25
+  - first:
+      213: -2110576210301090644
+    second: rocks_26
+  - first:
+      213: 5394165280109673265
+    second: rocks_27
+  - first:
+      213: -2739157520156667831
+    second: rocks_28
+  - first:
+      213: 2978954164446355653
+    second: rocks_29
+  - first:
+      213: 1907366778859940601
+    second: rocks_30
+  - first:
+      213: 1801306861494899282
+    second: rocks_31
+  - first:
+      213: 6981273598449576002
+    second: rocks_32
+  - first:
+      213: -6578407224070321046
+    second: rocks_33
+  - first:
+      213: 9056807308527481448
+    second: rocks_34
+  - first:
+      213: 7373911083907277864
+    second: rocks_35
+  - first:
+      213: -6041930920594877743
+    second: rocks_36
+  - first:
+      213: -6865166781117211991
+    second: rocks_37
+  - first:
+      213: 673556996757511284
+    second: rocks_38
+  - first:
+      213: -575877521278400394
+    second: rocks_39
+  - first:
+      213: 1658083225304199909
+    second: rocks_40
+  - first:
+      213: 3508955196352692111
+    second: rocks_41
+  - first:
+      213: 165230573434514714
+    second: rocks_42
+  - first:
+      213: 5349615128887457363
+    second: rocks_43
+  - first:
+      213: 5978569993380751965
+    second: rocks_44
+  - first:
+      213: -6217398009576432910
+    second: rocks_45
+  - first:
+      213: -3006320908733258049
+    second: rocks_46
+  - first:
+      213: 2023475590168413849
+    second: rocks_47
+  - first:
+      213: 2161056827019789590
+    second: rocks_48
+  - first:
+      213: 797839656504160734
+    second: rocks_49
+  - first:
+      213: -4920391141241789304
+    second: rocks_50
+  - first:
+      213: 5161782368166981299
+    second: rocks_51
+  - first:
+      213: -6583844975616622881
+    second: rocks_52
+  - first:
+      213: 5994107053507089617
+    second: rocks_53
+  - first:
+      213: 7044314408171723399
+    second: rocks_54
+  - first:
+      213: 7397552779648209645
+    second: rocks_55
+  - first:
+      213: -4153546838475504176
+    second: rocks_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rocks_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1833
+        width: 226
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 101, y: -72.5}
+        - {x: 112, y: -70.5}
+        - {x: 113, y: -69.5}
+        - {x: 113, y: 31.5}
+        - {x: 101, y: 45.5}
+        - {x: 100, y: 60.5}
+        - {x: 86, y: 76.5}
+        - {x: 28, y: 99.5}
+        - {x: -12, y: 106.5}
+        - {x: -20, y: 107.5}
+        - {x: -55, y: 107.5}
+        - {x: -65, y: 101.5}
+        - {x: -94, y: 93.5}
+        - {x: -105, y: 64.5}
+        - {x: -113, y: 35.5}
+        - {x: -113, y: -3.5}
+        - {x: -98, y: -53.5}
+        - {x: -81, y: -87.5}
+        - {x: -46, y: -96.5}
+        - {x: -15, y: -107.5}
+        - {x: 25, y: -107.5}
+        - {x: 34, y: -106.5}
+        - {x: 79, y: -87.5}
+        - {x: 94, y: -77.5}
+        - {x: 99, y: -73.5}
+      physicsShape:
+      - - {x: 71, y: -80.5}
+        - {x: 79, y: -80.5}
+        - {x: 90, y: -75.5}
+        - {x: 96, y: -71.5}
+        - {x: 108, y: -59.5}
+        - {x: 112, y: -47.5}
+        - {x: 112, y: 10.5}
+        - {x: 102, y: 29.5}
+        - {x: 87, y: 54.5}
+        - {x: 81, y: 63.5}
+        - {x: 66, y: 76.5}
+        - {x: 59, y: 81.5}
+        - {x: 32, y: 92.5}
+        - {x: 16, y: 96.5}
+        - {x: -1, y: 98.5}
+        - {x: -38, y: 98.5}
+        - {x: -64, y: 92.5}
+        - {x: -76, y: 91.5}
+        - {x: -84, y: 89.5}
+        - {x: -99, y: 70.5}
+        - {x: -101, y: 62.5}
+        - {x: -101, y: 39.5}
+        - {x: -98, y: 32.5}
+        - {x: -108, y: 24.5}
+        - {x: -108, y: -0.5}
+        - {x: -92, y: -47.5}
+        - {x: -84, y: -66.5}
+        - {x: -78, y: -74.5}
+        - {x: -68, y: -82.5}
+        - {x: -43, y: -93.5}
+        - {x: -1, y: -106.5}
+        - {x: 16, y: -106.5}
+        - {x: 26, y: -101.5}
+        - {x: 42, y: -94.5}
+        - {x: 55, y: -83.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 7e64756f8e69914438e936b6b1e4da52
+      internalID: -2705597995764985619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_1
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1849
+        width: 146
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 53, y: 87}
+        - {x: -12, y: 87}
+        - {x: -19, y: 85}
+        - {x: -55, y: 64}
+        - {x: -64, y: 8}
+        - {x: -63, y: -40}
+        - {x: -73, y: -47}
+        - {x: -73, y: -78}
+        - {x: -70, y: -87}
+        - {x: 36, y: -87}
+        - {x: 52, y: -68}
+        - {x: 73, y: -23}
+        - {x: 73, y: 62}
+      physicsShape:
+      - - {x: 73, y: -12}
+        - {x: 73, y: 43}
+        - {x: 72, y: 53}
+        - {x: 69, y: 60}
+        - {x: 55, y: 77}
+        - {x: 34, y: 87}
+        - {x: 10, y: 87}
+        - {x: -1, y: 84}
+        - {x: -24, y: 75}
+        - {x: -32, y: 69}
+        - {x: -49, y: 54}
+        - {x: -54, y: 42}
+        - {x: -55, y: 19}
+        - {x: -61, y: 4}
+        - {x: -62, y: -16}
+        - {x: -58, y: -41}
+        - {x: -72, y: -56}
+        - {x: -72, y: -69}
+        - {x: -66, y: -76}
+        - {x: -52, y: -83}
+        - {x: -32, y: -86}
+        - {x: 1, y: -87}
+        - {x: 27, y: -87}
+        - {x: 30, y: -86}
+        - {x: 47, y: -70}
+        - {x: 58, y: -47}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: fb01b5c082f51264b9cdbd09477d268a
+      internalID: 8032301891362702160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_2
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1887
+        width: 244
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 121, y: -22.5}
+        - {x: 122, y: -16.5}
+        - {x: 122, y: 18.5}
+        - {x: 95, y: 44.5}
+        - {x: 31, y: 58.5}
+        - {x: -1, y: 59.5}
+        - {x: -5, y: 72.5}
+        - {x: -22, y: 72.5}
+        - {x: -34, y: 70.5}
+        - {x: -42, y: 55.5}
+        - {x: -66, y: 51.5}
+        - {x: -119, y: 33.5}
+        - {x: -122, y: 24.5}
+        - {x: -122, y: -7.5}
+        - {x: -112, y: -10.5}
+        - {x: -68, y: -64.5}
+        - {x: -51, y: -72.5}
+        - {x: 16, y: -72.5}
+        - {x: 17, y: -71.5}
+        - {x: 65, y: -58.5}
+        - {x: 90, y: -49.5}
+      physicsShape:
+      - - {x: 75, y: -50.5}
+        - {x: 95, y: -38.5}
+        - {x: 101, y: -33.5}
+        - {x: 110, y: -26.5}
+        - {x: 120, y: -12.5}
+        - {x: 121, y: 0.5}
+        - {x: 121, y: 7.5}
+        - {x: 116, y: 18.5}
+        - {x: 106, y: 26.5}
+        - {x: 96, y: 33.5}
+        - {x: 80, y: 39.5}
+        - {x: 40, y: 50.5}
+        - {x: 24, y: 52.5}
+        - {x: -2, y: 57.5}
+        - {x: -17, y: 62.5}
+        - {x: -30, y: 62.5}
+        - {x: -36, y: 56.5}
+        - {x: -38, y: 48.5}
+        - {x: -58, y: 48.5}
+        - {x: -63, y: 46.5}
+        - {x: -94, y: 31.5}
+        - {x: -104, y: 26.5}
+        - {x: -120, y: 13.5}
+        - {x: -121, y: 9.5}
+        - {x: -121, y: 3.5}
+        - {x: -119, y: -0.5}
+        - {x: -109, y: -8.5}
+        - {x: -91, y: -14.5}
+        - {x: -86, y: -25.5}
+        - {x: -85, y: -35.5}
+        - {x: -76, y: -49.5}
+        - {x: -65, y: -59.5}
+        - {x: -50, y: -66.5}
+        - {x: -33, y: -72.5}
+        - {x: -8, y: -72.5}
+        - {x: 8, y: -67.5}
+        - {x: 28, y: -57.5}
+        - {x: 63, y: -54.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 3e8d37a99f8b9e145af4629c941d291d
+      internalID: -1916236507332333500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_3
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1883
+        width: 230
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 97, y: -27}
+        - {x: 115, y: -25}
+        - {x: 115, y: 15}
+        - {x: 87, y: 45}
+        - {x: 74, y: 59}
+        - {x: 44, y: 75}
+        - {x: -31, y: 75}
+        - {x: -59, y: 62}
+        - {x: -96, y: 40}
+        - {x: -115, y: 22}
+        - {x: -115, y: -32}
+        - {x: -112, y: -41}
+        - {x: -85, y: -61}
+        - {x: -74, y: -74}
+        - {x: -65, y: -75}
+        - {x: 2, y: -75}
+        - {x: 20, y: -66}
+        - {x: 55, y: -41}
+        - {x: 71, y: -41}
+      physicsShape:
+      - - {x: 70, y: -32}
+        - {x: 102, y: -18}
+        - {x: 112, y: -9}
+        - {x: 113, y: -2}
+        - {x: 113, y: 6}
+        - {x: 111, y: 12}
+        - {x: 87, y: 35}
+        - {x: 57, y: 54}
+        - {x: 30, y: 71}
+        - {x: 24, y: 74}
+        - {x: -12, y: 74}
+        - {x: -26, y: 71}
+        - {x: -40, y: 63}
+        - {x: -66, y: 50}
+        - {x: -80, y: 45}
+        - {x: -92, y: 37}
+        - {x: -109, y: 19}
+        - {x: -111, y: 14}
+        - {x: -115, y: 1}
+        - {x: -115, y: -13}
+        - {x: -112, y: -26}
+        - {x: -107, y: -34}
+        - {x: -93, y: -47}
+        - {x: -71, y: -64}
+        - {x: -62, y: -71}
+        - {x: -46, y: -75}
+        - {x: -11, y: -75}
+        - {x: -3, y: -72}
+        - {x: 18, y: -62}
+        - {x: 48, y: -41}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: fd1ad10c4230d20458a465fe074ef1b6
+      internalID: -3327394054111465296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_4
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1856
+        width: 232
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 115, y: -21.5}
+        - {x: 116, y: -13.5}
+        - {x: 116, y: 20.5}
+        - {x: 110, y: 30.5}
+        - {x: 76, y: 46.5}
+        - {x: 46, y: 62.5}
+        - {x: 5, y: 83.5}
+        - {x: 2, y: 84.5}
+        - {x: -65, y: 84.5}
+        - {x: -83, y: 80.5}
+        - {x: -113, y: 53.5}
+        - {x: -116, y: 47.5}
+        - {x: -116, y: 22.5}
+        - {x: -104, y: -21.5}
+        - {x: -96, y: -41.5}
+        - {x: -70, y: -73.5}
+        - {x: -52, y: -80.5}
+        - {x: -26, y: -84.5}
+        - {x: 17, y: -84.5}
+        - {x: 39, y: -64.5}
+        - {x: 61, y: -55.5}
+        - {x: 96, y: -37.5}
+      - - {x: -110, y: -16.5}
+        - {x: -111, y: -18.5}
+        - {x: -111, y: -22.5}
+        - {x: -105, y: -22.5}
+        - {x: -105, y: -16.5}
+      - - {x: -111, y: -14.5}
+        - {x: -105, y: -14.5}
+        - {x: -105, y: -9.5}
+        - {x: -106, y: -8.5}
+        - {x: -111, y: -8.5}
+      physicsShape:
+      - - {x: 66, y: -48.5}
+        - {x: 85, y: -37.5}
+        - {x: 105, y: -20.5}
+        - {x: 110, y: -12.5}
+        - {x: 115, y: -1.5}
+        - {x: 115, y: 11.5}
+        - {x: 100, y: 26.5}
+        - {x: 57, y: 52.5}
+        - {x: 43, y: 59.5}
+        - {x: 34, y: 64.5}
+        - {x: 17, y: 70.5}
+        - {x: 3, y: 79.5}
+        - {x: -8, y: 83.5}
+        - {x: -25, y: 84.5}
+        - {x: -35, y: 84.5}
+        - {x: -46, y: 83.5}
+        - {x: -79, y: 76.5}
+        - {x: -87, y: 68.5}
+        - {x: -95, y: 64.5}
+        - {x: -108, y: 54.5}
+        - {x: -114, y: 43.5}
+        - {x: -114, y: 29.5}
+        - {x: -112, y: 23.5}
+        - {x: -110, y: 11.5}
+        - {x: -105, y: 2.5}
+        - {x: -99, y: -8.5}
+        - {x: -98, y: -17.5}
+        - {x: -91, y: -38.5}
+        - {x: -87, y: -47.5}
+        - {x: -69, y: -67.5}
+        - {x: -58, y: -72.5}
+        - {x: -46, y: -76.5}
+        - {x: -34, y: -77.5}
+        - {x: -24, y: -77.5}
+        - {x: -12, y: -76.5}
+        - {x: 3, y: -72.5}
+        - {x: 46, y: -56.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: a4dc85a5afe1e0f429db52d683ec1161
+      internalID: -4801779533427383079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_5
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 1853
+        width: 206
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 95, y: 4.5}
+        - {x: 103, y: 7.5}
+        - {x: 103, y: 57.5}
+        - {x: 89, y: 76.5}
+        - {x: 4, y: 89.5}
+        - {x: -34, y: 89.5}
+        - {x: -66, y: 84.5}
+        - {x: -90, y: 71.5}
+        - {x: -103, y: 39.5}
+        - {x: -103, y: -25.5}
+        - {x: -83, y: -43.5}
+        - {x: -79, y: -71.5}
+        - {x: -45, y: -89.5}
+        - {x: 29, y: -89.5}
+        - {x: 46, y: -84.5}
+        - {x: 69, y: -74.5}
+        - {x: 87, y: -55.5}
+      physicsShape:
+      - - {x: 74, y: -54.5}
+        - {x: 86, y: -27.5}
+        - {x: 91, y: 3.5}
+        - {x: 98, y: 16.5}
+        - {x: 102, y: 31.5}
+        - {x: 102, y: 49.5}
+        - {x: 96, y: 56.5}
+        - {x: 89, y: 63.5}
+        - {x: 70, y: 72.5}
+        - {x: 23, y: 81.5}
+        - {x: 4, y: 84.5}
+        - {x: -15, y: 85.5}
+        - {x: -24, y: 85.5}
+        - {x: -29, y: 81.5}
+        - {x: -43, y: 82.5}
+        - {x: -69, y: 78.5}
+        - {x: -81, y: 70.5}
+        - {x: -91, y: 57.5}
+        - {x: -93, y: 52.5}
+        - {x: -100, y: 24.5}
+        - {x: -102, y: 10.5}
+        - {x: -102, y: -6.5}
+        - {x: -101, y: -12.5}
+        - {x: -94, y: -23.5}
+        - {x: -81, y: -40.5}
+        - {x: -75, y: -64.5}
+        - {x: -59, y: -77.5}
+        - {x: -45, y: -82.5}
+        - {x: -25, y: -85.5}
+        - {x: -9, y: -87.5}
+        - {x: 14, y: -87.5}
+        - {x: 28, y: -85.5}
+        - {x: 41, y: -82.5}
+        - {x: 60, y: -69.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 62c220dc78eda4943bb97cb70f6490e0
+      internalID: 7298283456765205186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_6
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 1869
+        width: 218
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 109, y: 18}
+        - {x: 93, y: 49}
+        - {x: 75, y: 66}
+        - {x: 29, y: 84}
+        - {x: -25, y: 84}
+        - {x: -58, y: 64}
+        - {x: -78, y: 49}
+        - {x: -92, y: 33}
+        - {x: -101, y: 3}
+        - {x: -104, y: -27}
+        - {x: -109, y: -34}
+        - {x: -109, y: -60}
+        - {x: -99, y: -72}
+        - {x: -59, y: -80}
+        - {x: -52, y: -84}
+        - {x: 33, y: -84}
+        - {x: 75, y: -69}
+        - {x: 108, y: -38}
+        - {x: 109, y: -26}
+      physicsShape:
+      - - {x: 84, y: -54}
+        - {x: 100, y: -40}
+        - {x: 105, y: -23}
+        - {x: 109, y: -11}
+        - {x: 109, y: 11}
+        - {x: 107, y: 16}
+        - {x: 90, y: 33}
+        - {x: 89, y: 48}
+        - {x: 76, y: 59}
+        - {x: 71, y: 62}
+        - {x: 37, y: 75}
+        - {x: 22, y: 80}
+        - {x: 5, y: 83}
+        - {x: -16, y: 83}
+        - {x: -48, y: 65}
+        - {x: -54, y: 60}
+        - {x: -81, y: 41}
+        - {x: -90, y: 28}
+        - {x: -92, y: 22}
+        - {x: -96, y: -1}
+        - {x: -97, y: -18}
+        - {x: -93, y: -24}
+        - {x: -107, y: -36}
+        - {x: -107, y: -52}
+        - {x: -106, y: -58}
+        - {x: -101, y: -61}
+        - {x: -90, y: -66}
+        - {x: -70, y: -70}
+        - {x: -56, y: -79}
+        - {x: -41, y: -83}
+        - {x: 7, y: -83}
+        - {x: 31, y: -80}
+        - {x: 50, y: -74}
+        - {x: 72, y: -63}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 8bd214bc48670e440940238d05340353
+      internalID: 6121542324556834107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_7
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 1851
+        width: 252
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 116, y: -48}
+        - {x: 126, y: -32}
+        - {x: 126, y: 11}
+        - {x: 123, y: 18}
+        - {x: 98, y: 48}
+        - {x: 58, y: 87}
+        - {x: 19, y: 97}
+        - {x: -36, y: 97}
+        - {x: -42, y: 96}
+        - {x: -55, y: 89}
+        - {x: -77, y: 71}
+        - {x: -97, y: 41}
+        - {x: -105, y: 38}
+        - {x: -126, y: 1}
+        - {x: -126, y: -23}
+        - {x: -122, y: -31}
+        - {x: -114, y: -43}
+        - {x: -68, y: -72}
+        - {x: -43, y: -97}
+        - {x: 21, y: -97}
+        - {x: 28, y: -96}
+        - {x: 61, y: -64}
+        - {x: 71, y: -49}
+      physicsShape:
+      - - {x: 104, y: -41}
+        - {x: 118, y: -31}
+        - {x: 123, y: -17}
+        - {x: 124, y: -9}
+        - {x: 124, y: 6}
+        - {x: 121, y: 11}
+        - {x: 113, y: 25}
+        - {x: 81, y: 61}
+        - {x: 67, y: 73}
+        - {x: 54, y: 80}
+        - {x: 39, y: 86}
+        - {x: 22, y: 90}
+        - {x: 11, y: 91}
+        - {x: -10, y: 97}
+        - {x: -17, y: 97}
+        - {x: -40, y: 90}
+        - {x: -62, y: 78}
+        - {x: -70, y: 69}
+        - {x: -74, y: 60}
+        - {x: -97, y: 30}
+        - {x: -99, y: 31}
+        - {x: -111, y: 20}
+        - {x: -124, y: -3}
+        - {x: -125, y: -8}
+        - {x: -125, y: -19}
+        - {x: -118, y: -31}
+        - {x: -103, y: -45}
+        - {x: -89, y: -54}
+        - {x: -63, y: -66}
+        - {x: -43, y: -89}
+        - {x: -29, y: -95}
+        - {x: -13, y: -95}
+        - {x: 4, y: -92}
+        - {x: 19, y: -85}
+        - {x: 60, y: -47}
+        - {x: 77, y: -45}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 1b43e280df539af4bbecdc77bbdbbd3e
+      internalID: 7099062288176452497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1619
+        width: 238
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 119, y: -36}
+        - {x: 119, y: 15}
+        - {x: 111, y: 31}
+        - {x: 64, y: 73}
+        - {x: 28, y: 84}
+        - {x: 10, y: 97}
+        - {x: -40, y: 97}
+        - {x: -60, y: 89}
+        - {x: -89, y: 73}
+        - {x: -116, y: 42}
+        - {x: -119, y: 33}
+        - {x: -119, y: -15}
+        - {x: -108, y: -25}
+        - {x: -84, y: -27}
+        - {x: -47, y: -71}
+        - {x: -10, y: -97}
+        - {x: 54, y: -97}
+        - {x: 62, y: -92}
+        - {x: 74, y: -72}
+        - {x: 111, y: -48}
+      physicsShape:
+      - - {x: 106, y: -45}
+        - {x: 114, y: -36}
+        - {x: 118, y: -29}
+        - {x: 118, y: 11}
+        - {x: 108, y: 27}
+        - {x: 92, y: 41}
+        - {x: 75, y: 59}
+        - {x: 60, y: 70}
+        - {x: 48, y: 75}
+        - {x: 18, y: 81}
+        - {x: 10, y: 87}
+        - {x: -5, y: 94}
+        - {x: -29, y: 94}
+        - {x: -49, y: 88}
+        - {x: -72, y: 78}
+        - {x: -92, y: 63}
+        - {x: -111, y: 43}
+        - {x: -116, y: 32}
+        - {x: -118, y: 18}
+        - {x: -118, y: -12}
+        - {x: -112, y: -17}
+        - {x: -102, y: -22}
+        - {x: -82, y: -24}
+        - {x: -67, y: -41}
+        - {x: -38, y: -72}
+        - {x: -8, y: -93}
+        - {x: 1, y: -96}
+        - {x: 45, y: -96}
+        - {x: 51, y: -94}
+        - {x: 58, y: -88}
+        - {x: 79, y: -62}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: ac191a0df73376044b81b714879aa870
+      internalID: -8333436651470688534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_9
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1647
+        width: 156
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 67, y: 53}
+        - {x: 51, y: 71}
+        - {x: -28, y: 71}
+        - {x: -63, y: 67}
+        - {x: -77, y: 52}
+        - {x: -78, y: 51}
+        - {x: -78, y: -30}
+        - {x: -73, y: -56}
+        - {x: -57, y: -71}
+        - {x: 42, y: -71}
+        - {x: 64, y: -69}
+        - {x: 78, y: -54}
+        - {x: 78, y: 3}
+      physicsShape:
+      - - {x: 77, y: -40}
+        - {x: 77, y: -26}
+        - {x: 75, y: -15}
+        - {x: 67, y: 16}
+        - {x: 66, y: 38}
+        - {x: 56, y: 61}
+        - {x: 43, y: 70}
+        - {x: -2, y: 70}
+        - {x: -26, y: 67}
+        - {x: -44, y: 63}
+        - {x: -53, y: 63}
+        - {x: -63, y: 62}
+        - {x: -74, y: 49}
+        - {x: -77, y: 30}
+        - {x: -72, y: 9}
+        - {x: -77, y: -5}
+        - {x: -77, y: -19}
+        - {x: -69, y: -45}
+        - {x: -57, y: -64}
+        - {x: -44, y: -70}
+        - {x: 19, y: -70}
+        - {x: 39, y: -69}
+        - {x: 61, y: -63}
+        - {x: 70, y: -54}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: d7817ef5b5b155b459c47c7ac57e5b45
+      internalID: -8501297529017742733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_10
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 1675
+        width: 226
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 110, y: -15}
+        - {x: 113, y: -14}
+        - {x: 113, y: 39}
+        - {x: 111, y: 58}
+        - {x: 90, y: 72}
+        - {x: 83, y: 73}
+        - {x: 50, y: 75}
+        - {x: 31, y: 87}
+        - {x: -24, y: 87}
+        - {x: -46, y: 82}
+        - {x: -106, y: 54}
+        - {x: -113, y: 21}
+        - {x: -113, y: -50}
+        - {x: -109, y: -57}
+        - {x: -92, y: -66}
+        - {x: -46, y: -79}
+        - {x: -6, y: -84}
+        - {x: 13, y: -87}
+        - {x: 44, y: -87}
+        - {x: 57, y: -75}
+        - {x: 88, y: -36}
+        - {x: 102, y: -12}
+      physicsShape:
+      - - {x: 83, y: -37}
+        - {x: 99, y: -7}
+        - {x: 110, y: 0}
+        - {x: 110, y: 39}
+        - {x: 104, y: 54}
+        - {x: 90, y: 66}
+        - {x: 81, y: 70}
+        - {x: 50, y: 70}
+        - {x: 34, y: 82}
+        - {x: 22, y: 86}
+        - {x: -11, y: 86}
+        - {x: -44, y: 79}
+        - {x: -46, y: 72}
+        - {x: -61, y: 64}
+        - {x: -86, y: 56}
+        - {x: -101, y: 45}
+        - {x: -106, y: 36}
+        - {x: -106, y: 19}
+        - {x: -102, y: 1}
+        - {x: -109, y: -4}
+        - {x: -112, y: -14}
+        - {x: -112, y: -35}
+        - {x: -106, y: -42}
+        - {x: -106, y: -55}
+        - {x: -89, y: -64}
+        - {x: -73, y: -62}
+        - {x: -43, y: -75}
+        - {x: -22, y: -76}
+        - {x: 9, y: -80}
+        - {x: 14, y: -84}
+        - {x: 21, y: -85}
+        - {x: 38, y: -85}
+        - {x: 53, y: -72}
+        - {x: 69, y: -47}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: e4d4cf611da14574ea6f8163bfa3be9d
+      internalID: -5748061094662017199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_11
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 1679
+        width: 171
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 85.5, y: -22}
+        - {x: 85.5, y: 36}
+        - {x: 74.5, y: 67}
+        - {x: 55.5, y: 78}
+        - {x: 17.5, y: 97}
+        - {x: -35.5, y: 97}
+        - {x: -58.5, y: 69}
+        - {x: -77.5, y: 46}
+        - {x: -81.5, y: 10}
+        - {x: -76.5, y: -12}
+        - {x: -85.5, y: -26}
+        - {x: -85.5, y: -90}
+        - {x: -67.5, y: -97}
+        - {x: 24.5, y: -97}
+        - {x: 49.5, y: -86}
+        - {x: 63.5, y: -74}
+        - {x: 76.5, y: -48}
+      physicsShape:
+      - - {x: 70.5, y: -51}
+        - {x: 73.5, y: -40}
+        - {x: 72.5, y: -26}
+        - {x: 82.5, y: -19}
+        - {x: 82.5, y: 17}
+        - {x: 74.5, y: 32}
+        - {x: 72.5, y: 56}
+        - {x: 71.5, y: 62}
+        - {x: 57.5, y: 74}
+        - {x: 4.5, y: 94}
+        - {x: -15.5, y: 94}
+        - {x: -28.5, y: 92}
+        - {x: -42.5, y: 78}
+        - {x: -45.5, y: 68}
+        - {x: -54.5, y: 61}
+        - {x: -69.5, y: 44}
+        - {x: -73.5, y: 31}
+        - {x: -74.5, y: 17}
+        - {x: -67.5, y: -5}
+        - {x: -82.5, y: -37}
+        - {x: -83.5, y: -42}
+        - {x: -85.5, y: -50}
+        - {x: -85.5, y: -60}
+        - {x: -84.5, y: -73}
+        - {x: -83.5, y: -78}
+        - {x: -69.5, y: -92}
+        - {x: -53.5, y: -94}
+        - {x: -18.5, y: -95}
+        - {x: 10.5, y: -95}
+        - {x: 19.5, y: -94}
+        - {x: 53.5, y: -81}
+        - {x: 61.5, y: -70}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 0366d165fa5581a4088536e96a2f8548
+      internalID: 6353385552450186822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_12
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1667
+        width: 232
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 116, y: -3}
+        - {x: 116, y: 27}
+        - {x: 96, y: 51}
+        - {x: 69, y: 61}
+        - {x: 39, y: 77}
+        - {x: 11, y: 86}
+        - {x: 2, y: 87}
+        - {x: -55, y: 87}
+        - {x: -77, y: 73}
+        - {x: -88, y: 62}
+        - {x: -89, y: 26}
+        - {x: -105, y: 18}
+        - {x: -116, y: 5}
+        - {x: -116, y: -19}
+        - {x: -110, y: -25}
+        - {x: -87, y: -37}
+        - {x: -52, y: -71}
+        - {x: 2, y: -87}
+        - {x: 41, y: -87}
+        - {x: 74, y: -75}
+        - {x: 86, y: -62}
+        - {x: 84, y: -37}
+      physicsShape:
+      - - {x: 82, y: -36}
+        - {x: 108, y: -10}
+        - {x: 115, y: 1}
+        - {x: 115, y: 19}
+        - {x: 111, y: 28}
+        - {x: 98, y: 39}
+        - {x: 90, y: 48}
+        - {x: 65, y: 59}
+        - {x: 60, y: 55}
+        - {x: 51, y: 64}
+        - {x: 37, y: 72}
+        - {x: 27, y: 77}
+        - {x: -4, y: 87}
+        - {x: -47, y: 87}
+        - {x: -68, y: 76}
+        - {x: -81, y: 65}
+        - {x: -85, y: 53}
+        - {x: -81, y: 29}
+        - {x: -103, y: 13}
+        - {x: -113, y: 7}
+        - {x: -115, y: -3}
+        - {x: -115, y: -16}
+        - {x: -113, y: -17}
+        - {x: -109, y: -23}
+        - {x: -85, y: -34}
+        - {x: -69, y: -47}
+        - {x: -51, y: -65}
+        - {x: -38, y: -71}
+        - {x: -13, y: -77}
+        - {x: 2, y: -79}
+        - {x: 9, y: -86}
+        - {x: 27, y: -86}
+        - {x: 38, y: -85}
+        - {x: 74, y: -69}
+        - {x: 81, y: -61}
+        - {x: 82, y: -51}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: f027930daab7dea4f86e9d6f57d84665
+      internalID: 6750611467916827374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_13
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1647
+        width: 249
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 87.5, y: -21}
+        - {x: 118.5, y: -6}
+        - {x: 124.5, y: 3}
+        - {x: 124.5, y: 23}
+        - {x: 113.5, y: 36}
+        - {x: 71.5, y: 69}
+        - {x: 35.5, y: 88}
+        - {x: 16.5, y: 92}
+        - {x: 8.5, y: 93}
+        - {x: -89.5, y: 93}
+        - {x: -98.5, y: 84}
+        - {x: -105.5, y: 62}
+        - {x: -124.5, y: 54}
+        - {x: -124.5, y: -1}
+        - {x: -112.5, y: -38}
+        - {x: -105.5, y: -53}
+        - {x: -88.5, y: -66}
+        - {x: -61.5, y: -79}
+        - {x: -34.5, y: -93}
+        - {x: 25.5, y: -93}
+        - {x: 46.5, y: -64}
+        - {x: 54.5, y: -61}
+        - {x: 87.5, y: -29}
+      physicsShape:
+      - - {x: 51.5, y: -54}
+        - {x: 77.5, y: -32}
+        - {x: 90.5, y: -10}
+        - {x: 115.5, y: -1}
+        - {x: 123.5, y: 9}
+        - {x: 123.5, y: 17}
+        - {x: 120.5, y: 25}
+        - {x: 91.5, y: 46}
+        - {x: 74.5, y: 57}
+        - {x: 60.5, y: 69}
+        - {x: 34.5, y: 82}
+        - {x: 23.5, y: 86}
+        - {x: 1.5, y: 91}
+        - {x: -38.5, y: 92}
+        - {x: -52.5, y: 92}
+        - {x: -75.5, y: 91}
+        - {x: -85.5, y: 90}
+        - {x: -93.5, y: 81}
+        - {x: -92.5, y: 77}
+        - {x: -88.5, y: 68}
+        - {x: -97.5, y: 62}
+        - {x: -118.5, y: 41}
+        - {x: -122.5, y: 33}
+        - {x: -122.5, y: 17}
+        - {x: -121.5, y: 7}
+        - {x: -110.5, y: -17}
+        - {x: -109.5, y: -30}
+        - {x: -104.5, y: -46}
+        - {x: -96.5, y: -54}
+        - {x: -76.5, y: -68}
+        - {x: -48.5, y: -78}
+        - {x: -12.5, y: -93}
+        - {x: 4.5, y: -93}
+        - {x: 15.5, y: -88}
+        - {x: 26.5, y: -78}
+        - {x: 49.5, y: -54}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 750829dab516095429e061e2893c0f58
+      internalID: 281760726442044659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_14
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 1655
+        width: 258
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 118, y: 2}
+        - {x: 129, y: 17}
+        - {x: 129, y: 45}
+        - {x: 116, y: 53}
+        - {x: 66, y: 84}
+        - {x: 55, y: 94}
+        - {x: 45, y: 95}
+        - {x: -45, y: 95}
+        - {x: -50, y: 92}
+        - {x: -61, y: 80}
+        - {x: -63, y: 45}
+        - {x: -95, y: 13}
+        - {x: -107, y: 13}
+        - {x: -126, y: -4}
+        - {x: -129, y: -13}
+        - {x: -129, y: -45}
+        - {x: -108, y: -59}
+        - {x: -83, y: -67}
+        - {x: -63, y: -88}
+        - {x: -49, y: -95}
+        - {x: 12, y: -95}
+        - {x: 23, y: -91}
+        - {x: 57, y: -58}
+        - {x: 71, y: -41}
+      physicsShape:
+      - - {x: 56, y: -51}
+        - {x: 75, y: -26}
+        - {x: 91, y: -17}
+        - {x: 115, y: 4}
+        - {x: 123, y: 14}
+        - {x: 128, y: 24}
+        - {x: 128, y: 35}
+        - {x: 118, y: 46}
+        - {x: 112, y: 50}
+        - {x: 89, y: 54}
+        - {x: 76, y: 60}
+        - {x: 67, y: 75}
+        - {x: 60, y: 83}
+        - {x: 41, y: 93}
+        - {x: 0, y: 94}
+        - {x: -34, y: 94}
+        - {x: -41, y: 91}
+        - {x: -50, y: 88}
+        - {x: -57, y: 77}
+        - {x: -58, y: 56}
+        - {x: -66, y: 31}
+        - {x: -88, y: 14}
+        - {x: -105, y: 5}
+        - {x: -124, y: -11}
+        - {x: -128, y: -20}
+        - {x: -128, y: -38}
+        - {x: -120, y: -47}
+        - {x: -105, y: -55}
+        - {x: -75, y: -64}
+        - {x: -64, y: -78}
+        - {x: -46, y: -93}
+        - {x: -31, y: -95}
+        - {x: -3, y: -95}
+        - {x: 8, y: -93}
+        - {x: 24, y: -84}
+        - {x: 38, y: -72}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 56b42889598ed7c4697efa52738e1012
+      internalID: 5395025830516228126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_15
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 1659
+        width: 194
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 95, y: -20}
+        - {x: 97, y: 26}
+        - {x: 97, y: 64}
+        - {x: 85, y: 75}
+        - {x: 29, y: 89}
+        - {x: -24, y: 89}
+        - {x: -28, y: 88}
+        - {x: -71, y: 72}
+        - {x: -93, y: 51}
+        - {x: -97, y: 41}
+        - {x: -97, y: -40}
+        - {x: -89, y: -53}
+        - {x: -58, y: -70}
+        - {x: -37, y: -89}
+        - {x: 12, y: -89}
+        - {x: 27, y: -71}
+        - {x: 43, y: -74}
+        - {x: 80, y: -40}
+      physicsShape:
+      - - {x: 75, y: -39}
+        - {x: 89, y: -23}
+        - {x: 91, y: -7}
+        - {x: 92, y: 15}
+        - {x: 91, y: 27}
+        - {x: 95, y: 32}
+        - {x: 96, y: 38}
+        - {x: 96, y: 55}
+        - {x: 86, y: 68}
+        - {x: 61, y: 76}
+        - {x: 28, y: 82}
+        - {x: 18, y: 86}
+        - {x: 5, y: 88}
+        - {x: -14, y: 88}
+        - {x: -23, y: 85}
+        - {x: -36, y: 73}
+        - {x: -56, y: 71}
+        - {x: -67, y: 68}
+        - {x: -87, y: 51}
+        - {x: -92, y: 39}
+        - {x: -95, y: 31}
+        - {x: -95, y: -32}
+        - {x: -84, y: -49}
+        - {x: -53, y: -65}
+        - {x: -34, y: -85}
+        - {x: -27, y: -88}
+        - {x: -9, y: -88}
+        - {x: -3, y: -86}
+        - {x: 12, y: -79}
+        - {x: 34, y: -63}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 0687d085ad91d574598280b4fcd161f7
+      internalID: 1146189245206979319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1408
+        width: 245
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 91.5, y: -28.5}
+        - {x: 109.5, y: 13.5}
+        - {x: 122.5, y: 18.5}
+        - {x: 122.5, y: 71.5}
+        - {x: 118.5, y: 79.5}
+        - {x: 93.5, y: 91.5}
+        - {x: 19.5, y: 91.5}
+        - {x: -27.5, y: 87.5}
+        - {x: -77.5, y: 73.5}
+        - {x: -96.5, y: 38.5}
+        - {x: -92.5, y: -15.5}
+        - {x: -109.5, y: -26.5}
+        - {x: -122.5, y: -41.5}
+        - {x: -122.5, y: -61.5}
+        - {x: -94.5, y: -91.5}
+        - {x: -30.5, y: -91.5}
+        - {x: -10.5, y: -85.5}
+        - {x: 65.5, y: -82.5}
+        - {x: 82.5, y: -76.5}
+      physicsShape:
+      - - {x: 31.5, y: -81.5}
+        - {x: 54.5, y: -80.5}
+        - {x: 60.5, y: -78.5}
+        - {x: 71.5, y: -74.5}
+        - {x: 80.5, y: -65.5}
+        - {x: 83.5, y: -32.5}
+        - {x: 86.5, y: -16.5}
+        - {x: 97.5, y: 5.5}
+        - {x: 116.5, y: 30.5}
+        - {x: 121.5, y: 42.5}
+        - {x: 121.5, y: 60.5}
+        - {x: 117.5, y: 70.5}
+        - {x: 111.5, y: 78.5}
+        - {x: 83.5, y: 90.5}
+        - {x: 53.5, y: 90.5}
+        - {x: 26.5, y: 88.5}
+        - {x: 10.5, y: 84.5}
+        - {x: -21.5, y: 84.5}
+        - {x: -31.5, y: 82.5}
+        - {x: -53.5, y: 74.5}
+        - {x: -75.5, y: 61.5}
+        - {x: -85.5, y: 50.5}
+        - {x: -89.5, y: 36.5}
+        - {x: -87.5, y: 16.5}
+        - {x: -85.5, y: -6.5}
+        - {x: -100.5, y: -29.5}
+        - {x: -108.5, y: -37.5}
+        - {x: -110.5, y: -49.5}
+        - {x: -110.5, y: -62.5}
+        - {x: -107.5, y: -67.5}
+        - {x: -96.5, y: -79.5}
+        - {x: -81.5, y: -87.5}
+        - {x: -69.5, y: -89.5}
+        - {x: -59.5, y: -89.5}
+        - {x: -43.5, y: -88.5}
+        - {x: -7.5, y: -80.5}
+        - {x: 31.5, y: -79.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 913c51dd3fa9c784cbb8cee087427922
+      internalID: -5877506413909735477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_17
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 1408
+        width: 228
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -25, y: -94}
+        - {x: -25, y: -96}
+        - {x: -19, y: -96}
+        - {x: -19, y: -94}
+        - {x: -21, y: -92}
+        - {x: -23, y: -92}
+      - - {x: -17, y: -94}
+        - {x: -17, y: -96}
+        - {x: -11, y: -96}
+        - {x: -11, y: -94}
+        - {x: -13, y: -92}
+        - {x: -15, y: -92}
+      - - {x: -24, y: -84}
+        - {x: -25, y: -85}
+        - {x: -25, y: -90}
+        - {x: -19, y: -90}
+        - {x: -19, y: -84}
+      - - {x: 114, y: -16}
+        - {x: 114, y: 37}
+        - {x: 103, y: 66}
+        - {x: 103, y: 81}
+        - {x: 68, y: 96}
+        - {x: -41, y: 96}
+        - {x: -78, y: 85}
+        - {x: -91, y: 72}
+        - {x: -112, y: 65}
+        - {x: -114, y: 53}
+        - {x: -114, y: -54}
+        - {x: -105, y: -62}
+        - {x: -78, y: -68}
+        - {x: -57, y: -69}
+        - {x: -30, y: -83}
+        - {x: -10, y: -87}
+        - {x: 10, y: -87}
+        - {x: 40, y: -80}
+        - {x: 68, y: -67}
+        - {x: 85, y: -53}
+        - {x: 103, y: -49}
+      physicsShape:
+      - - {x: 89, y: -42}
+        - {x: 105, y: -24}
+        - {x: 112, y: -9}
+        - {x: 112, y: 34}
+        - {x: 105, y: 48}
+        - {x: 98, y: 63}
+        - {x: 88, y: 77}
+        - {x: 75, y: 87}
+        - {x: 62, y: 91}
+        - {x: 44, y: 93}
+        - {x: 38, y: 94}
+        - {x: -30, y: 94}
+        - {x: -47, y: 91}
+        - {x: -75, y: 76}
+        - {x: -82, y: 72}
+        - {x: -100, y: 64}
+        - {x: -111, y: 53}
+        - {x: -113, y: 42}
+        - {x: -113, y: 16}
+        - {x: -112, y: -33}
+        - {x: -113, y: -33}
+        - {x: -114, y: -40}
+        - {x: -114, y: -45}
+        - {x: -112, y: -52}
+        - {x: -102, y: -59}
+        - {x: -60, y: -64}
+        - {x: -41, y: -72}
+        - {x: -25, y: -79}
+        - {x: -5, y: -83}
+        - {x: 10, y: -83}
+        - {x: 27, y: -78}
+        - {x: 41, y: -72}
+        - {x: 72, y: -56}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 8a1fd9b811962f547b2bff40c8ff8ac7
+      internalID: 2397543651997770057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_18
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1403
+        width: 262
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 109, y: -58}
+        - {x: 121, y: -43}
+        - {x: 118, y: -27}
+        - {x: 131, y: -4}
+        - {x: 131, y: 56}
+        - {x: 123, y: 84}
+        - {x: 113, y: 104}
+        - {x: 90, y: 123}
+        - {x: 60, y: 119}
+        - {x: 43, y: 124}
+        - {x: -10, y: 124}
+        - {x: -48, y: 98}
+        - {x: -93, y: 80}
+        - {x: -100, y: 69}
+        - {x: -117, y: 48}
+        - {x: -131, y: 28}
+        - {x: -131, y: -3}
+        - {x: -129, y: -9}
+        - {x: -120, y: -19}
+        - {x: -120, y: -59}
+        - {x: -110, y: -71}
+        - {x: -94, y: -79}
+        - {x: -72, y: -100}
+        - {x: -45, y: -108}
+        - {x: -16, y: -124}
+        - {x: 18, y: -124}
+        - {x: 30, y: -113}
+        - {x: 68, y: -97}
+        - {x: 101, y: -59}
+      physicsShape:
+      - - {x: 71, y: -85}
+        - {x: 80, y: -72}
+        - {x: 94, y: -61}
+        - {x: 117, y: -41}
+        - {x: 117, y: -23}
+        - {x: 131, y: 1}
+        - {x: 131, y: 17}
+        - {x: 128, y: 22}
+        - {x: 128, y: 48}
+        - {x: 122, y: 71}
+        - {x: 120, y: 82}
+        - {x: 110, y: 98}
+        - {x: 92, y: 115}
+        - {x: 87, y: 118}
+        - {x: 52, y: 116}
+        - {x: 35, y: 117}
+        - {x: 27, y: 123}
+        - {x: 4, y: 123}
+        - {x: -8, y: 116}
+        - {x: -17, y: 104}
+        - {x: -54, y: 92}
+        - {x: -90, y: 76}
+        - {x: -96, y: 68}
+        - {x: -95, y: 55}
+        - {x: -114, y: 44}
+        - {x: -127, y: 28}
+        - {x: -130, y: 21}
+        - {x: -130, y: 2}
+        - {x: -128, y: -2}
+        - {x: -109, y: -6}
+        - {x: -117, y: -35}
+        - {x: -116, y: -59}
+        - {x: -108, y: -67}
+        - {x: -95, y: -74}
+        - {x: -78, y: -84}
+        - {x: -76, y: -89}
+        - {x: -68, y: -96}
+        - {x: -47, y: -103}
+        - {x: -5, y: -124}
+        - {x: 12, y: -124}
+        - {x: 15, y: -121}
+        - {x: 34, y: -107}
+        - {x: 51, y: -101}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: f962741b160bbb24c9fb195c8f124d22
+      internalID: -6279317893585579963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_19
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1427
+        width: 286
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 114, y: -33}
+        - {x: 139, y: 0}
+        - {x: 143, y: 5}
+        - {x: 143, y: 50}
+        - {x: 123, y: 80}
+        - {x: 83, y: 100}
+        - {x: 27, y: 100}
+        - {x: 16, y: 86}
+        - {x: -6, y: 85}
+        - {x: -68, y: 78}
+        - {x: -102, y: 70}
+        - {x: -141, y: 46}
+        - {x: -143, y: 36}
+        - {x: -143, y: -20}
+        - {x: -141, y: -28}
+        - {x: -118, y: -56}
+        - {x: -103, y: -73}
+        - {x: -68, y: -89}
+        - {x: -35, y: -100}
+        - {x: 10, y: -100}
+        - {x: 48, y: -87}
+        - {x: 71, y: -72}
+        - {x: 90, y: -59}
+      physicsShape:
+      - - {x: 103, y: -41}
+        - {x: 137, y: 0}
+        - {x: 142, y: 6}
+        - {x: 142, y: 43}
+        - {x: 135, y: 57}
+        - {x: 117, y: 77}
+        - {x: 102, y: 85}
+        - {x: 74, y: 98}
+        - {x: 70, y: 99}
+        - {x: 40, y: 99}
+        - {x: 31, y: 96}
+        - {x: 25, y: 89}
+        - {x: 18, y: 81}
+        - {x: 3, y: 81}
+        - {x: -47, y: 76}
+        - {x: -69, y: 72}
+        - {x: -81, y: 68}
+        - {x: -99, y: 65}
+        - {x: -119, y: 55}
+        - {x: -126, y: 51}
+        - {x: -135, y: 43}
+        - {x: -142, y: 34}
+        - {x: -143, y: 20}
+        - {x: -143, y: -6}
+        - {x: -140, y: -20}
+        - {x: -135, y: -29}
+        - {x: -113, y: -53}
+        - {x: -94, y: -72}
+        - {x: -79, y: -78}
+        - {x: -42, y: -93}
+        - {x: -32, y: -97}
+        - {x: -23, y: -98}
+        - {x: 6, y: -98}
+        - {x: 30, y: -89}
+        - {x: 60, y: -76}
+        - {x: 78, y: -64}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 49a72ec29c408764597f2f3d5df6554e
+      internalID: 4633743580835569794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_20
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 1415
+        width: 255
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 127.5, y: -42}
+        - {x: 127.5, y: -18}
+        - {x: 122.5, y: -10}
+        - {x: 107.5, y: 23}
+        - {x: 105.5, y: 27}
+        - {x: 103.5, y: 35}
+        - {x: 99.5, y: 49}
+        - {x: 62.5, y: 76}
+        - {x: -3.5, y: 105}
+        - {x: -64.5, y: 105}
+        - {x: -85.5, y: 97}
+        - {x: -106.5, y: 68}
+        - {x: -113.5, y: 48}
+        - {x: -127.5, y: 6}
+        - {x: -127.5, y: -50}
+        - {x: -110.5, y: -67}
+        - {x: -87.5, y: -73}
+        - {x: -80.5, y: -82}
+        - {x: -48.5, y: -99}
+        - {x: -28.5, y: -105}
+        - {x: 16.5, y: -105}
+        - {x: 32.5, y: -100}
+        - {x: 85.5, y: -70}
+        - {x: 109.5, y: -61}
+      physicsShape:
+      - - {x: 57.5, y: -74}
+        - {x: 65.5, y: -71}
+        - {x: 105.5, y: -57}
+        - {x: 120.5, y: -45}
+        - {x: 126.5, y: -33}
+        - {x: 126.5, y: -22}
+        - {x: 116.5, y: -9}
+        - {x: 109.5, y: -8}
+        - {x: 110.5, y: 9}
+        - {x: 99.5, y: 34}
+        - {x: 91.5, y: 46}
+        - {x: 81.5, y: 56}
+        - {x: 74.5, y: 62}
+        - {x: 57.5, y: 73}
+        - {x: 41.5, y: 81}
+        - {x: -1.5, y: 99}
+        - {x: -26.5, y: 103}
+        - {x: -46.5, y: 103}
+        - {x: -61.5, y: 101}
+        - {x: -71.5, y: 96}
+        - {x: -87.5, y: 86}
+        - {x: -93.5, y: 80}
+        - {x: -99.5, y: 65}
+        - {x: -101.5, y: 55}
+        - {x: -107.5, y: 38}
+        - {x: -120.5, y: 13}
+        - {x: -123.5, y: -1}
+        - {x: -123.5, y: -33}
+        - {x: -113.5, y: -51}
+        - {x: -103.5, y: -60}
+        - {x: -85.5, y: -71}
+        - {x: -72.5, y: -77}
+        - {x: -49.5, y: -93}
+        - {x: -39.5, y: -99}
+        - {x: -26.5, y: -103}
+        - {x: 11.5, y: -103}
+        - {x: 22.5, y: -98}
+        - {x: 37.5, y: -90}
+        - {x: 50.5, y: -76}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: e28ab809e3390cd418c979a8036cd1ad
+      internalID: 654399432496466302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_21
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 1437
+        width: 272
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 95, y: -85}
+        - {x: 105, y: -78}
+        - {x: 117, y: -53}
+        - {x: 136, y: -24}
+        - {x: 136, y: 27}
+        - {x: 129, y: 33}
+        - {x: 97, y: 64}
+        - {x: 86, y: 69}
+        - {x: 82, y: 71}
+        - {x: 61, y: 82}
+        - {x: 37, y: 94}
+        - {x: -9, y: 101}
+        - {x: -36, y: 101}
+        - {x: -81, y: 80}
+        - {x: -83, y: 78}
+        - {x: -116, y: 40}
+        - {x: -123, y: 15}
+        - {x: -136, y: -27}
+        - {x: -136, y: -81}
+        - {x: -121, y: -96}
+        - {x: -111, y: -101}
+        - {x: -54, y: -101}
+        - {x: -18, y: -97}
+        - {x: 27, y: -100}
+        - {x: 59, y: -98}
+      physicsShape:
+      - - {x: 38, y: -95}
+        - {x: 62, y: -92}
+        - {x: 91, y: -84}
+        - {x: 102, y: -76}
+        - {x: 105, y: -71}
+        - {x: 106, y: -56}
+        - {x: 123, y: -35}
+        - {x: 135, y: -16}
+        - {x: 135, y: 17}
+        - {x: 131, y: 24}
+        - {x: 121, y: 34}
+        - {x: 111, y: 40}
+        - {x: 106, y: 50}
+        - {x: 92, y: 63}
+        - {x: 78, y: 69}
+        - {x: 68, y: 70}
+        - {x: 55, y: 82}
+        - {x: 34, y: 90}
+        - {x: 8, y: 94}
+        - {x: -15, y: 94}
+        - {x: -18, y: 99}
+        - {x: -30, y: 99}
+        - {x: -48, y: 90}
+        - {x: -69, y: 77}
+        - {x: -96, y: 55}
+        - {x: -112, y: 38}
+        - {x: -116, y: 30}
+        - {x: -120, y: 14}
+        - {x: -124, y: -15}
+        - {x: -128, y: -23}
+        - {x: -134, y: -41}
+        - {x: -135, y: -50}
+        - {x: -135, y: -73}
+        - {x: -130, y: -82}
+        - {x: -113, y: -97}
+        - {x: -105, y: -100}
+        - {x: -82, y: -100}
+        - {x: -63, y: -99}
+        - {x: -28, y: -89}
+        - {x: -22, y: -92}
+        - {x: -12, y: -95}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 941c1135fc0006f4b9937a0ad9878166
+      internalID: 3184120798885481848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_22
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 1453
+        width: 213
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 106.5, y: -2}
+        - {x: 106.5, y: 68}
+        - {x: 88.5, y: 81}
+        - {x: 64.5, y: 89}
+        - {x: 6.5, y: 91}
+        - {x: -53.5, y: 91}
+        - {x: -66.5, y: 86}
+        - {x: -89.5, y: 68}
+        - {x: -103.5, y: 56}
+        - {x: -106.5, y: 36}
+        - {x: -106.5, y: -49}
+        - {x: -105.5, y: -57}
+        - {x: -86.5, y: -74}
+        - {x: -76.5, y: -91}
+        - {x: 44.5, y: -91}
+        - {x: 76.5, y: -66}
+        - {x: 91.5, y: -50}
+        - {x: 99.5, y: -9}
+      physicsShape:
+      - - {x: 84.5, y: -48}
+        - {x: 87.5, y: -41}
+        - {x: 88.5, y: -37}
+        - {x: 90.5, y: -7}
+        - {x: 105.5, y: 13}
+        - {x: 106.5, y: 17}
+        - {x: 106.5, y: 54}
+        - {x: 100.5, y: 64}
+        - {x: 89.5, y: 74}
+        - {x: 80.5, y: 79}
+        - {x: 61.5, y: 84}
+        - {x: 14.5, y: 86}
+        - {x: -15.5, y: 85}
+        - {x: -25.5, y: 89}
+        - {x: -33.5, y: 90}
+        - {x: -46.5, y: 90}
+        - {x: -61.5, y: 84}
+        - {x: -83.5, y: 66}
+        - {x: -90.5, y: 60}
+        - {x: -97.5, y: 49}
+        - {x: -102.5, y: 40}
+        - {x: -105.5, y: -7}
+        - {x: -105.5, y: -45}
+        - {x: -96.5, y: -61}
+        - {x: -84.5, y: -70}
+        - {x: -73.5, y: -78}
+        - {x: -56.5, y: -88}
+        - {x: -10.5, y: -88}
+        - {x: 1.5, y: -91}
+        - {x: 22.5, y: -91}
+        - {x: 36.5, y: -86}
+        - {x: 60.5, y: -72}
+        - {x: 75.5, y: -61}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: f4a2e31a15cd2e14f9ce51b51aa2a10f
+      internalID: 1901294962745628600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_23
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1189
+        width: 236
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 118, y: 24}
+        - {x: 102, y: 38}
+        - {x: 85, y: 55}
+        - {x: 73, y: 65}
+        - {x: 54, y: 76}
+        - {x: 44, y: 80}
+        - {x: 18, y: 90}
+        - {x: -20, y: 102}
+        - {x: -71, y: 102}
+        - {x: -95, y: 89}
+        - {x: -118, y: 66}
+        - {x: -118, y: 31}
+        - {x: -109, y: 5}
+        - {x: -113, y: -10}
+        - {x: -113, y: -56}
+        - {x: -95, y: -89}
+        - {x: -79, y: -96}
+        - {x: -54, y: -102}
+        - {x: 76, y: -102}
+        - {x: 105, y: -72}
+        - {x: 118, y: -45}
+      physicsShape:
+      - - {x: 102, y: -63}
+        - {x: 105, y: -58}
+        - {x: 115, y: -36}
+        - {x: 117, y: -29}
+        - {x: 118, y: -20}
+        - {x: 118, y: -13}
+        - {x: 116, y: -3}
+        - {x: 105, y: 12}
+        - {x: 93, y: 38}
+        - {x: 74, y: 60}
+        - {x: 59, y: 70}
+        - {x: 42, y: 77}
+        - {x: 16, y: 87}
+        - {x: -30, y: 101}
+        - {x: -65, y: 101}
+        - {x: -83, y: 90}
+        - {x: -102, y: 75}
+        - {x: -111, y: 65}
+        - {x: -116, y: 59}
+        - {x: -117, y: 52}
+        - {x: -117, y: 40}
+        - {x: -109, y: 23}
+        - {x: -104, y: -2}
+        - {x: -105, y: -33}
+        - {x: -104, y: -57}
+        - {x: -102, y: -68}
+        - {x: -97, y: -75}
+        - {x: -85, y: -88}
+        - {x: -71, y: -95}
+        - {x: -59, y: -97}
+        - {x: -32, y: -96}
+        - {x: -19, y: -94}
+        - {x: 4, y: -98}
+        - {x: 18, y: -100}
+        - {x: 40, y: -102}
+        - {x: 61, y: -102}
+        - {x: 78, y: -91}
+        - {x: 97, y: -72}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: c417ff404144624439aaab553201cd4c
+      internalID: -4196514101131072696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_24
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1200
+        width: 266
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 120, y: -20.5}
+        - {x: 133, y: -7.5}
+        - {x: 133, y: 82.5}
+        - {x: 120, y: 96.5}
+        - {x: 91, y: 96.5}
+        - {x: 61, y: 82.5}
+        - {x: 55, y: 92.5}
+        - {x: 2, y: 86.5}
+        - {x: -30, y: 65.5}
+        - {x: -45, y: 42.5}
+        - {x: -67, y: 27.5}
+        - {x: -95, y: 11.5}
+        - {x: -116, y: -42.5}
+        - {x: -131, y: -54.5}
+        - {x: -133, y: -62.5}
+        - {x: -133, y: -77.5}
+        - {x: -126, y: -85.5}
+        - {x: -114, y: -88.5}
+        - {x: -37, y: -96.5}
+        - {x: -9, y: -96.5}
+        - {x: 3, y: -88.5}
+        - {x: 40, y: -76.5}
+        - {x: 76, y: -54.5}
+      physicsShape:
+      - - {x: 120, y: -14.5}
+        - {x: 127, y: -6.5}
+        - {x: 130, y: 1.5}
+        - {x: 128, y: 47.5}
+        - {x: 126, y: 62.5}
+        - {x: 131, y: 65.5}
+        - {x: 131, y: 80.5}
+        - {x: 116, y: 91.5}
+        - {x: 111, y: 94.5}
+        - {x: 100, y: 94.5}
+        - {x: 88, y: 81.5}
+        - {x: 82, y: 82.5}
+        - {x: 63, y: 80.5}
+        - {x: 52, y: 86.5}
+        - {x: 28, y: 83.5}
+        - {x: -7, y: 73.5}
+        - {x: -12, y: 69.5}
+        - {x: -19, y: 67.5}
+        - {x: -26, y: 62.5}
+        - {x: -46, y: 35.5}
+        - {x: -65, y: 20.5}
+        - {x: -80, y: 16.5}
+        - {x: -88, y: 6.5}
+        - {x: -92, y: -2.5}
+        - {x: -108, y: -31.5}
+        - {x: -114, y: -46.5}
+        - {x: -126, y: -57.5}
+        - {x: -126, y: -81.5}
+        - {x: -121, y: -86.5}
+        - {x: -109, y: -80.5}
+        - {x: -100, y: -83.5}
+        - {x: -69, y: -86.5}
+        - {x: -40, y: -87.5}
+        - {x: -13, y: -87.5}
+        - {x: 26, y: -77.5}
+        - {x: 37, y: -72.5}
+        - {x: 63, y: -58.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 966fddd85309f6147912499aa769f289
+      internalID: 4684843303557127733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_25
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1120
+        width: 263
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 84.5, y: -78.5}
+        - {x: 119.5, y: -45.5}
+        - {x: 131.5, y: -37.5}
+        - {x: 131.5, y: -14.5}
+        - {x: 130.5, y: 1.5}
+        - {x: 126.5, y: 9.5}
+        - {x: 119.5, y: 37.5}
+        - {x: 103.5, y: 53.5}
+        - {x: 84.5, y: 71.5}
+        - {x: 49.5, y: 86.5}
+        - {x: 29.5, y: 99.5}
+        - {x: -27.5, y: 123.5}
+        - {x: -66.5, y: 123.5}
+        - {x: -77.5, y: 119.5}
+        - {x: -114.5, y: 98.5}
+        - {x: -131.5, y: 76.5}
+        - {x: -131.5, y: 50.5}
+        - {x: -118.5, y: 20.5}
+        - {x: -107.5, y: -5.5}
+        - {x: -115.5, y: -55.5}
+        - {x: -113.5, y: -92.5}
+        - {x: -77.5, y: -111.5}
+        - {x: -45.5, y: -114.5}
+        - {x: -31.5, y: -123.5}
+        - {x: -7.5, y: -123.5}
+        - {x: 21.5, y: -117.5}
+        - {x: 52.5, y: -110.5}
+        - {x: 58.5, y: -95.5}
+      physicsShape:
+      - - {x: 74.5, y: -76.5}
+        - {x: 98.5, y: -57.5}
+        - {x: 114.5, y: -42.5}
+        - {x: 121.5, y: -33.5}
+        - {x: 128.5, y: -18.5}
+        - {x: 128.5, y: -1.5}
+        - {x: 121.5, y: 16.5}
+        - {x: 92.5, y: 49.5}
+        - {x: 67.5, y: 66.5}
+        - {x: 38.5, y: 88.5}
+        - {x: 27.5, y: 94.5}
+        - {x: 19.5, y: 99.5}
+        - {x: 5.5, y: 103.5}
+        - {x: -23.5, y: 115.5}
+        - {x: -45.5, y: 121.5}
+        - {x: -53.5, y: 122.5}
+        - {x: -61.5, y: 122.5}
+        - {x: -69.5, y: 113.5}
+        - {x: -84.5, y: 109.5}
+        - {x: -101.5, y: 99.5}
+        - {x: -120.5, y: 80.5}
+        - {x: -122.5, y: 81.5}
+        - {x: -129.5, y: 71.5}
+        - {x: -129.5, y: 57.5}
+        - {x: -125.5, y: 49.5}
+        - {x: -116.5, y: 38.5}
+        - {x: -111.5, y: 21.5}
+        - {x: -105.5, y: 4.5}
+        - {x: -100.5, y: -6.5}
+        - {x: -102.5, y: -35.5}
+        - {x: -105.5, y: -44.5}
+        - {x: -110.5, y: -56.5}
+        - {x: -112.5, y: -73.5}
+        - {x: -111.5, y: -80.5}
+        - {x: -100.5, y: -95.5}
+        - {x: -89.5, y: -99.5}
+        - {x: -66.5, y: -108.5}
+        - {x: -44.5, y: -111.5}
+        - {x: -17.5, y: -114.5}
+        - {x: -7.5, y: -115.5}
+        - {x: 15.5, y: -115.5}
+        - {x: 22.5, y: -113.5}
+        - {x: 40.5, y: -102.5}
+        - {x: 62.5, y: -84.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: bfcd2d564a60ef84e88126fa2e51111f
+      internalID: -1514167740159850766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_26
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 1155
+        width: 300
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 75, y: -91}
+        - {x: 103, y: -79}
+        - {x: 117, y: -67}
+        - {x: 124, y: -52}
+        - {x: 126, y: -38}
+        - {x: 141, y: -32}
+        - {x: 150, y: -16}
+        - {x: 150, y: 2}
+        - {x: 149, y: 7}
+        - {x: 117, y: 24}
+        - {x: 100, y: 46}
+        - {x: 35, y: 107}
+        - {x: 11, y: 118}
+        - {x: -15, y: 124}
+        - {x: -37, y: 124}
+        - {x: -50, y: 112}
+        - {x: -113, y: 79}
+        - {x: -144, y: 48}
+        - {x: -150, y: 18}
+        - {x: -150, y: -57}
+        - {x: -142, y: -77}
+        - {x: -139, y: -85}
+        - {x: -113, y: -117}
+        - {x: -101, y: -124}
+        - {x: -58, y: -124}
+        - {x: -43, y: -117}
+        - {x: 21, y: -110}
+        - {x: 53, y: -101}
+      physicsShape:
+      - - {x: -29, y: -110}
+        - {x: 1, y: -109}
+        - {x: 22, y: -107}
+        - {x: 57, y: -96}
+        - {x: 82, y: -82}
+        - {x: 97, y: -77}
+        - {x: 107, y: -73}
+        - {x: 119, y: -56}
+        - {x: 121, y: -51}
+        - {x: 121, y: -35}
+        - {x: 139, y: -23}
+        - {x: 148, y: -16}
+        - {x: 148, y: 3}
+        - {x: 141, y: 6}
+        - {x: 118, y: 14}
+        - {x: 111, y: 24}
+        - {x: 94, y: 45}
+        - {x: 74, y: 64}
+        - {x: 46, y: 92}
+        - {x: 32, y: 101}
+        - {x: 9, y: 112}
+        - {x: 1, y: 114}
+        - {x: -14, y: 115}
+        - {x: -22, y: 124}
+        - {x: -29, y: 124}
+        - {x: -34, y: 119}
+        - {x: -41, y: 109}
+        - {x: -57, y: 102}
+        - {x: -80, y: 93}
+        - {x: -102, y: 81}
+        - {x: -111, y: 75}
+        - {x: -136, y: 51}
+        - {x: -142, y: 39}
+        - {x: -148, y: 14}
+        - {x: -149, y: 2}
+        - {x: -149, y: -46}
+        - {x: -141, y: -70}
+        - {x: -136, y: -81}
+        - {x: -117, y: -106}
+        - {x: -103, y: -121}
+        - {x: -94, y: -124}
+        - {x: -69, y: -124}
+        - {x: -58, y: -120}
+        - {x: -39, y: -113}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: fdee7b806541b844383e0f1ac1c53394
+      internalID: -2110576210301090644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_27
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1095
+        width: 314
+        height: 290
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 59, y: -115}
+        - {x: 90, y: -84}
+        - {x: 116, y: -54}
+        - {x: 127, y: -32}
+        - {x: 147, y: -14}
+        - {x: 157, y: 34}
+        - {x: 157, y: 76}
+        - {x: 143, y: 95}
+        - {x: 102, y: 120}
+        - {x: 84, y: 128}
+        - {x: 43, y: 139}
+        - {x: 21, y: 145}
+        - {x: -68, y: 145}
+        - {x: -86, y: 141}
+        - {x: -96, y: 135}
+        - {x: -144, y: 107}
+        - {x: -152, y: 98}
+        - {x: -157, y: 78}
+        - {x: -157, y: 19}
+        - {x: -135, y: -11}
+        - {x: -99, y: -43}
+        - {x: -99, y: -57}
+        - {x: -94, y: -61}
+        - {x: -85, y: -91}
+        - {x: -54, y: -122}
+        - {x: -23, y: -145}
+        - {x: 23, y: -145}
+        - {x: 31, y: -139}
+        - {x: 42, y: -132}
+        - {x: 54, y: -122}
+      physicsShape:
+      - - {x: 111, y: -55}
+        - {x: 124, y: -29}
+        - {x: 143, y: -9}
+        - {x: 143, y: 7}
+        - {x: 155, y: 43}
+        - {x: 156, y: 53}
+        - {x: 156, y: 65}
+        - {x: 148, y: 82}
+        - {x: 142, y: 88}
+        - {x: 120, y: 104}
+        - {x: 100, y: 116}
+        - {x: 80, y: 125}
+        - {x: 62, y: 128}
+        - {x: 41, y: 136}
+        - {x: 23, y: 142}
+        - {x: -5, y: 145}
+        - {x: -56, y: 145}
+        - {x: -80, y: 139}
+        - {x: -108, y: 125}
+        - {x: -133, y: 109}
+        - {x: -145, y: 99}
+        - {x: -147, y: 96}
+        - {x: -146, y: 87}
+        - {x: -156, y: 72}
+        - {x: -157, y: 65}
+        - {x: -157, y: 27}
+        - {x: -147, y: 10}
+        - {x: -133, y: 2}
+        - {x: -132, y: -6}
+        - {x: -103, y: -34}
+        - {x: -93, y: -50}
+        - {x: -90, y: -54}
+        - {x: -85, y: -80}
+        - {x: -78, y: -91}
+        - {x: -54, y: -115}
+        - {x: -40, y: -128}
+        - {x: -19, y: -141}
+        - {x: -12, y: -144}
+        - {x: 19, y: -144}
+        - {x: 40, y: -129}
+        - {x: 51, y: -120}
+        - {x: 80, y: -88}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 0089991b1bf107f41a6163c78559826c
+      internalID: 5394165280109673265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_28
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 1152
+        width: 149
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 67.5, y: -37.5}
+        - {x: 74.5, y: -34.5}
+        - {x: 74.5, y: -9.5}
+        - {x: 71.5, y: 15.5}
+        - {x: 49.5, y: 67.5}
+        - {x: 16.5, y: 96.5}
+        - {x: -24.5, y: 96.5}
+        - {x: -42.5, y: 79.5}
+        - {x: -73.5, y: 48.5}
+        - {x: -74.5, y: 39.5}
+        - {x: -74.5, y: -34.5}
+        - {x: -56.5, y: -75.5}
+        - {x: -33.5, y: -96.5}
+        - {x: 9.5, y: -96.5}
+        - {x: 39.5, y: -77.5}
+        - {x: 61.5, y: -49.5}
+        - {x: 65.5, y: -43.5}
+      physicsShape:
+      - - {x: 63.5, y: -42.5}
+        - {x: 67.5, y: -25.5}
+        - {x: 67.5, y: 11.5}
+        - {x: 59.5, y: 30.5}
+        - {x: 55.5, y: 38.5}
+        - {x: 40.5, y: 67.5}
+        - {x: 15.5, y: 92.5}
+        - {x: -8.5, y: 92.5}
+        - {x: -19.5, y: 87.5}
+        - {x: -27.5, y: 81.5}
+        - {x: -47.5, y: 61.5}
+        - {x: -66.5, y: 36.5}
+        - {x: -70.5, y: 27.5}
+        - {x: -73.5, y: 14.5}
+        - {x: -73.5, y: -9.5}
+        - {x: -72.5, y: -16.5}
+        - {x: -59.5, y: -40.5}
+        - {x: -55.5, y: -63.5}
+        - {x: -51.5, y: -72.5}
+        - {x: -39.5, y: -86.5}
+        - {x: -25.5, y: -93.5}
+        - {x: 4.5, y: -93.5}
+        - {x: 25.5, y: -81.5}
+        - {x: 42.5, y: -67.5}
+        - {x: 52.5, y: -56.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 6b08cd5aacbda4543aeb72e4f809d226
+      internalID: -2739157520156667831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_29
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 1189
+        width: 253
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 126.5, y: -48}
+        - {x: 126.5, y: -14}
+        - {x: 122.5, y: 13}
+        - {x: 116.5, y: 29}
+        - {x: 111.5, y: 42}
+        - {x: 98.5, y: 56}
+        - {x: 63.5, y: 75}
+        - {x: 49.5, y: 100}
+        - {x: 20.5, y: 116}
+        - {x: -38.5, y: 116}
+        - {x: -61.5, y: 104}
+        - {x: -101.5, y: 89}
+        - {x: -117.5, y: 57}
+        - {x: -126.5, y: 18}
+        - {x: -126.5, y: -61}
+        - {x: -107.5, y: -85}
+        - {x: -51.5, y: -95}
+        - {x: -32.5, y: -108}
+        - {x: -14.5, y: -116}
+        - {x: 59.5, y: -116}
+        - {x: 79.5, y: -108}
+        - {x: 109.5, y: -85}
+        - {x: 119.5, y: -71}
+      physicsShape:
+      - - {x: 99.5, y: -87}
+        - {x: 111.5, y: -74}
+        - {x: 116.5, y: -62}
+        - {x: 121.5, y: -44}
+        - {x: 121.5, y: -5}
+        - {x: 119.5, y: 11}
+        - {x: 111.5, y: 30}
+        - {x: 100.5, y: 41}
+        - {x: 80.5, y: 56}
+        - {x: 52.5, y: 73}
+        - {x: 44.5, y: 79}
+        - {x: 44.5, y: 92}
+        - {x: 37.5, y: 101}
+        - {x: 16.5, y: 112}
+        - {x: 5.5, y: 114}
+        - {x: -28.5, y: 114}
+        - {x: -37.5, y: 111}
+        - {x: -55.5, y: 99}
+        - {x: -83.5, y: 92}
+        - {x: -98.5, y: 79}
+        - {x: -108.5, y: 65}
+        - {x: -117.5, y: 43}
+        - {x: -122.5, y: 25}
+        - {x: -123.5, y: 8}
+        - {x: -124.5, y: -7}
+        - {x: -124.5, y: -57}
+        - {x: -114.5, y: -70}
+        - {x: -99.5, y: -79}
+        - {x: -87.5, y: -82}
+        - {x: -74.5, y: -85}
+        - {x: -49.5, y: -87}
+        - {x: -28.5, y: -101}
+        - {x: -5.5, y: -112}
+        - {x: 5.5, y: -115}
+        - {x: 11.5, y: -116}
+        - {x: 39.5, y: -116}
+        - {x: 71.5, y: -104}
+        - {x: 82.5, y: -99}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 580f534ced74ccb40a01b9aa8feb63a0
+      internalID: 2978954164446355653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_30
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 909
+        width: 319
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 117.5, y: -76}
+        - {x: 117.5, y: -60}
+        - {x: 147.5, y: -39}
+        - {x: 159.5, y: -28}
+        - {x: 159.5, y: 17}
+        - {x: 145.5, y: 57}
+        - {x: 130.5, y: 90}
+        - {x: 78.5, y: 111}
+        - {x: 57.5, y: 117}
+        - {x: 33.5, y: 123}
+        - {x: 21.5, y: 125}
+        - {x: -100.5, y: 125}
+        - {x: -112.5, y: 123}
+        - {x: -144.5, y: 97}
+        - {x: -159.5, y: 72}
+        - {x: -159.5, y: -41}
+        - {x: -123.5, y: -77}
+        - {x: -116.5, y: -110}
+        - {x: -92.5, y: -125}
+        - {x: 12.5, y: -125}
+        - {x: 32.5, y: -120}
+        - {x: 60.5, y: -104}
+        - {x: 91.5, y: -86}
+      physicsShape:
+      - - {x: 44.5, y: -109}
+        - {x: 60.5, y: -99}
+        - {x: 80.5, y: -81}
+        - {x: 88.5, y: -80}
+        - {x: 100.5, y: -78}
+        - {x: 111.5, y: -69}
+        - {x: 111.5, y: -57}
+        - {x: 120.5, y: -52}
+        - {x: 137.5, y: -41}
+        - {x: 158.5, y: -24}
+        - {x: 158.5, y: 11}
+        - {x: 150.5, y: 18}
+        - {x: 137.5, y: 24}
+        - {x: 144.5, y: 33}
+        - {x: 143.5, y: 53}
+        - {x: 135.5, y: 73}
+        - {x: 120.5, y: 88}
+        - {x: 104.5, y: 97}
+        - {x: 76.5, y: 109}
+        - {x: 55.5, y: 115}
+        - {x: 30.5, y: 121}
+        - {x: 8.5, y: 123}
+        - {x: -34.5, y: 122}
+        - {x: -37.5, y: 124}
+        - {x: -93.5, y: 124}
+        - {x: -121.5, y: 112}
+        - {x: -137.5, y: 98}
+        - {x: -151.5, y: 77}
+        - {x: -154.5, y: 68}
+        - {x: -155.5, y: 43}
+        - {x: -151.5, y: 13}
+        - {x: -155.5, y: 2}
+        - {x: -158.5, y: -19}
+        - {x: -158.5, y: -38}
+        - {x: -150.5, y: -44}
+        - {x: -132.5, y: -64}
+        - {x: -113.5, y: -81}
+        - {x: -112.5, y: -103}
+        - {x: -109.5, y: -109}
+        - {x: -93.5, y: -119}
+        - {x: -76.5, y: -125}
+        - {x: -28.5, y: -125}
+        - {x: -16.5, y: -121}
+        - {x: 12.5, y: -119}
+        - {x: 26.5, y: -117}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 04f40e78593f0fe4ea7879b4e9afbd7f
+      internalID: 1907366778859940601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_31
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 923
+        width: 293
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 146.5, y: -38}
+        - {x: 146.5, y: 8}
+        - {x: 119.5, y: 34}
+        - {x: 97.5, y: 49}
+        - {x: 77.5, y: 56}
+        - {x: 35.5, y: 61}
+        - {x: 11.5, y: 86}
+        - {x: 1.5, y: 94}
+        - {x: -3.5, y: 95}
+        - {x: -42.5, y: 95}
+        - {x: -59.5, y: 89}
+        - {x: -67.5, y: 72}
+        - {x: -87.5, y: 60}
+        - {x: -102.5, y: 39}
+        - {x: -131.5, y: -21}
+        - {x: -146.5, y: -24}
+        - {x: -146.5, y: -46}
+        - {x: -137.5, y: -64}
+        - {x: -98.5, y: -79}
+        - {x: -68.5, y: -84}
+        - {x: -22.5, y: -95}
+        - {x: -15.5, y: -95}
+        - {x: -11.5, y: -90}
+        - {x: 4.5, y: -95}
+        - {x: 40.5, y: -95}
+        - {x: 61.5, y: -92}
+        - {x: 94.5, y: -77}
+        - {x: 128.5, y: -47}
+        - {x: 142.5, y: -46}
+      physicsShape:
+      - - {x: 91.5, y: -69}
+        - {x: 109.5, y: -57}
+        - {x: 129.5, y: -43}
+        - {x: 141.5, y: -32}
+        - {x: 144.5, y: -26}
+        - {x: 144.5, y: -18}
+        - {x: 142.5, y: -13}
+        - {x: 124.5, y: 23}
+        - {x: 107.5, y: 39}
+        - {x: 89.5, y: 46}
+        - {x: 76.5, y: 50}
+        - {x: 31.5, y: 59}
+        - {x: 2.5, y: 88}
+        - {x: -3.5, y: 91}
+        - {x: -8.5, y: 93}
+        - {x: -38.5, y: 93}
+        - {x: -55.5, y: 84}
+        - {x: -60.5, y: 81}
+        - {x: -60.5, y: 70}
+        - {x: -76.5, y: 62}
+        - {x: -86.5, y: 51}
+        - {x: -94.5, y: 42}
+        - {x: -100.5, y: 28}
+        - {x: -102.5, y: 11}
+        - {x: -110.5, y: -5}
+        - {x: -124.5, y: -19}
+        - {x: -134.5, y: -31}
+        - {x: -138.5, y: -37}
+        - {x: -138.5, y: -53}
+        - {x: -133.5, y: -59}
+        - {x: -120.5, y: -67}
+        - {x: -78.5, y: -76}
+        - {x: -61.5, y: -79}
+        - {x: -19.5, y: -78}
+        - {x: 1.5, y: -91}
+        - {x: 9.5, y: -93}
+        - {x: 33.5, y: -93}
+        - {x: 44.5, y: -90}
+        - {x: 64.5, y: -83}
+        - {x: 75.5, y: -78}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 0b1219682ef373f44893d95b92ca2bea
+      internalID: 1801306861494899282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_32
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 879
+        width: 227
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 74.5, y: -47.5}
+        - {x: 82.5, y: -17.5}
+        - {x: 113.5, y: 21.5}
+        - {x: 113.5, y: 55.5}
+        - {x: 102.5, y: 68.5}
+        - {x: 89.5, y: 83.5}
+        - {x: 39.5, y: 96.5}
+        - {x: -61.5, y: 96.5}
+        - {x: -69.5, y: 91.5}
+        - {x: -85.5, y: 36.5}
+        - {x: -91.5, y: 9.5}
+        - {x: -110.5, y: -38.5}
+        - {x: -110.5, y: -68.5}
+        - {x: -87.5, y: -86.5}
+        - {x: -53.5, y: -88.5}
+        - {x: -41.5, y: -96.5}
+        - {x: 11.5, y: -96.5}
+        - {x: 57.5, y: -82.5}
+        - {x: 65.5, y: -50.5}
+        - {x: 72.5, y: -49.5}
+      - - {x: -113.5, y: -43.5}
+        - {x: -113.5, y: -49.5}
+        - {x: -111.5, y: -49.5}
+        - {x: -109.5, y: -47.5}
+        - {x: -109.5, y: -45.5}
+        - {x: -111.5, y: -43.5}
+      - - {x: -113.5, y: -35.5}
+        - {x: -113.5, y: -41.5}
+        - {x: -111.5, y: -41.5}
+        - {x: -109.5, y: -39.5}
+        - {x: -109.5, y: -37.5}
+        - {x: -111.5, y: -35.5}
+      physicsShape:
+      - - {x: 57.5, y: -54.5}
+        - {x: 67.5, y: -41.5}
+        - {x: 76.5, y: -22.5}
+        - {x: 79.5, y: -10.5}
+        - {x: 80.5, y: -4.5}
+        - {x: 103.5, y: 14.5}
+        - {x: 113.5, y: 31.5}
+        - {x: 113.5, y: 49.5}
+        - {x: 109.5, y: 57.5}
+        - {x: 94.5, y: 68.5}
+        - {x: 69.5, y: 81.5}
+        - {x: 61.5, y: 86.5}
+        - {x: 39.5, y: 93.5}
+        - {x: 33.5, y: 94.5}
+        - {x: -14.5, y: 94.5}
+        - {x: -33.5, y: 90.5}
+        - {x: -56.5, y: 91.5}
+        - {x: -61.5, y: 93.5}
+        - {x: -67.5, y: 79.5}
+        - {x: -61.5, y: 75.5}
+        - {x: -77.5, y: 47.5}
+        - {x: -84.5, y: 21.5}
+        - {x: -87.5, y: 1.5}
+        - {x: -102.5, y: -41.5}
+        - {x: -106.5, y: -47.5}
+        - {x: -108.5, y: -56.5}
+        - {x: -108.5, y: -64.5}
+        - {x: -101.5, y: -69.5}
+        - {x: -94.5, y: -73.5}
+        - {x: -82.5, y: -77.5}
+        - {x: -59.5, y: -80.5}
+        - {x: -35.5, y: -92.5}
+        - {x: -21.5, y: -96.5}
+        - {x: -3.5, y: -96.5}
+        - {x: 16.5, y: -83.5}
+        - {x: 20.5, y: -84.5}
+        - {x: 33.5, y: -77.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 4e857f693504c7e418aaa256eab40d5d
+      internalID: 6981273598449576002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_33
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 893
+        width: 266
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 133, y: 9}
+        - {x: 131, y: 12}
+        - {x: 106, y: 31}
+        - {x: 105, y: 48}
+        - {x: 80, y: 77}
+        - {x: 38, y: 95}
+        - {x: -8, y: 100}
+        - {x: -111, y: 100}
+        - {x: -123, y: 81}
+        - {x: -121, y: 61}
+        - {x: -133, y: 40}
+        - {x: -133, y: 14}
+        - {x: -117, y: -2}
+        - {x: -72, y: -24}
+        - {x: -61, y: -38}
+        - {x: -57, y: -75}
+        - {x: -48, y: -99}
+        - {x: -43, y: -100}
+        - {x: 53, y: -100}
+        - {x: 101, y: -69}
+        - {x: 124, y: -45}
+        - {x: 133, y: -20}
+      physicsShape:
+      - - {x: 130, y: -14}
+        - {x: 130, y: 7}
+        - {x: 105, y: 22}
+        - {x: 98, y: 40}
+        - {x: 80, y: 66}
+        - {x: 74, y: 72}
+        - {x: 60, y: 82}
+        - {x: 36, y: 90}
+        - {x: -15, y: 95}
+        - {x: -32, y: 97}
+        - {x: -48, y: 99}
+        - {x: -89, y: 99}
+        - {x: -109, y: 93}
+        - {x: -119, y: 79}
+        - {x: -118, y: 71}
+        - {x: -116, y: 66}
+        - {x: -109, y: 59}
+        - {x: -117, y: 52}
+        - {x: -127, y: 42}
+        - {x: -131, y: 34}
+        - {x: -131, y: 19}
+        - {x: -120, y: 5}
+        - {x: -107, y: -2}
+        - {x: -91, y: -9}
+        - {x: -66, y: -17}
+        - {x: -57, y: -26}
+        - {x: -55, y: -34}
+        - {x: -54, y: -66}
+        - {x: -51, y: -79}
+        - {x: -40, y: -92}
+        - {x: -29, y: -96}
+        - {x: -15, y: -99}
+        - {x: 33, y: -99}
+        - {x: 60, y: -87}
+        - {x: 89, y: -66}
+        - {x: 120, y: -34}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: f8d712f438fb5374b9dfe611602fceb0
+      internalID: -6578407224070321046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_34
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 889
+        width: 266
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 133, y: -8}
+        - {x: 133, y: 30}
+        - {x: 117, y: 58}
+        - {x: 98, y: 82}
+        - {x: 87, y: 86}
+        - {x: 41, y: 86}
+        - {x: 29, y: 84}
+        - {x: 5, y: 85}
+        - {x: 0, y: 70}
+        - {x: -25, y: 68}
+        - {x: -67, y: 52}
+        - {x: -71, y: 50}
+        - {x: -83, y: 46}
+        - {x: -94, y: 42}
+        - {x: -111, y: 34}
+        - {x: -131, y: 20}
+        - {x: -133, y: 16}
+        - {x: -133, y: -27}
+        - {x: -117, y: -48}
+        - {x: -83, y: -66}
+        - {x: -42, y: -85}
+        - {x: -39, y: -86}
+        - {x: 26, y: -86}
+        - {x: 66, y: -56}
+        - {x: 66, y: -48}
+        - {x: 127, y: -20}
+      physicsShape:
+      - - {x: 67, y: -40}
+        - {x: 75, y: -37}
+        - {x: 101, y: -28}
+        - {x: 120, y: -16}
+        - {x: 128, y: -8}
+        - {x: 132, y: 1}
+        - {x: 132, y: 20}
+        - {x: 127, y: 33}
+        - {x: 122, y: 42}
+        - {x: 113, y: 53}
+        - {x: 89, y: 76}
+        - {x: 80, y: 82}
+        - {x: 70, y: 85}
+        - {x: 54, y: 85}
+        - {x: 44, y: 83}
+        - {x: 21, y: 73}
+        - {x: 3, y: 66}
+        - {x: -10, y: 64}
+        - {x: -18, y: 62}
+        - {x: -41, y: 58}
+        - {x: -52, y: 52}
+        - {x: -73, y: 47}
+        - {x: -95, y: 38}
+        - {x: -111, y: 30}
+        - {x: -124, y: 19}
+        - {x: -131, y: 9}
+        - {x: -133, y: 3}
+        - {x: -133, y: -12}
+        - {x: -130, y: -21}
+        - {x: -112, y: -38}
+        - {x: -80, y: -60}
+        - {x: -56, y: -75}
+        - {x: -40, y: -82}
+        - {x: -23, y: -85}
+        - {x: 4, y: -85}
+        - {x: 18, y: -82}
+        - {x: 37, y: -73}
+        - {x: 47, y: -60}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: eeb4e5c8a0d28bb4686297c6526da3a9
+      internalID: 9056807308527481448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_35
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 909
+        width: 219
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 76.5, y: -18}
+        - {x: 99.5, y: -3}
+        - {x: 109.5, y: 37}
+        - {x: 109.5, y: 83}
+        - {x: 100.5, y: 98}
+        - {x: 40.5, y: 98}
+        - {x: 20.5, y: 91}
+        - {x: -23.5, y: 88}
+        - {x: -95.5, y: 70}
+        - {x: -98.5, y: 48}
+        - {x: -96.5, y: 32}
+        - {x: -109.5, y: -9}
+        - {x: -109.5, y: -54}
+        - {x: -96.5, y: -96}
+        - {x: -89.5, y: -98}
+        - {x: -18.5, y: -98}
+        - {x: 34.5, y: -75}
+        - {x: 56.5, y: -49}
+        - {x: 70.5, y: -45}
+      physicsShape:
+      - - {x: 34.5, y: -66}
+        - {x: 48.5, y: -51}
+        - {x: 63.5, y: -21}
+        - {x: 77.5, y: -7}
+        - {x: 91.5, y: 10}
+        - {x: 101.5, y: 23}
+        - {x: 106.5, y: 40}
+        - {x: 108.5, y: 46}
+        - {x: 108.5, y: 73}
+        - {x: 105.5, y: 81}
+        - {x: 90.5, y: 93}
+        - {x: 76.5, y: 96}
+        - {x: 46.5, y: 96}
+        - {x: 19.5, y: 86}
+        - {x: -10.5, y: 85}
+        - {x: -29.5, y: 82}
+        - {x: -39.5, y: 76}
+        - {x: -61.5, y: 74}
+        - {x: -79.5, y: 67}
+        - {x: -90.5, y: 56}
+        - {x: -90.5, y: 47}
+        - {x: -87.5, y: 30}
+        - {x: -87.5, y: 17}
+        - {x: -101.5, y: -6}
+        - {x: -104.5, y: -14}
+        - {x: -106.5, y: -20}
+        - {x: -106.5, y: -44}
+        - {x: -104.5, y: -55}
+        - {x: -100.5, y: -71}
+        - {x: -91.5, y: -85}
+        - {x: -83.5, y: -92}
+        - {x: -72.5, y: -97}
+        - {x: -58.5, y: -98}
+        - {x: -35.5, y: -98}
+        - {x: -25.5, y: -96}
+        - {x: -0.5, y: -86}
+        - {x: 16.5, y: -77}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 25a8b0707098fe043afda104975d6ae7
+      internalID: 7373911083907277864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_36
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 609
+        width: 360
+        height: 286
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 68, y: -107}
+        - {x: 81, y: -104}
+        - {x: 107, y: -92}
+        - {x: 139, y: -76}
+        - {x: 153, y: -66}
+        - {x: 180, y: -44}
+        - {x: 180, y: -1}
+        - {x: 167, y: 12}
+        - {x: 126, y: 13}
+        - {x: 147, y: 44}
+        - {x: 147, y: 70}
+        - {x: 123, y: 91}
+        - {x: 104, y: 97}
+        - {x: 104, y: 117}
+        - {x: 100, y: 129}
+        - {x: 81, y: 143}
+        - {x: 41, y: 143}
+        - {x: -5, y: 130}
+        - {x: -76, y: 99}
+        - {x: -106, y: 84}
+        - {x: -129, y: 58}
+        - {x: -135, y: 46}
+        - {x: -136, y: 33}
+        - {x: -136, y: 21}
+        - {x: -162, y: 5}
+        - {x: -180, y: -17}
+        - {x: -180, y: -57}
+        - {x: -179, y: -59}
+        - {x: -163, y: -74}
+        - {x: -117, y: -106}
+        - {x: -97, y: -122}
+        - {x: -79, y: -143}
+        - {x: -40, y: -143}
+        - {x: -20, y: -131}
+        - {x: 5, y: -120}
+        - {x: 44, y: -109}
+      physicsShape:
+      - - {x: 25, y: -109}
+        - {x: 43, y: -106}
+        - {x: 66, y: -104}
+        - {x: 86, y: -99}
+        - {x: 102, y: -91}
+        - {x: 119, y: -78}
+        - {x: 138, y: -70}
+        - {x: 157, y: -59}
+        - {x: 174, y: -44}
+        - {x: 179, y: -37}
+        - {x: 179, y: -8}
+        - {x: 169, y: 5}
+        - {x: 155, y: 7}
+        - {x: 125, y: 9}
+        - {x: 129, y: 27}
+        - {x: 145, y: 47}
+        - {x: 144, y: 68}
+        - {x: 136, y: 74}
+        - {x: 103, y: 95}
+        - {x: 102, y: 116}
+        - {x: 94, y: 128}
+        - {x: 89, y: 133}
+        - {x: 76, y: 142}
+        - {x: 49, y: 142}
+        - {x: 35, y: 136}
+        - {x: 6, y: 130}
+        - {x: -19, y: 121}
+        - {x: -38, y: 110}
+        - {x: -73, y: 97}
+        - {x: -97, y: 84}
+        - {x: -103, y: 79}
+        - {x: -125, y: 56}
+        - {x: -132, y: 43}
+        - {x: -135, y: 19}
+        - {x: -159, y: -1}
+        - {x: -165, y: -8}
+        - {x: -179, y: -25}
+        - {x: -179, y: -51}
+        - {x: -175, y: -59}
+        - {x: -161, y: -71}
+        - {x: -142, y: -80}
+        - {x: -120, y: -91}
+        - {x: -119, y: -97}
+        - {x: -100, y: -115}
+        - {x: -91, y: -124}
+        - {x: -78, y: -141}
+        - {x: -66, y: -143}
+        - {x: -54, y: -143}
+        - {x: -50, y: -142}
+        - {x: -32, y: -130}
+        - {x: -7, y: -119}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 12ea00131f7ff354eba4b8d8e236fdbf
+      internalID: -6041930920594877743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_37
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 699
+        width: 196
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 92, y: 5}
+        - {x: 82, y: 18}
+        - {x: 78, y: 62}
+        - {x: 58, y: 79}
+        - {x: 30, y: 87}
+        - {x: 22, y: 89}
+        - {x: -36, y: 89}
+        - {x: -73, y: 80}
+        - {x: -83, y: 72}
+        - {x: -92, y: 62}
+        - {x: -98, y: 7}
+        - {x: -98, y: -81}
+        - {x: -78, y: -89}
+        - {x: 59, y: -89}
+        - {x: 98, y: -42}
+        - {x: 98, y: -12}
+      physicsShape:
+      - - {x: 90, y: -45}
+        - {x: 96, y: -33}
+        - {x: 97, y: -25}
+        - {x: 95, y: -15}
+        - {x: 82, y: 8}
+        - {x: 76, y: 27}
+        - {x: 74, y: 56}
+        - {x: 72, y: 61}
+        - {x: 51, y: 77}
+        - {x: 44, y: 80}
+        - {x: 24, y: 86}
+        - {x: 11, y: 88}
+        - {x: -24, y: 88}
+        - {x: -41, y: 85}
+        - {x: -64, y: 78}
+        - {x: -81, y: 68}
+        - {x: -90, y: 61}
+        - {x: -87, y: 52}
+        - {x: -90, y: 37}
+        - {x: -93, y: -1}
+        - {x: -97, y: -18}
+        - {x: -97, y: -52}
+        - {x: -95, y: -69}
+        - {x: -89, y: -79}
+        - {x: -68, y: -84}
+        - {x: -34, y: -87}
+        - {x: 15, y: -87}
+        - {x: 29, y: -85}
+        - {x: 45, y: -83}
+        - {x: 53, y: -81}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 437ca58493b35a1479abfa887f49c93f
+      internalID: -6865166781117211991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_38
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 675
+        width: 232
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 83, y: -27}
+        - {x: 111, y: 6}
+        - {x: 116, y: 17}
+        - {x: 116, y: 73}
+        - {x: 91, y: 82}
+        - {x: 66, y: 87}
+        - {x: -53, y: 87}
+        - {x: -85, y: 76}
+        - {x: -94, y: 62}
+        - {x: -116, y: 41}
+        - {x: -116, y: -44}
+        - {x: -97, y: -51}
+        - {x: -84, y: -62}
+        - {x: -35, y: -85}
+        - {x: -25, y: -87}
+        - {x: 25, y: -87}
+        - {x: 46, y: -77}
+        - {x: 56, y: -55}
+        - {x: 78, y: -46}
+      physicsShape:
+      - - {x: 104, y: 8}
+        - {x: 114, y: 27}
+        - {x: 116, y: 32}
+        - {x: 116, y: 48}
+        - {x: 113, y: 61}
+        - {x: 103, y: 71}
+        - {x: 95, y: 77}
+        - {x: 53, y: 82}
+        - {x: 29, y: 84}
+        - {x: -46, y: 84}
+        - {x: -60, y: 81}
+        - {x: -84, y: 69}
+        - {x: -91, y: 55}
+        - {x: -108, y: 25}
+        - {x: -114, y: 1}
+        - {x: -114, y: -21}
+        - {x: -112, y: -30}
+        - {x: -100, y: -43}
+        - {x: -88, y: -50}
+        - {x: -51, y: -72}
+        - {x: -23, y: -86}
+        - {x: 15, y: -86}
+        - {x: 29, y: -79}
+        - {x: 53, y: -54}
+        - {x: 87, y: -13}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: baa093e326dacc64ab75e54e01854a91
+      internalID: 673556996757511284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_39
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 655
+        width: 254
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 119, y: -3.5}
+        - {x: 127, y: 22.5}
+        - {x: 127, y: 63.5}
+        - {x: 124, y: 69.5}
+        - {x: 107, y: 79.5}
+        - {x: 90, y: 87.5}
+        - {x: 43, y: 96.5}
+        - {x: 19, y: 96.5}
+        - {x: 7, y: 85.5}
+        - {x: -59, y: 83.5}
+        - {x: -107, y: 68.5}
+        - {x: -127, y: 50.5}
+        - {x: -127, y: 6.5}
+        - {x: -122, y: 6.5}
+        - {x: -111, y: 1.5}
+        - {x: -95, y: -51.5}
+        - {x: -80, y: -83.5}
+        - {x: -64, y: -96.5}
+        - {x: -6, y: -96.5}
+        - {x: 22, y: -82.5}
+        - {x: 71, y: -51.5}
+      physicsShape:
+      - - {x: 86, y: -30.5}
+        - {x: 99, y: -14.5}
+        - {x: 116, y: 15.5}
+        - {x: 124, y: 33.5}
+        - {x: 126, y: 37.5}
+        - {x: 126, y: 56.5}
+        - {x: 122, y: 62.5}
+        - {x: 114, y: 71.5}
+        - {x: 105, y: 76.5}
+        - {x: 89, y: 83.5}
+        - {x: 75, y: 87.5}
+        - {x: 38, y: 87.5}
+        - {x: 19, y: 84.5}
+        - {x: 4, y: 82.5}
+        - {x: -26, y: 77.5}
+        - {x: -31, y: 79.5}
+        - {x: -55, y: 78.5}
+        - {x: -66, y: 75.5}
+        - {x: -95, y: 65.5}
+        - {x: -108, y: 57.5}
+        - {x: -118, y: 51.5}
+        - {x: -125, y: 42.5}
+        - {x: -125, y: 32.5}
+        - {x: -120, y: 21.5}
+        - {x: -109, y: 9.5}
+        - {x: -108, y: 3.5}
+        - {x: -100, y: -12.5}
+        - {x: -95, y: -27.5}
+        - {x: -91, y: -48.5}
+        - {x: -84, y: -66.5}
+        - {x: -68, y: -84.5}
+        - {x: -52, y: -92.5}
+        - {x: -43, y: -94.5}
+        - {x: -14, y: -94.5}
+        - {x: 15, y: -77.5}
+        - {x: 48, y: -60.5}
+        - {x: 62, y: -50.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: fec42e0e21147df4dab7a7db7d1f5164
+      internalID: -575877521278400394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_40
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 667
+        width: 250
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 125, y: -31}
+        - {x: 125, y: 86}
+        - {x: 111, y: 92}
+        - {x: 88, y: 102}
+        - {x: -3, y: 102}
+        - {x: -37, y: 99}
+        - {x: -104, y: 89}
+        - {x: -118, y: 84}
+        - {x: -125, y: 81}
+        - {x: -125, y: 45}
+        - {x: -121, y: 9}
+        - {x: -111, y: -15}
+        - {x: -98, y: -28}
+        - {x: -72, y: -50}
+        - {x: -54, y: -56}
+        - {x: -11, y: -98}
+        - {x: -2, y: -102}
+        - {x: 54, y: -102}
+        - {x: 65, y: -98}
+        - {x: 93, y: -85}
+        - {x: 110, y: -49}
+      physicsShape:
+      - - {x: 97, y: -61}
+        - {x: 104, y: -44}
+        - {x: 114, y: -16}
+        - {x: 116, y: 0}
+        - {x: 124, y: 41}
+        - {x: 124, y: 66}
+        - {x: 118, y: 77}
+        - {x: 110, y: 85}
+        - {x: 102, y: 92}
+        - {x: 85, y: 98}
+        - {x: 78, y: 100}
+        - {x: 65, y: 101}
+        - {x: 33, y: 101}
+        - {x: 7, y: 98}
+        - {x: -39, y: 91}
+        - {x: -53, y: 88}
+        - {x: -57, y: 85}
+        - {x: -83, y: 86}
+        - {x: -102, y: 86}
+        - {x: -121, y: 80}
+        - {x: -125, y: 72}
+        - {x: -125, y: 62}
+        - {x: -123, y: 56}
+        - {x: -117, y: 32}
+        - {x: -114, y: 11}
+        - {x: -113, y: 1}
+        - {x: -107, y: -15}
+        - {x: -94, y: -27}
+        - {x: -64, y: -35}
+        - {x: -60, y: -36}
+        - {x: -51, y: -47}
+        - {x: -31, y: -69}
+        - {x: -20, y: -83}
+        - {x: -14, y: -90}
+        - {x: 5, y: -100}
+        - {x: 34, y: -100}
+        - {x: 47, y: -98}
+        - {x: 59, y: -95}
+        - {x: 70, y: -89}
+        - {x: 90, y: -72}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: cba030d2069d62549bb25acd1f0f29bb
+      internalID: 1658083225304199909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_41
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 621
+        width: 164
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 82, y: 60}
+        - {x: 75, y: 84}
+        - {x: 54, y: 99}
+        - {x: 12, y: 99}
+        - {x: -2, y: 98}
+        - {x: -29, y: 85}
+        - {x: -45, y: 54}
+        - {x: -44, y: 27}
+        - {x: -60, y: 5}
+        - {x: -82, y: -17}
+        - {x: -82, y: -53}
+        - {x: -78, y: -81}
+        - {x: -62, y: -99}
+        - {x: 23, y: -99}
+        - {x: 74, y: -66}
+        - {x: 82, y: -29}
+      - - {x: 58, y: -76}
+        - {x: 57, y: -78}
+        - {x: 57, y: -81}
+        - {x: 59, y: -82}
+        - {x: 62, y: -82}
+        - {x: 63, y: -80}
+        - {x: 63, y: -77}
+        - {x: 61, y: -76}
+      - - {x: 66, y: -76}
+        - {x: 65, y: -78}
+        - {x: 65, y: -81}
+        - {x: 67, y: -82}
+        - {x: 70, y: -82}
+        - {x: 71, y: -80}
+        - {x: 71, y: -77}
+        - {x: 69, y: -76}
+      - - {x: 66, y: -68}
+        - {x: 65, y: -70}
+        - {x: 65, y: -73}
+        - {x: 67, y: -74}
+        - {x: 70, y: -74}
+        - {x: 71, y: -72}
+        - {x: 71, y: -69}
+        - {x: 69, y: -68}
+      physicsShape:
+      - - {x: 54, y: -65}
+        - {x: 66, y: -53}
+        - {x: 74, y: -42}
+        - {x: 81, y: -16}
+        - {x: 81, y: -11}
+        - {x: 80, y: -9}
+        - {x: 81, y: 30}
+        - {x: 77, y: 56}
+        - {x: 75, y: 68}
+        - {x: 69, y: 81}
+        - {x: 59, y: 91}
+        - {x: 46, y: 97}
+        - {x: 18, y: 97}
+        - {x: 6, y: 94}
+        - {x: -2, y: 90}
+        - {x: -24, y: 77}
+        - {x: -37, y: 63}
+        - {x: -40, y: 51}
+        - {x: -39, y: 36}
+        - {x: -41, y: 25}
+        - {x: -49, y: 10}
+        - {x: -68, y: -9}
+        - {x: -81, y: -23}
+        - {x: -81, y: -42}
+        - {x: -76, y: -58}
+        - {x: -70, y: -78}
+        - {x: -66, y: -90}
+        - {x: -56, y: -98}
+        - {x: -16, y: -98}
+        - {x: -1, y: -95}
+        - {x: 17, y: -89}
+        - {x: 37, y: -78}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 4f4e6ff35182bb0429dbc99737b406a6
+      internalID: 3508955196352692111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_42
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 675
+        width: 182
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 85, y: -11}
+        - {x: 91, y: 24}
+        - {x: 91, y: 69}
+        - {x: 77, y: 92}
+        - {x: 45, y: 112}
+        - {x: -45, y: 112}
+        - {x: -52, y: 110}
+        - {x: -76, y: 97}
+        - {x: -91, y: 72}
+        - {x: -91, y: 38}
+        - {x: -71, y: 15}
+        - {x: -77, y: -24}
+        - {x: -79, y: -42}
+        - {x: -81, y: -70}
+        - {x: -31, y: -107}
+        - {x: -21, y: -112}
+        - {x: 48, y: -112}
+        - {x: 90, y: -71}
+        - {x: 91, y: -62}
+        - {x: 91, y: -14}
+      physicsShape:
+      - - {x: 82, y: -66}
+        - {x: 89, y: -44}
+        - {x: 85, y: -23}
+        - {x: 81, y: -9}
+        - {x: 78, y: 13}
+        - {x: 90, y: 34}
+        - {x: 90, y: 55}
+        - {x: 85, y: 71}
+        - {x: 74, y: 84}
+        - {x: 55, y: 94}
+        - {x: 33, y: 101}
+        - {x: 26, y: 109}
+        - {x: 19, y: 111}
+        - {x: 7, y: 112}
+        - {x: -13, y: 112}
+        - {x: -25, y: 111}
+        - {x: -31, y: 110}
+        - {x: -56, y: 104}
+        - {x: -71, y: 92}
+        - {x: -83, y: 77}
+        - {x: -90, y: 63}
+        - {x: -90, y: 48}
+        - {x: -87, y: 41}
+        - {x: -70, y: 23}
+        - {x: -66, y: 14}
+        - {x: -68, y: -6}
+        - {x: -74, y: -23}
+        - {x: -77, y: -50}
+        - {x: -77, y: -59}
+        - {x: -66, y: -74}
+        - {x: -51, y: -84}
+        - {x: -36, y: -95}
+        - {x: -24, y: -102}
+        - {x: -6, y: -109}
+        - {x: 10, y: -111}
+        - {x: 30, y: -111}
+        - {x: 37, y: -108}
+        - {x: 50, y: -100}
+        - {x: 69, y: -83}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: a9beb76d5529bd54d818be5c8f0b22a7
+      internalID: 165230573434514714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_43
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 327
+        width: 382
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 172, y: -22}
+        - {x: 191, y: 3}
+        - {x: 191, y: 51}
+        - {x: 187, y: 63}
+        - {x: 157, y: 93}
+        - {x: 120, y: 116}
+        - {x: 100, y: 120}
+        - {x: 93, y: 131}
+        - {x: 85, y: 135}
+        - {x: -44, y: 135}
+        - {x: -99, y: 106}
+        - {x: -111, y: 88}
+        - {x: -110, y: 76}
+        - {x: -130, y: 72}
+        - {x: -138, y: 68}
+        - {x: -137, y: 56}
+        - {x: -136, y: 53}
+        - {x: -121, y: 55}
+        - {x: -160, y: 22}
+        - {x: -162, y: -1}
+        - {x: -191, y: -23}
+        - {x: -191, y: -54}
+        - {x: -148, y: -85}
+        - {x: -110, y: -106}
+        - {x: -70, y: -120}
+        - {x: -10, y: -135}
+        - {x: 30, y: -135}
+        - {x: 50, y: -134}
+        - {x: 77, y: -125}
+        - {x: 126, y: -69}
+        - {x: 150, y: -46}
+      - - {x: 184, y: -62}
+        - {x: 184, y: -78}
+        - {x: 186, y: -80}
+        - {x: 191, y: -80}
+        - {x: 191, y: -60}
+        - {x: 186, y: -60}
+      physicsShape:
+      - - {x: 92, y: -96}
+        - {x: 123, y: -66}
+        - {x: 148, y: -43}
+        - {x: 164, y: -26}
+        - {x: 190, y: 8}
+        - {x: 190, y: 37}
+        - {x: 186, y: 55}
+        - {x: 169, y: 76}
+        - {x: 154, y: 89}
+        - {x: 136, y: 93}
+        - {x: 136, y: 97}
+        - {x: 133, y: 103}
+        - {x: 122, y: 110}
+        - {x: 87, y: 120}
+        - {x: 83, y: 129}
+        - {x: 76, y: 134}
+        - {x: 69, y: 134}
+        - {x: 15, y: 133}
+        - {x: 11, y: 132}
+        - {x: 8, y: 131}
+        - {x: -10, y: 134}
+        - {x: -37, y: 134}
+        - {x: -60, y: 119}
+        - {x: -73, y: 114}
+        - {x: -92, y: 105}
+        - {x: -99, y: 101}
+        - {x: -107, y: 87}
+        - {x: -113, y: 70}
+        - {x: -127, y: 68}
+        - {x: -130, y: 65}
+        - {x: -130, y: 63}
+        - {x: -127, y: 60}
+        - {x: -114, y: 61}
+        - {x: -112, y: 57}
+        - {x: -138, y: 32}
+        - {x: -151, y: 25}
+        - {x: -158, y: 17}
+        - {x: -157, y: -2}
+        - {x: -182, y: -20}
+        - {x: -189, y: -26}
+        - {x: -189, y: -50}
+        - {x: -182, y: -56}
+        - {x: -165, y: -67}
+        - {x: -150, y: -79}
+        - {x: -108, y: -101}
+        - {x: -58, y: -119}
+        - {x: -47, y: -122}
+        - {x: -4, y: -131}
+        - {x: 49, y: -131}
+        - {x: 61, y: -126}
+        - {x: 76, y: -119}
+        - {x: 86, y: -109}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 36169aec5ddd44b47ae020c834355b9b
+      internalID: 5349615128887457363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_44
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 477
+        width: 228
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 85, y: 37.5}
+        - {x: 85, y: 50.5}
+        - {x: 65, y: 54.5}
+        - {x: 11, y: 78.5}
+        - {x: -8, y: 81.5}
+        - {x: -48, y: 81.5}
+        - {x: -59, y: 80.5}
+        - {x: -84, y: 70.5}
+        - {x: -114, y: 50.5}
+        - {x: -114, y: -8.5}
+        - {x: -113, y: -13.5}
+        - {x: -99, y: -31.5}
+        - {x: -99, y: -47.5}
+        - {x: -63, y: -66.5}
+        - {x: -31, y: -80.5}
+        - {x: -21, y: -81.5}
+        - {x: 59, y: -81.5}
+        - {x: 101, y: -63.5}
+        - {x: 114, y: -33.5}
+        - {x: 114, y: 20.5}
+      physicsShape:
+      - - {x: 91, y: -54.5}
+        - {x: 104, y: -35.5}
+        - {x: 110, y: -20.5}
+        - {x: 111, y: -5.5}
+        - {x: 111, y: 10.5}
+        - {x: 101, y: 19.5}
+        - {x: 88, y: 28.5}
+        - {x: 66, y: 47.5}
+        - {x: 50, y: 57.5}
+        - {x: 19, y: 66.5}
+        - {x: 13, y: 72.5}
+        - {x: 1, y: 75.5}
+        - {x: -50, y: 75.5}
+        - {x: -63, y: 74.5}
+        - {x: -79, y: 69.5}
+        - {x: -88, y: 59.5}
+        - {x: -105, y: 42.5}
+        - {x: -113, y: 22.5}
+        - {x: -113, y: 3.5}
+        - {x: -110, y: -4.5}
+        - {x: -106, y: -12.5}
+        - {x: -88, y: -37.5}
+        - {x: -76, y: -48.5}
+        - {x: -67, y: -55.5}
+        - {x: -23, y: -77.5}
+        - {x: -12, y: -79.5}
+        - {x: 11, y: -80.5}
+        - {x: 44, y: -80.5}
+        - {x: 53, y: -79.5}
+        - {x: 69, y: -73.5}
+        - {x: 79, y: -66.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 1f4f208bd3da08f41b3c2675832b31de
+      internalID: 5978569993380751965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_45
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 459
+        width: 206
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 49, y: -51}
+        - {x: 103, y: 5}
+        - {x: 103, y: 69}
+        - {x: 94, y: 82}
+        - {x: 71, y: 82}
+        - {x: 22, y: 73}
+        - {x: 9, y: 82}
+        - {x: -49, y: 82}
+        - {x: -58, y: 77}
+        - {x: -69, y: 68}
+        - {x: -87, y: 41}
+        - {x: -103, y: 23}
+        - {x: -103, y: -40}
+        - {x: -86, y: -65}
+        - {x: -68, y: -82}
+        - {x: -22, y: -82}
+        - {x: -2, y: -72}
+        - {x: 31, y: -63}
+        - {x: 32, y: -61}
+      physicsShape:
+      - - {x: 99, y: 7}
+        - {x: 103, y: 13}
+        - {x: 103, y: 38}
+        - {x: 98, y: 68}
+        - {x: 90, y: 77}
+        - {x: 69, y: 77}
+        - {x: 33, y: 69}
+        - {x: 14, y: 74}
+        - {x: -3, y: 81}
+        - {x: -23, y: 81}
+        - {x: -37, y: 79}
+        - {x: -52, y: 74}
+        - {x: -61, y: 69}
+        - {x: -66, y: 58}
+        - {x: -67, y: 47}
+        - {x: -85, y: 34}
+        - {x: -95, y: 22}
+        - {x: -101, y: 11}
+        - {x: -102, y: -4}
+        - {x: -102, y: -23}
+        - {x: -99, y: -35}
+        - {x: -84, y: -61}
+        - {x: -65, y: -79}
+        - {x: -61, y: -81}
+        - {x: -36, y: -81}
+        - {x: -28, y: -80}
+        - {x: 20, y: -57}
+        - {x: 50, y: -37}
+        - {x: 76, y: -17}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 61021a85a9539c04f90f8067ab971462
+      internalID: -6217398009576432910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_46
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 409
+        width: 220
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 90, y: -74}
+        - {x: 110, y: -46}
+        - {x: 110, y: -1}
+        - {x: 95, y: 17}
+        - {x: 92, y: 90}
+        - {x: 83, y: 94}
+        - {x: 25, y: 94}
+        - {x: 9, y: 93}
+        - {x: -25, y: 85}
+        - {x: -33, y: 69}
+        - {x: -71, y: 35}
+        - {x: -90, y: 10}
+        - {x: -107, y: -21}
+        - {x: -110, y: -34}
+        - {x: -110, y: -62}
+        - {x: -105, y: -91}
+        - {x: -74, y: -94}
+        - {x: 19, y: -94}
+        - {x: 25, y: -93}
+        - {x: 46, y: -86}
+        - {x: 50, y: -84}
+        - {x: 62, y: -80}
+      physicsShape:
+      - - {x: 67, y: -76}
+        - {x: 88, y: -64}
+        - {x: 104, y: -47}
+        - {x: 107, y: -38}
+        - {x: 107, y: -19}
+        - {x: 104, y: -8}
+        - {x: 90, y: 17}
+        - {x: 89, y: 55}
+        - {x: 87, y: 72}
+        - {x: 85, y: 80}
+        - {x: 83, y: 85}
+        - {x: 76, y: 92}
+        - {x: 65, y: 92}
+        - {x: 51, y: 91}
+        - {x: -2, y: 83}
+        - {x: -17, y: 81}
+        - {x: -28, y: 66}
+        - {x: -29, y: 61}
+        - {x: -46, y: 50}
+        - {x: -62, y: 37}
+        - {x: -67, y: 32}
+        - {x: -76, y: 18}
+        - {x: -81, y: 5}
+        - {x: -100, y: -17}
+        - {x: -105, y: -28}
+        - {x: -108, y: -37}
+        - {x: -108, y: -57}
+        - {x: -104, y: -73}
+        - {x: -97, y: -81}
+        - {x: -82, y: -90}
+        - {x: -64, y: -90}
+        - {x: -50, y: -92}
+        - {x: -10, y: -92}
+        - {x: 8, y: -91}
+        - {x: 21, y: -89}
+        - {x: 42, y: -84}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: d7f11102b20b38c40812e6496e681acb
+      internalID: -3006320908733258049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_47
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 475
+        width: 216
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 108, y: 0}
+        - {x: 75, y: 26}
+        - {x: 81, y: 31}
+        - {x: 83, y: 33}
+        - {x: 83, y: 50}
+        - {x: 65, y: 69}
+        - {x: 34, y: 83}
+        - {x: 17, y: 84}
+        - {x: -32, y: 84}
+        - {x: -48, y: 76}
+        - {x: -74, y: 62}
+        - {x: -96, y: 37}
+        - {x: -108, y: 11}
+        - {x: -108, y: -21}
+        - {x: -106, y: -24}
+        - {x: -97, y: -76}
+        - {x: -73, y: -84}
+        - {x: -4, y: -84}
+        - {x: 18, y: -82}
+        - {x: 67, y: -70}
+        - {x: 108, y: -34}
+      physicsShape:
+      - - {x: 93, y: -41}
+        - {x: 105, y: -32}
+        - {x: 106, y: -24}
+        - {x: 106, y: -9}
+        - {x: 95, y: 2}
+        - {x: 71, y: 22}
+        - {x: 72, y: 50}
+        - {x: 63, y: 62}
+        - {x: 49, y: 67}
+        - {x: 11, y: 76}
+        - {x: 0, y: 82}
+        - {x: -17, y: 84}
+        - {x: -25, y: 84}
+        - {x: -42, y: 73}
+        - {x: -57, y: 56}
+        - {x: -69, y: 55}
+        - {x: -76, y: 51}
+        - {x: -83, y: 34}
+        - {x: -90, y: 26}
+        - {x: -95, y: 21}
+        - {x: -105, y: 8}
+        - {x: -108, y: -3}
+        - {x: -108, y: -14}
+        - {x: -104, y: -22}
+        - {x: -89, y: -39}
+        - {x: -92, y: -64}
+        - {x: -81, y: -79}
+        - {x: -55, y: -82}
+        - {x: -17, y: -82}
+        - {x: 15, y: -79}
+        - {x: 53, y: -65}
+        - {x: 80, y: -48}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: b714022d8eb55c44dbe96867f2292c47
+      internalID: 2023475590168413849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_48
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 431
+        width: 213
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 81.5, y: -9}
+        - {x: 92.5, y: -6}
+        - {x: 106.5, y: 24}
+        - {x: 106.5, y: 41}
+        - {x: 91.5, y: 65}
+        - {x: 43.5, y: 83}
+        - {x: -53.5, y: 83}
+        - {x: -63.5, y: 78}
+        - {x: -75.5, y: 64}
+        - {x: -89.5, y: 28}
+        - {x: -106.5, y: -18}
+        - {x: -106.5, y: -55}
+        - {x: -87.5, y: -71}
+        - {x: -49.5, y: -83}
+        - {x: 46.5, y: -83}
+        - {x: 67.5, y: -71}
+        - {x: 82.5, y: -47}
+      - - {x: 102.5, y: 48}
+        - {x: 102.5, y: 46}
+        - {x: 104.5, y: 44}
+        - {x: 106.5, y: 44}
+        - {x: 106.5, y: 50}
+        - {x: 104.5, y: 50}
+      - - {x: 96.5, y: 58}
+        - {x: 94.5, y: 56}
+        - {x: 94.5, y: 54}
+        - {x: 96.5, y: 52}
+        - {x: 98.5, y: 52}
+        - {x: 100.5, y: 54}
+        - {x: 100.5, y: 56}
+        - {x: 98.5, y: 58}
+      - - {x: 102.5, y: 56}
+        - {x: 102.5, y: 54}
+        - {x: 104.5, y: 52}
+        - {x: 106.5, y: 52}
+        - {x: 106.5, y: 58}
+        - {x: 104.5, y: 58}
+      physicsShape:
+      - - {x: 76.5, y: -47}
+        - {x: 77.5, y: -36}
+        - {x: 76.5, y: -21}
+        - {x: 78.5, y: -7}
+        - {x: 84.5, y: 6}
+        - {x: 102.5, y: 27}
+        - {x: 104.5, y: 31}
+        - {x: 104.5, y: 35}
+        - {x: 98.5, y: 43}
+        - {x: 79.5, y: 56}
+        - {x: 62.5, y: 69}
+        - {x: 52.5, y: 75}
+        - {x: 23.5, y: 81}
+        - {x: -20.5, y: 81}
+        - {x: -36.5, y: 82}
+        - {x: -39.5, y: 82}
+        - {x: -50.5, y: 79}
+        - {x: -62.5, y: 73}
+        - {x: -68.5, y: 67}
+        - {x: -71.5, y: 62}
+        - {x: -73.5, y: 51}
+        - {x: -86.5, y: 25}
+        - {x: -91.5, y: 3}
+        - {x: -100.5, y: -15}
+        - {x: -105.5, y: -31}
+        - {x: -105.5, y: -41}
+        - {x: -100.5, y: -52}
+        - {x: -92.5, y: -59}
+        - {x: -77.5, y: -69}
+        - {x: -57.5, y: -77}
+        - {x: -48.5, y: -79}
+        - {x: -24.5, y: -81}
+        - {x: 28.5, y: -81}
+        - {x: 44.5, y: -78}
+        - {x: 58.5, y: -71}
+        - {x: 71.5, y: -59}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 2cf683e1cba18e54182fc403ae3b2de3
+      internalID: 2161056827019789590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_49
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 397
+        width: 252
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 126, y: -47}
+        - {x: 126, y: -8}
+        - {x: 116, y: 13}
+        - {x: 107, y: 21}
+        - {x: 90, y: 52}
+        - {x: 85, y: 69}
+        - {x: 66, y: 81}
+        - {x: 52, y: 93}
+        - {x: 25, y: 103}
+        - {x: -7, y: 103}
+        - {x: -17, y: 97}
+        - {x: -47, y: 78}
+        - {x: -64, y: 80}
+        - {x: -80, y: 63}
+        - {x: -100, y: 36}
+        - {x: -123, y: 0}
+        - {x: -126, y: -9}
+        - {x: -126, y: -41}
+        - {x: -95, y: -71}
+        - {x: -32, y: -103}
+        - {x: 77, y: -103}
+        - {x: 87, y: -99}
+        - {x: 92, y: -93}
+        - {x: 115, y: -69}
+      physicsShape:
+      - - {x: 120, y: -49}
+        - {x: 124, y: -40}
+        - {x: 125, y: -33}
+        - {x: 125, y: -19}
+        - {x: 110, y: 4}
+        - {x: 107, y: 12}
+        - {x: 98, y: 27}
+        - {x: 93, y: 40}
+        - {x: 88, y: 48}
+        - {x: 81, y: 57}
+        - {x: 67, y: 70}
+        - {x: 42, y: 92}
+        - {x: 19, y: 102}
+        - {x: 3, y: 102}
+        - {x: -1, y: 101}
+        - {x: -2, y: 95}
+        - {x: 0, y: 90}
+        - {x: -16, y: 86}
+        - {x: -36, y: 79}
+        - {x: -60, y: 67}
+        - {x: -85, y: 49}
+        - {x: -98, y: 32}
+        - {x: -105, y: 19}
+        - {x: -119, y: -2}
+        - {x: -125, y: -14}
+        - {x: -125, y: -34}
+        - {x: -117, y: -44}
+        - {x: -110, y: -50}
+        - {x: -93, y: -64}
+        - {x: -85, y: -70}
+        - {x: -73, y: -77}
+        - {x: -60, y: -85}
+        - {x: -42, y: -93}
+        - {x: -22, y: -99}
+        - {x: 9, y: -101}
+        - {x: 26, y: -102}
+        - {x: 72, y: -102}
+        - {x: 80, y: -99}
+        - {x: 88, y: -94}
+        - {x: 105, y: -71}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 24e3ba5ddbdd7af47b655a32bb648daa
+      internalID: 797839656504160734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_50
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 319
+        width: 249
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 100.5, y: -19}
+        - {x: 122.5, y: -4}
+        - {x: 124.5, y: 9}
+        - {x: 124.5, y: 55}
+        - {x: 93.5, y: 65}
+        - {x: -8.5, y: 65}
+        - {x: -66.5, y: 51}
+        - {x: -109.5, y: 52}
+        - {x: -124.5, y: 30}
+        - {x: -124.5, y: -5}
+        - {x: -114.5, y: -36}
+        - {x: -76.5, y: -65}
+        - {x: 54.5, y: -65}
+        - {x: 71.5, y: -49}
+        - {x: 89.5, y: -18}
+      physicsShape:
+      - - {x: 73.5, y: -29}
+        - {x: 85.5, y: -17}
+        - {x: 107.5, y: -4}
+        - {x: 116.5, y: 7}
+        - {x: 122.5, y: 19}
+        - {x: 123.5, y: 24}
+        - {x: 123.5, y: 39}
+        - {x: 122.5, y: 48}
+        - {x: 114.5, y: 54}
+        - {x: 82.5, y: 58}
+        - {x: 59.5, y: 63}
+        - {x: 12.5, y: 63}
+        - {x: -10.5, y: 59}
+        - {x: -29.5, y: 54}
+        - {x: -51.5, y: 50}
+        - {x: -80.5, y: 46}
+        - {x: -100.5, y: 43}
+        - {x: -112.5, y: 32}
+        - {x: -115.5, y: 27}
+        - {x: -115.5, y: 2}
+        - {x: -106.5, y: -20}
+        - {x: -93.5, y: -45}
+        - {x: -80.5, y: -58}
+        - {x: -71.5, y: -62}
+        - {x: -40.5, y: -63}
+        - {x: -17.5, y: -62}
+        - {x: 16.5, y: -64}
+        - {x: 44.5, y: -64}
+        - {x: 51.5, y: -61}
+        - {x: 53.5, y: -59}
+        - {x: 64.5, y: -44}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 62d915006c2f6fc4fbe858a439cca33e
+      internalID: -4920391141241789304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_51
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 317
+        width: 309
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 154.5, y: -48}
+        - {x: 154.5, y: -10}
+        - {x: 127.5, y: 32}
+        - {x: 104.5, y: 57}
+        - {x: 78.5, y: 64}
+        - {x: -26.5, y: 64}
+        - {x: -73.5, y: 61}
+        - {x: -136.5, y: 58}
+        - {x: -154.5, y: 53}
+        - {x: -154.5, y: 9}
+        - {x: -139.5, y: -30}
+        - {x: -86.5, y: -64}
+        - {x: 0.5, y: -64}
+        - {x: 71.5, y: -58}
+        - {x: 101.5, y: -62}
+        - {x: 140.5, y: -57}
+      physicsShape:
+      - - {x: 74.5, y: -54}
+        - {x: 124.5, y: -54}
+        - {x: 138.5, y: -53}
+        - {x: 143.5, y: -49}
+        - {x: 153.5, y: -44}
+        - {x: 153.5, y: -18}
+        - {x: 148.5, y: -11}
+        - {x: 134.5, y: 4}
+        - {x: 131.5, y: 15}
+        - {x: 123.5, y: 28}
+        - {x: 109.5, y: 42}
+        - {x: 99.5, y: 51}
+        - {x: 88.5, y: 58}
+        - {x: 61.5, y: 62}
+        - {x: 5.5, y: 62}
+        - {x: -46.5, y: 57}
+        - {x: -74.5, y: 56}
+        - {x: -134.5, y: 55}
+        - {x: -144.5, y: 51}
+        - {x: -153.5, y: 41}
+        - {x: -153.5, y: 16}
+        - {x: -136.5, y: -16}
+        - {x: -121.5, y: -29}
+        - {x: -89.5, y: -55}
+        - {x: -73.5, y: -63}
+        - {x: -44.5, y: -63}
+        - {x: -16.5, y: -59}
+        - {x: -9.5, y: -60}
+        - {x: 9.5, y: -58}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: feff50761952b95428da40ed8ac6a1fb
+      internalID: 5161782368166981299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_52
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 39
+        width: 385
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 138.5, y: -89.5}
+        - {x: 164.5, y: -69.5}
+        - {x: 185.5, y: -28.5}
+        - {x: 191.5, y: -17.5}
+        - {x: 192.5, y: 9.5}
+        - {x: 192.5, y: 76.5}
+        - {x: 163.5, y: 84.5}
+        - {x: 164.5, y: 94.5}
+        - {x: 150.5, y: 110.5}
+        - {x: 113.5, y: 125.5}
+        - {x: 55.5, y: 142.5}
+        - {x: -5.5, y: 142.5}
+        - {x: -43.5, y: 127.5}
+        - {x: -74.5, y: 121.5}
+        - {x: -97.5, y: 110.5}
+        - {x: -107.5, y: 98.5}
+        - {x: -128.5, y: 93.5}
+        - {x: -134.5, y: 80.5}
+        - {x: -178.5, y: 59.5}
+        - {x: -182.5, y: 29.5}
+        - {x: -191.5, y: 28.5}
+        - {x: -192.5, y: 27.5}
+        - {x: -192.5, y: -24.5}
+        - {x: -176.5, y: -39.5}
+        - {x: -159.5, y: -47.5}
+        - {x: -165.5, y: -67.5}
+        - {x: -163.5, y: -93.5}
+        - {x: -153.5, y: -105.5}
+        - {x: -131.5, y: -118.5}
+        - {x: -114.5, y: -134.5}
+        - {x: -101.5, y: -141.5}
+        - {x: -95.5, y: -142.5}
+        - {x: -33.5, y: -142.5}
+        - {x: 41.5, y: -120.5}
+        - {x: 58.5, y: -113.5}
+        - {x: 105.5, y: -111.5}
+      physicsShape:
+      - - {x: 56.5, y: -109.5}
+        - {x: 81.5, y: -101.5}
+        - {x: 93.5, y: -107.5}
+        - {x: 97.5, y: -107.5}
+        - {x: 102.5, y: -105.5}
+        - {x: 135.5, y: -85.5}
+        - {x: 150.5, y: -74.5}
+        - {x: 167.5, y: -55.5}
+        - {x: 182.5, y: -29.5}
+        - {x: 188.5, y: -12.5}
+        - {x: 188.5, y: 44.5}
+        - {x: 183.5, y: 53.5}
+        - {x: 182.5, y: 66.5}
+        - {x: 173.5, y: 76.5}
+        - {x: 160.5, y: 81.5}
+        - {x: 161.5, y: 92.5}
+        - {x: 146.5, y: 108.5}
+        - {x: 119.5, y: 114.5}
+        - {x: 89.5, y: 124.5}
+        - {x: 83.5, y: 125.5}
+        - {x: 71.5, y: 126.5}
+        - {x: 63.5, y: 121.5}
+        - {x: 52.5, y: 132.5}
+        - {x: 47.5, y: 136.5}
+        - {x: 36.5, y: 139.5}
+        - {x: 17.5, y: 139.5}
+        - {x: 1.5, y: 138.5}
+        - {x: -3.5, y: 136.5}
+        - {x: -21.5, y: 129.5}
+        - {x: -37.5, y: 125.5}
+        - {x: -55.5, y: 119.5}
+        - {x: -63.5, y: 117.5}
+        - {x: -83.5, y: 108.5}
+        - {x: -103.5, y: 95.5}
+        - {x: -120.5, y: 83.5}
+        - {x: -150.5, y: 66.5}
+        - {x: -168.5, y: 52.5}
+        - {x: -176.5, y: 30.5}
+        - {x: -183.5, y: 22.5}
+        - {x: -191.5, y: 8.5}
+        - {x: -191.5, y: -20.5}
+        - {x: -181.5, y: -30.5}
+        - {x: -157.5, y: -40.5}
+        - {x: -150.5, y: -55.5}
+        - {x: -161.5, y: -73.5}
+        - {x: -158.5, y: -96.5}
+        - {x: -153.5, y: -100.5}
+        - {x: -122.5, y: -113.5}
+        - {x: -103.5, y: -135.5}
+        - {x: -96.5, y: -139.5}
+        - {x: -88.5, y: -140.5}
+        - {x: -47.5, y: -140.5}
+        - {x: -36.5, y: -139.5}
+        - {x: -2.5, y: -128.5}
+        - {x: 28.5, y: -116.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 52704f9b1737b444186aac52eee3a1af
+      internalID: -6583844975616622881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_53
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 450
+        height: 297
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 11, y: -117.5}
+        - {x: 41, y: -120.5}
+        - {x: 51, y: -107.5}
+        - {x: 76, y: -94.5}
+        - {x: 96, y: -81.5}
+        - {x: 121, y: -72.5}
+        - {x: 146, y: -38.5}
+        - {x: 153, y: -40.5}
+        - {x: 188, y: -5.5}
+        - {x: 203, y: 10.5}
+        - {x: 204, y: 38.5}
+        - {x: 217, y: 40.5}
+        - {x: 225, y: 55.5}
+        - {x: 225, y: 80.5}
+        - {x: 220, y: 93.5}
+        - {x: 179, y: 114.5}
+        - {x: 146, y: 129.5}
+        - {x: 121, y: 142.5}
+        - {x: 83, y: 145.5}
+        - {x: 39, y: 142.5}
+        - {x: 8, y: 134.5}
+        - {x: -15, y: 142.5}
+        - {x: -49, y: 148.5}
+        - {x: -139, y: 148.5}
+        - {x: -150, y: 147.5}
+        - {x: -158, y: 141.5}
+        - {x: -177, y: 125.5}
+        - {x: -202, y: 95.5}
+        - {x: -219, y: 74.5}
+        - {x: -225, y: 56.5}
+        - {x: -225, y: 2.5}
+        - {x: -193, y: -41.5}
+        - {x: -181, y: -88.5}
+        - {x: -173, y: -119.5}
+        - {x: -126, y: -148.5}
+        - {x: -102, y: -148.5}
+        - {x: -96, y: -143.5}
+        - {x: -60, y: -139.5}
+        - {x: -7, y: -136.5}
+      physicsShape:
+      - - {x: 59, y: -97.5}
+        - {x: 78, y: -87.5}
+        - {x: 96, y: -76.5}
+        - {x: 112, y: -65.5}
+        - {x: 120, y: -59.5}
+        - {x: 139, y: -42.5}
+        - {x: 151, y: -26.5}
+        - {x: 163, y: -14.5}
+        - {x: 182, y: 1.5}
+        - {x: 194, y: 17.5}
+        - {x: 197, y: 25.5}
+        - {x: 198, y: 38.5}
+        - {x: 211, y: 50.5}
+        - {x: 215, y: 51.5}
+        - {x: 223, y: 57.5}
+        - {x: 223, y: 77.5}
+        - {x: 214, y: 84.5}
+        - {x: 203, y: 88.5}
+        - {x: 195, y: 95.5}
+        - {x: 177, y: 111.5}
+        - {x: 145, y: 124.5}
+        - {x: 125, y: 132.5}
+        - {x: 105, y: 136.5}
+        - {x: 82, y: 140.5}
+        - {x: 58, y: 140.5}
+        - {x: 40, y: 135.5}
+        - {x: 19, y: 131.5}
+        - {x: -9, y: 132.5}
+        - {x: -35, y: 139.5}
+        - {x: -48, y: 142.5}
+        - {x: -75, y: 146.5}
+        - {x: -91, y: 147.5}
+        - {x: -112, y: 147.5}
+        - {x: -119, y: 145.5}
+        - {x: -122, y: 142.5}
+        - {x: -135, y: 143.5}
+        - {x: -147, y: 143.5}
+        - {x: -152, y: 139.5}
+        - {x: -154, y: 136.5}
+        - {x: -154, y: 132.5}
+        - {x: -159, y: 126.5}
+        - {x: -182, y: 108.5}
+        - {x: -206, y: 82.5}
+        - {x: -218, y: 65.5}
+        - {x: -223, y: 48.5}
+        - {x: -224, y: 35.5}
+        - {x: -224, y: 10.5}
+        - {x: -218, y: 0.5}
+        - {x: -204, y: -7.5}
+        - {x: -192, y: -17.5}
+        - {x: -192, y: -33.5}
+        - {x: -190, y: -39.5}
+        - {x: -176, y: -67.5}
+        - {x: -175, y: -83.5}
+        - {x: -172, y: -97.5}
+        - {x: -167, y: -106.5}
+        - {x: -155, y: -119.5}
+        - {x: -142, y: -129.5}
+        - {x: -124, y: -136.5}
+        - {x: -114, y: -136.5}
+        - {x: -96, y: -137.5}
+        - {x: -76, y: -137.5}
+        - {x: -54, y: -132.5}
+        - {x: 11, y: -113.5}
+        - {x: 32, y: -108.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 9d4b3e5468e60c9498aa2960d2f5e9a9
+      internalID: 5994107053507089617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_54
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 27
+        width: 370
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 140, y: -105}
+        - {x: 163, y: -92}
+        - {x: 173, y: -56}
+        - {x: 178, y: -28}
+        - {x: 185, y: -11}
+        - {x: 185, y: 53}
+        - {x: 175, y: 77}
+        - {x: 166, y: 92}
+        - {x: 138, y: 112}
+        - {x: 112, y: 130}
+        - {x: 89, y: 141}
+        - {x: -37, y: 141}
+        - {x: -48, y: 138}
+        - {x: -98, y: 116}
+        - {x: -133, y: 102}
+        - {x: -147, y: 93}
+        - {x: -166, y: 68}
+        - {x: -180, y: 59}
+        - {x: -185, y: 37}
+        - {x: -185, y: -10}
+        - {x: -179, y: -27}
+        - {x: -169, y: -50}
+        - {x: -165, y: -78}
+        - {x: -153, y: -93}
+        - {x: -118, y: -110}
+        - {x: -75, y: -135}
+        - {x: -53, y: -141}
+        - {x: 33, y: -141}
+        - {x: 44, y: -139}
+        - {x: 124, y: -112}
+      physicsShape:
+      - - {x: 118, y: -111}
+        - {x: 136, y: -104}
+        - {x: 149, y: -94}
+        - {x: 158, y: -85}
+        - {x: 165, y: -72}
+        - {x: 167, y: -54}
+        - {x: 167, y: -37}
+        - {x: 180, y: -13}
+        - {x: 183, y: -1}
+        - {x: 184, y: 14}
+        - {x: 184, y: 45}
+        - {x: 172, y: 69}
+        - {x: 161, y: 86}
+        - {x: 142, y: 104}
+        - {x: 109, y: 126}
+        - {x: 79, y: 139}
+        - {x: 53, y: 139}
+        - {x: 42, y: 138}
+        - {x: 0, y: 139}
+        - {x: -37, y: 139}
+        - {x: -51, y: 131}
+        - {x: -60, y: 120}
+        - {x: -67, y: 120}
+        - {x: -82, y: 116}
+        - {x: -102, y: 111}
+        - {x: -120, y: 103}
+        - {x: -144, y: 85}
+        - {x: -160, y: 70}
+        - {x: -182, y: 32}
+        - {x: -184, y: 23}
+        - {x: -184, y: 1}
+        - {x: -182, y: -6}
+        - {x: -175, y: -24}
+        - {x: -166, y: -32}
+        - {x: -166, y: -44}
+        - {x: -161, y: -57}
+        - {x: -161, y: -76}
+        - {x: -146, y: -92}
+        - {x: -137, y: -96}
+        - {x: -126, y: -99}
+        - {x: -118, y: -101}
+        - {x: -106, y: -101}
+        - {x: -94, y: -114}
+        - {x: -79, y: -124}
+        - {x: -64, y: -132}
+        - {x: -47, y: -139}
+        - {x: 28, y: -139}
+        - {x: 41, y: -136}
+        - {x: 63, y: -126}
+        - {x: 88, y: -117}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 7ea0034a2d2a5a440a4aee2c07168122
+      internalID: 7044314408171723399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rocks_55
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 16
+        width: 550
+        height: 283
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: -8, y: -124.5}
+        - {x: 29, y: -112.5}
+        - {x: 49, y: -112.5}
+        - {x: 68, y: -103.5}
+        - {x: 97, y: -95.5}
+        - {x: 138, y: -82.5}
+        - {x: 185, y: -82.5}
+        - {x: 240, y: -65.5}
+        - {x: 260, y: -51.5}
+        - {x: 275, y: -47.5}
+        - {x: 275, y: 17.5}
+        - {x: 272, y: 22.5}
+        - {x: 233, y: 70.5}
+        - {x: 220, y: 70.5}
+        - {x: 173, y: 115.5}
+        - {x: 165, y: 132.5}
+        - {x: 124, y: 141.5}
+        - {x: 70, y: 141.5}
+        - {x: 36, y: 128.5}
+        - {x: -17, y: 118.5}
+        - {x: -49, y: 109.5}
+        - {x: -88, y: 87.5}
+        - {x: -129, y: 86.5}
+        - {x: -134, y: 77.5}
+        - {x: -159, y: 73.5}
+        - {x: -184, y: 74.5}
+        - {x: -226, y: 56.5}
+        - {x: -260, y: 14.5}
+        - {x: -263, y: 3.5}
+        - {x: -267, y: -28.5}
+        - {x: -275, y: -36.5}
+        - {x: -275, y: -81.5}
+        - {x: -261, y: -89.5}
+        - {x: -257, y: -96.5}
+        - {x: -225, y: -112.5}
+        - {x: -178, y: -129.5}
+        - {x: -155, y: -133.5}
+        - {x: -133, y: -141.5}
+        - {x: -104, y: -141.5}
+        - {x: -77, y: -140.5}
+        - {x: -65, y: -141.5}
+        - {x: -29, y: -141.5}
+      - - {x: -10, y: 126.5}
+        - {x: -12, y: 124.5}
+        - {x: -12, y: 122.5}
+        - {x: -10, y: 120.5}
+        - {x: -8, y: 120.5}
+        - {x: -6, y: 122.5}
+        - {x: -6, y: 124.5}
+        - {x: -8, y: 126.5}
+      - - {x: -2, y: 126.5}
+        - {x: -4, y: 124.5}
+        - {x: -4, y: 122.5}
+        - {x: -2, y: 120.5}
+        - {x: 0, y: 120.5}
+        - {x: 2, y: 122.5}
+        - {x: 2, y: 124.5}
+        - {x: 0, y: 126.5}
+      physicsShape:
+      - - {x: 13, y: -113.5}
+        - {x: 21, y: -111.5}
+        - {x: 37, y: -106.5}
+        - {x: 52, y: -102.5}
+        - {x: 60, y: -100.5}
+        - {x: 87, y: -91.5}
+        - {x: 119, y: -83.5}
+        - {x: 128, y: -80.5}
+        - {x: 137, y: -78.5}
+        - {x: 148, y: -78.5}
+        - {x: 160, y: -79.5}
+        - {x: 177, y: -77.5}
+        - {x: 186, y: -76.5}
+        - {x: 242, y: -54.5}
+        - {x: 263, y: -43.5}
+        - {x: 271, y: -35.5}
+        - {x: 274, y: -28.5}
+        - {x: 274, y: 5.5}
+        - {x: 271, y: 15.5}
+        - {x: 266, y: 22.5}
+        - {x: 252, y: 39.5}
+        - {x: 234, y: 56.5}
+        - {x: 216, y: 68.5}
+        - {x: 198, y: 86.5}
+        - {x: 187, y: 98.5}
+        - {x: 171, y: 113.5}
+        - {x: 142, y: 129.5}
+        - {x: 132, y: 134.5}
+        - {x: 121, y: 138.5}
+        - {x: 112, y: 139.5}
+        - {x: 94, y: 140.5}
+        - {x: 81, y: 140.5}
+        - {x: 73, y: 137.5}
+        - {x: 58, y: 131.5}
+        - {x: 41, y: 126.5}
+        - {x: -3, y: 116.5}
+        - {x: -21, y: 110.5}
+        - {x: -33, y: 108.5}
+        - {x: -46, y: 104.5}
+        - {x: -64, y: 96.5}
+        - {x: -87, y: 82.5}
+        - {x: -90, y: 82.5}
+        - {x: -113, y: 78.5}
+        - {x: -133, y: 73.5}
+        - {x: -143, y: 72.5}
+        - {x: -158, y: 71.5}
+        - {x: -171, y: 66.5}
+        - {x: -176, y: 71.5}
+        - {x: -188, y: 69.5}
+        - {x: -201, y: 62.5}
+        - {x: -214, y: 50.5}
+        - {x: -220, y: 49.5}
+        - {x: -227, y: 44.5}
+        - {x: -228, y: 39.5}
+        - {x: -256, y: 12.5}
+        - {x: -260, y: 1.5}
+        - {x: -265, y: -32.5}
+        - {x: -273, y: -39.5}
+        - {x: -273, y: -65.5}
+        - {x: -271, y: -69.5}
+        - {x: -258, y: -83.5}
+        - {x: -245, y: -94.5}
+        - {x: -233, y: -99.5}
+        - {x: -219, y: -106.5}
+        - {x: -202, y: -113.5}
+        - {x: -194, y: -116.5}
+        - {x: -171, y: -125.5}
+        - {x: -163, y: -127.5}
+        - {x: -139, y: -131.5}
+        - {x: -116, y: -134.5}
+        - {x: -78, y: -134.5}
+        - {x: -55, y: -132.5}
+        - {x: -39, y: -129.5}
+        - {x: -10, y: -121.5}
+      tessellationDetail: 0.15
+      bones: []
+      spriteID: 6926a6a611c3e7646a9cac2922eb6ff6
+      internalID: 7397552779648209645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1a81ec945206efc4c8cdcd4652f00316
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rocks_0: -2705597995764985619
+      rocks_1: 8032301891362702160
+      rocks_10: -5748061094662017199
+      rocks_11: 6353385552450186822
+      rocks_12: 6750611467916827374
+      rocks_13: 281760726442044659
+      rocks_14: 5395025830516228126
+      rocks_15: 1146189245206979319
+      rocks_16: -5877506413909735477
+      rocks_17: 2397543651997770057
+      rocks_18: -6279317893585579963
+      rocks_19: 4633743580835569794
+      rocks_2: -1916236507332333500
+      rocks_20: 654399432496466302
+      rocks_21: 3184120798885481848
+      rocks_22: 1901294962745628600
+      rocks_23: -4196514101131072696
+      rocks_24: 4684843303557127733
+      rocks_25: -1514167740159850766
+      rocks_26: -2110576210301090644
+      rocks_27: 5394165280109673265
+      rocks_28: -2739157520156667831
+      rocks_29: 2978954164446355653
+      rocks_3: -3327394054111465296
+      rocks_30: 1907366778859940601
+      rocks_31: 1801306861494899282
+      rocks_32: 6981273598449576002
+      rocks_33: -6578407224070321046
+      rocks_34: 9056807308527481448
+      rocks_35: 7373911083907277864
+      rocks_36: -6041930920594877743
+      rocks_37: -6865166781117211991
+      rocks_38: 673556996757511284
+      rocks_39: -575877521278400394
+      rocks_4: -4801779533427383079
+      rocks_40: 1658083225304199909
+      rocks_41: 3508955196352692111
+      rocks_42: 165230573434514714
+      rocks_43: 5349615128887457363
+      rocks_44: 5978569993380751965
+      rocks_45: -6217398009576432910
+      rocks_46: -3006320908733258049
+      rocks_47: 2023475590168413849
+      rocks_48: 2161056827019789590
+      rocks_49: 797839656504160734
+      rocks_5: 7298283456765205186
+      rocks_50: -4920391141241789304
+      rocks_51: 5161782368166981299
+      rocks_52: -6583844975616622881
+      rocks_53: 5994107053507089617
+      rocks_54: 7044314408171723399
+      rocks_55: 7397552779648209645
+      rocks_6: 6121542324556834107
+      rocks_7: 7099062288176452497
+      rocks_8: -8333436651470688534
+      rocks_9: -8501297529017742733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
