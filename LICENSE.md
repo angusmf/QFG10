@@ -29,7 +29,9 @@ Notwithstanding Section 2, you are expressly permitted to:
 You may also create and distribute edited, remixed, or transformed versions
 of such gameplay recordings, including compilations, highlight reels, and
 derivative video works, provided that:
-- Such content is based on your own gameplay
+- Such content is based on gameplay of the Game, whether recorded by you
+  or by others, provided you have the rights or permission to use such
+  recordings where required
 - The content does not include standalone distribution of game assets
 - The content does not substitute for or compete with the Game itself
 
@@ -41,6 +43,11 @@ on the Game, including but not limited to:
 - Mods
 - Non-commercial remixes
 - Non-commercial videos and other creative works
+
+This includes the right to fork the repository and to build, distribute,
+and share non-commercial builds of the Game and derivative works, provided
+that such builds are distributed free of charge and do not include any
+commercialization.
 
 Such fan works must be distributed free of charge and may not be used to
 generate revenue, except as permitted under Section 3 for gameplay videos
