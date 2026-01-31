@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
+using Unity.Netcode;
 
-public class PhysicsObject : MonoBehaviour
+public class KinematicPhysicsObject : NetworkBehaviour
 {
     [SerializeField]
     private float minGroundNormalY = .65f;
@@ -21,9 +22,6 @@ public class PhysicsObject : MonoBehaviour
     private RaycastHit2D[] hitBuffer = new RaycastHit2D[16];
     private List<RaycastHit2D> hitBufferList = new List<RaycastHit2D>(16);
 
-
-
-
     private const float minMoveDistance = 0.001f;
     private const float shellRadius = 0.01f;
 
@@ -42,7 +40,8 @@ public class PhysicsObject : MonoBehaviour
 
     private void Update()
     {
-        DoUpdate();
+        if (IsOwner)
+            DoUpdate();
     }
 
     protected virtual void DoUpdate()

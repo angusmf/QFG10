@@ -1,7 +1,8 @@
 using System;
 using UnityEngine;
+using Unity.Netcode;
 
-public class PlayerController : PhysicsObject
+public class KinematicPlayerController : KinematicPhysicsObject
 {
     public float maxSpeed = 4;
     public float jumpForce = 7;
