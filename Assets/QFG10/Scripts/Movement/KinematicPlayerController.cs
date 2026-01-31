@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using Unity.Netcode;
 
 public class KinematicPlayerController : KinematicPhysicsObject
 {
