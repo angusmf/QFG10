@@ -126,6 +126,16 @@ static class BuildCommand
         return BuildOptions.None;
     }
 
+    static bool GetServerSubtarget()
+    {
+        if (TryGetEnv(BUILD_OPTIONS_ENV_VAR, out string envVar))
+        {
+            if (envVar.ToLower().Contains("subtarget_server"))
+                return true;
+        }
+        return false;
+    }
+
     // https://stackoverflow.com/questions/1082532/how-to-tryparse-for-enum-value
     static bool TryConvertToEnum<TEnum>(this string strEnumValue, out TEnum value)
     {
@@ -189,7 +199,15 @@ static class BuildCommand
 
         SetScriptingBackendFromEnv(buildTarget);
 
-        var buildReport = BuildPipeline.BuildPlayer(GetEnabledScenes(), fixedBuildPath, buildTarget, buildOptions);
+        BuildPlayerOptions buildPlayerOptions = new BuildPlayerOptions();
+        buildPlayerOptions.scenes = GetEnabledScenes();
+        buildPlayerOptions.target = buildTarget;
+        buildPlayerOptions.options = GetBuildOptions();
+        buildPlayerOptions.locationPathName = fixedBuildPath;
+        if (GetServerSubtarget()) buildPlayerOptions.subtarget = (int)StandaloneBuildSubtarget.Server;
+
+
+        var buildReport = BuildPipeline.BuildPlayer(buildPlayerOptions);
 
         if (buildReport.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
             throw new Exception($"Build ended with {buildReport.summary.result} status");
