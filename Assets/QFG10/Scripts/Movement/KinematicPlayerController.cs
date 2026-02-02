@@ -10,11 +10,24 @@ public class KinematicPlayerController : KinematicPhysicsObject
     private SpriteRenderer spriteRenderer;
     private Animator animator;
 
+    NetworkVariable<bool> flipped = new(false, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Awake()
     {
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         animator = GetComponentInChildren<Animator>();
+    }
+
+    public override void OnNetworkSpawn ()
+    {
+        base.OnNetworkSpawn ();
+        flipped.OnValueChanged += OnFlipped;
+    }
+
+    private void OnFlipped(bool previousValue, bool newValue)
+    {
+        spriteRenderer.flipX = newValue;
     }
 
     protected override void DoUpdate()
@@ -42,9 +55,10 @@ public class KinematicPlayerController : KinematicPhysicsObject
     {
         bool flipSprite = Mathf.Abs(move.x) > .01f && spriteRenderer.flipX ? move.x > 0 : move.x < 0;
         if (flipSprite)
+        {
             spriteRenderer.flipX = !spriteRenderer.flipX;
-
-
+            flipped.Value = spriteRenderer.flipX;
+        }
     }
 
 
