@@ -29,7 +29,7 @@ static class BuildCommand
         return null;
     }
 
-    static string[] GetEnabledScenes()
+    public static string[] GetEnabledScenes()
     {
         return (
             from scene in EditorBuildSettings.scenes
