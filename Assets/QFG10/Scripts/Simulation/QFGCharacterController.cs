@@ -79,7 +79,10 @@ namespace QFG10.Simulation
         {
             if (!flippable) return;
 
-            flipped.Value = Mathf.Abs(move.x) > .01f && flipped.Value ? move.x > 0 : move.x < 0;
+            if (Mathf.Abs(move.x) > .01f)
+            {
+                flipped.Value = move.x < 0;
+            }
         }
     }
 }
