@@ -1,3 +1,4 @@
+using QFG10.Simulation;
 using System;
 using UnityEngine;
 
@@ -7,34 +8,11 @@ namespace QFG10.Input
     {
         public Vector2 Movement => _movement;
 
-        //public bool JumpWasPressed { get
-        //    { if (_jumpWasPressed)
-        //        {
-        //            _jumpWasPressed = false;
-        //            return true;
-        //        }
-        //        return false;
-        //    }
-        //}
-
         public bool JumpWasPressed => _jumpWasPressed;
 
         public bool JumpIsHeld => _jumpIsHeld;
 
         public bool JumpWasReleased => _jumpWasReleased;
-
-        //public bool JumpWasReleased
-        //{
-        //    get
-        //    {
-        //        if (_jumpWasReleased)
-        //        {
-        //            _jumpWasReleased = false;
-        //            return true;
-        //        }
-        //        return false;
-        //    }
-        //}
 
         private Vector2 _movement;
         private bool _jumpWasPressed;

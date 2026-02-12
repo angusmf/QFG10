@@ -12,9 +12,10 @@ namespace QFG10.Input {
             InputManager = GetComponent<NPCInputManager>();
         }
 
-        private void Update()
+        private async void Update()
         {
             InputManager.PressJump();
+            await UniTask.Delay(100);
         }
     }
 }

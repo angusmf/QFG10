@@ -22,19 +22,19 @@ namespace QFG10.Simulation
         private NPCInputManager nPCInputManager;
         private NetworkObject networkObject;
 
-        private CharacterSpriteManager spriteManager;
+        private CharacterSpriteManager characterSpriteManager;
 
         private void Awake()
         {
             nPCInputManager = GetComponent<NPCInputManager>();
             networkObject = GetComponent<NetworkObject>();
-            spriteManager = GetComponentInChildren<CharacterSpriteManager>();
+            characterSpriteManager = GetComponentInChildren<CharacterSpriteManager>();
         }
 
         public override void OnNetworkSpawn()
         {
             base.OnNetworkSpawn();
-            flipped.OnValueChanged += spriteManager.OnFlipped;
+            flipped.OnValueChanged += characterSpriteManager.OnFlipped;
             SetController();
         }
 
