@@ -3,7 +3,7 @@ using UnityEngine;
 using Unity.Netcode;
 using QFG10.Input;
 
-namespace QFG10.Simulation
+namespace QFG10.Simulation.Characters
 {
     public class QFGCharacterController : KinematicPhysicsObject
     {

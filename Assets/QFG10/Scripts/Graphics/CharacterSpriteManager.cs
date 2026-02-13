@@ -1,4 +1,5 @@
 using QFG10.Simulation;
+using QFG10.Simulation.Characters;
 using System;
 using UnityEngine;
 using UnityEngine.UI;
