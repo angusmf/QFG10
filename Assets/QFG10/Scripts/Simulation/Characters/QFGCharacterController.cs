@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using Unity.Netcode;
 using QFG10.Input;
+using QFG10.Simulation.Characters.Abilities;
 
 namespace QFG10.Simulation.Characters
 {
@@ -24,11 +25,14 @@ namespace QFG10.Simulation.Characters
 
         private CharacterSpriteManager characterSpriteManager;
 
+        private AbilityBase[] abilities = new AbilityBase[0];
+
         private void Awake()
         {
             nPCInputManager = GetComponent<NPCInputManager>();
             networkObject = GetComponent<NetworkObject>();
             characterSpriteManager = GetComponentInChildren<CharacterSpriteManager>();
+            abilities = GetComponentsInChildren<AbilityBase>();
         }
 
         public override void OnNetworkSpawn()
@@ -73,6 +77,9 @@ namespace QFG10.Simulation.Characters
             FlipCharacter(move);
 
             targetVelocity = move * maxSpeed;
+
+            foreach(var ability in abilities)
+                ability.UpdateAbility();
         }
 
         private void FlipCharacter(Vector2 move)

@@ -3,9 +3,11 @@ using UnityEngine;
 
 namespace QFG10.Simulation.Characters.Abilities
 {
-    public class AbilityFlip : MonoBehaviour, IAbility
+    public class AbilityFlip : AbilityBase
     {
-        public void UpdateAbility()
-        { }
+        public override void UpdateAbility()
+        {
+            base.UpdateAbility();
+        }
     }
 }
