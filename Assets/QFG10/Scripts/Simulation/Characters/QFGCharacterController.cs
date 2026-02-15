@@ -8,10 +8,7 @@ namespace QFG10.Simulation.Characters
 {
     public class QFGCharacterController : KinematicPhysicsObject
     {
-        public IControllerInput ControllerInput => controllerInput;
-        
-        public float maxSpeed = 4;
-
+        public IControllerInput ControllerInput => controllerInput;       
 
         private IControllerInput controllerInput;
         private NPCInputManager nPCInputManager;
@@ -24,7 +21,6 @@ namespace QFG10.Simulation.Characters
         private void Awake()
         {
             nPCInputManager = GetComponent<NPCInputManager>();
-
             abilities = GetComponentsInChildren<AbilityBase>();
         }
 
@@ -55,12 +51,6 @@ namespace QFG10.Simulation.Characters
 
         protected override void DoUpdate()
         {
-            Vector2 move = Vector2.zero;
-
-            move = controllerInput.Movement;
-
-            targetVelocity = move * maxSpeed;
-
             foreach(var ability in abilities)
                 ability.UpdateAbility();
         }

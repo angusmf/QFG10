@@ -62,6 +62,8 @@ namespace QFG10.Simulation
 
         public void SetVelocity(Vector2 velocity)
             => this.velocity = velocity;
+        public void SetTargetVelocity(Vector2 targetVelocity)
+            => this.targetVelocity = targetVelocity;
 
         private void FixedUpdate()
         {
