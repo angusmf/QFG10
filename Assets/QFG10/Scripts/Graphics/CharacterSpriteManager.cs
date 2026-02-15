@@ -11,8 +11,6 @@ public class CharacterSpriteManager : MonoBehaviour
 
     private QFGCharacterController controller;
 
-    private bool flipped = false;
-
     private void Awake()
     {
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
@@ -22,8 +20,8 @@ public class CharacterSpriteManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        SetAnimationProperties();
-        FlipCharacter();
+        if(controller.IsOwner)
+            SetAnimationProperties();
     }
 
     private void SetAnimationProperties()
@@ -31,17 +29,14 @@ public class CharacterSpriteManager : MonoBehaviour
         animator.SetFloat("Speed", Mathf.Abs(controller.Velocity.x));
     }
 
-    private void FlipCharacter()
+    private void FlipSprite(bool flipped)
     {
-        if (controller.Flipped != flipped)
-        {
             spriteRenderer.flipX = !spriteRenderer.flipX;
             flipped = !flipped;
-        }
     }
 
     internal void OnFlipped(bool previousValue, bool newValue)
     {
-        FlipCharacter();
+        FlipSprite(newValue);
     }
 }

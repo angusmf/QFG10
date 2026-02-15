@@ -13,8 +13,7 @@ namespace QFG10.Input
     }
 
     public class PlayerInputManager : MonoBehaviour, IControllerInput
-    {
-        
+    {        
         public static PlayerInputManager Instance { get; private set; }
         
         public static PlayerInput PlayerInput;

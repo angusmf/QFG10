@@ -18,6 +18,7 @@ namespace QFG10.Simulation
         protected Vector2 velocity;
 
         public Vector2 Velocity => velocity;
+        public bool IsGrounded => grounded;
 
 
         private Vector2 groundNormal;
@@ -52,6 +53,15 @@ namespace QFG10.Simulation
         {
 
         }
+
+        public void SetXVelocity(float x)
+            => velocity = new Vector2(x, velocity.y);
+
+        public void SetYVelocity(float y)
+            => velocity = new Vector2(velocity.x, y);
+
+        public void SetVelocity(Vector2 velocity)
+            => this.velocity = velocity;
 
         private void FixedUpdate()
         {

@@ -8,16 +8,10 @@ namespace QFG10.Simulation.Characters
 {
     public class QFGCharacterController : KinematicPhysicsObject
     {
-        [SerializeField]
-        private bool flippable = true;
-        public bool Flippable => flippable;
-
-        public bool Flipped => flipped.Value;
+        public IControllerInput ControllerInput => controllerInput;
         
         public float maxSpeed = 4;
-        public float jumpForce = 7;
 
-        private NetworkVariable<bool> flipped = new(false, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
 
         private IControllerInput controllerInput;
         private NPCInputManager nPCInputManager;
@@ -30,23 +24,23 @@ namespace QFG10.Simulation.Characters
         private void Awake()
         {
             nPCInputManager = GetComponent<NPCInputManager>();
-            networkObject = GetComponent<NetworkObject>();
-            characterSpriteManager = GetComponentInChildren<CharacterSpriteManager>();
+
             abilities = GetComponentsInChildren<AbilityBase>();
         }
 
         public override void OnNetworkSpawn()
         {
             base.OnNetworkSpawn();
-            flipped.OnValueChanged += characterSpriteManager.OnFlipped;
-            SetController();
+            SetInputSource();
+            foreach (var ability in abilities)
+                ability.Init(this, controllerInput);
         }
 
-        private void SetController()
+        private void SetInputSource()
         {
-            if (networkObject.IsOwner)
+            if (IsOwner)
             {
-                if (networkObject.IsLocalPlayer)
+                if (IsLocalPlayer)
                 {
                     nPCInputManager.enabled = false;
                     controllerInput = PlayerInputManager.Instance;
@@ -65,31 +59,10 @@ namespace QFG10.Simulation.Characters
 
             move = controllerInput.Movement;
 
-            if (controllerInput.JumpWasPressed && grounded)
-            {
-                velocity.y = jumpForce;
-            }
-            else if (controllerInput.JumpWasReleased)
-            {
-                if (velocity.y > 0) velocity.y = 0.5f;
-            }
-
-            FlipCharacter(move);
-
             targetVelocity = move * maxSpeed;
 
             foreach(var ability in abilities)
                 ability.UpdateAbility();
-        }
-
-        private void FlipCharacter(Vector2 move)
-        {
-            if (!flippable) return;
-
-            if (Mathf.Abs(move.x) > .01f)
-            {
-                flipped.Value = move.x < 0;
-            }
         }
     }
 }
