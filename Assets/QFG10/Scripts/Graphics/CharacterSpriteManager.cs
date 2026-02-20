@@ -4,39 +4,38 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class CharacterSpriteManager : MonoBehaviour
+namespace QFG10.Graphics
 {
-    private SpriteRenderer spriteRenderer;
-    private Animator animator;
 
-    private QFGCharacterController controller;
+    public class CharacterSpriteManager : MonoBehaviour
+    {
+        private SpriteRenderer spriteRenderer;
+        private Animator animator;
 
-    private void Awake()
-    {
-        spriteRenderer = GetComponentInChildren<SpriteRenderer>();
-        animator = GetComponentInChildren<Animator>();
-        controller = gameObject.GetComponentInParent<QFGCharacterController>();
-    }
-    // Update is called once per frame
-    void Update()
-    {
-        if(controller.IsOwner)
-            SetAnimationProperties();
-    }
+        private QFGCharacterController controller;
 
-    private void SetAnimationProperties()
-    {
-        animator.SetFloat("Speed", Mathf.Abs(controller.Velocity.x));
-    }
+        private void Awake()
+        {
+            spriteRenderer = GetComponentInChildren<SpriteRenderer>();
+            animator = GetComponentInChildren<Animator>();
+            controller = gameObject.GetComponentInParent<QFGCharacterController>();
+            controller.ActionFlip += FlipSprite;
+        }
+        // Update is called once per frame
+        void Update()
+        {
+            if (controller.IsOwner)
+                SetAnimationProperties();
+        }
 
-    private void FlipSprite(bool flipped)
-    {
-            spriteRenderer.flipX = !spriteRenderer.flipX;
-            flipped = !flipped;
-    }
+        private void SetAnimationProperties()
+        {
+            animator.SetFloat("Speed", Mathf.Abs(controller.Velocity.x));
+        }
 
-    internal void OnFlipped(bool previousValue, bool newValue)
-    {
-        FlipSprite(newValue);
+        private void FlipSprite(bool flipped)
+        {
+            spriteRenderer.flipX = flipped;
+        }
     }
 }

@@ -16,10 +16,8 @@ namespace QFG10.Simulation
         protected Vector2 targetVelocity;
         protected bool grounded;
         protected Vector2 velocity;
-
         public Vector2 Velocity => velocity;
         public bool IsGrounded => grounded;
-
 
         private Vector2 groundNormal;
         private Rigidbody2D rb2D;

@@ -1,6 +1,9 @@
 using QFG10.Simulation.Characters.Abilities;
+using QFG10.Graphics;
 using Unity.Netcode;
 using UnityEngine;
+using Cysharp.Threading;
+using Cysharp.Threading.Tasks;
 
 namespace QFG10.Simulation.Characters.Abilities
 {
@@ -8,11 +11,18 @@ namespace QFG10.Simulation.Characters.Abilities
     {
         private NetworkVariable<bool> flipped = new(false, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
 
-        public override void OnNetworkSpawn()
+        public async override void OnNetworkSpawn()
         {
             base.OnNetworkSpawn();
-            flipped.OnValueChanged += controller.GetComponentInChildren<CharacterSpriteManager>().OnFlipped;
+
+            await UniTask.WaitUntil(() => controller != null);
+            var characterSpriteManager = controller.GetComponentInChildren<CharacterSpriteManager>();
+            flipped.OnValueChanged += OnFlipped;
+            OnFlipped(false, flipped.Value);
         }
+
+        private void OnFlipped(bool prevVal, bool newVal)
+            => controller.FlipCharacter(newVal);
 
         public override void UpdateAbility()
         {

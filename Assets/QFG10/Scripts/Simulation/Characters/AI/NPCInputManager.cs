@@ -4,21 +4,8 @@ using UnityEngine;
 
 namespace QFG10.Input
 {
-    public class NPCInputManager : MonoBehaviour, IControllerInput
+    public class NPCInputManager : BaseInputManager
     {
-        public Vector2 Movement => _movement;
-
-        public bool JumpWasPressed => _jumpWasPressed;
-
-        public bool JumpIsHeld => _jumpIsHeld;
-
-        public bool JumpWasReleased => _jumpWasReleased;
-
-        private Vector2 _movement;
-        private bool _jumpWasPressed;
-        private bool _jumpWasReleased;
-        private bool _jumpIsHeld;
-
         private void LateUpdate()
         {
             ClearInputs();

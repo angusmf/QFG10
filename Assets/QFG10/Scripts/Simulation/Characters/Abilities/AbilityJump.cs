@@ -16,7 +16,8 @@ namespace QFG10.Simulation.Characters.Abilities
             }
             else if (controllerInput.JumpWasReleased)
             {
-                if (controller.Velocity.y > 0) controller.SetYVelocity(0.5f);
+                if (controller.Velocity.y > 0)
+                    controller.SetYVelocity(0.5f);
             }
         }
     }
