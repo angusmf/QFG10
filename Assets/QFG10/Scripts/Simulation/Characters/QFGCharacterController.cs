@@ -2,7 +2,9 @@ using QFG10.Graphics;
 using QFG10.Input;
 using QFG10.Simulation.Characters.Abilities;
 using System;
+using System.Collections.Generic;
 using Unity.Netcode;
+using System.Linq;
 
 namespace QFG10.Simulation.Characters
 {
@@ -13,7 +15,7 @@ namespace QFG10.Simulation.Characters
         private NPCInputManager nPCInputManager;
         private NetworkObject networkObject;
         private CharacterSpriteManager characterSpriteManager;
-        private AbilityBase[] abilities;
+        private List<AbilityBase> abilities;
 
         public Action<bool> ActionFlip;
 
@@ -37,10 +39,14 @@ namespace QFG10.Simulation.Characters
             GetComponent<NetworkObject>().SetOwnershipStatus(NetworkObject.OwnershipStatus.Transferable);
         }
 
+        public bool HasAbility(Type ability)
+        {
+            return abilities.Any((a) => ability.IsAssignableFrom(a.GetType())); 
+        }
         private void InitAbilities()
         {
-            abilities = GetComponentsInChildren<AbilityBase>();
-            foreach (var ability in abilities)            
+            abilities = GetComponentsInChildren<AbilityBase>().ToList();
+            foreach (var ability in abilities)
                 ability.Init(this, controllerInput);
         }
 
@@ -72,7 +78,7 @@ namespace QFG10.Simulation.Characters
 
         public void FlipCharacter(bool flipped)
         {
-            ActionFlip.Invoke(flipped);
+            ActionFlip(flipped);
         }
           
     }

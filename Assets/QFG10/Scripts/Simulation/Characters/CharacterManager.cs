@@ -18,13 +18,15 @@ namespace QFG10.Simulation.Characters
             CharacterManager.currentCharacter = currentCharacter;
         }
 
-        internal static void SwitchChars(NetworkObject targetChar)
+        internal static void SwitchCharacters(ulong targetCharacter, ulong previousCharacter)
         {
-            if (targetChar.RequestOwnership() == NetworkObject.OwnershipRequestStatus.RequestSent)
-                currentCharacter.RemoveOwnership();
-            else
-                Debug.LogError($"{typeof(CharacterManager)}.{nameof(SwitchChars)}" +
-                    $" RequestOwnership failed. Current character is still assigned to the player");
+            throw new NotImplementedException();
+
+            //if (targetChar.RequestOwnership() == NetworkObject.OwnershipRequestStatus.RequestSent)
+            //    currentCharacter.RemoveOwnership();
+            //else
+            //    Debug.LogError($"{typeof(CharacterManager)}.{nameof(SwitchChars)}" +
+            //        $" RequestOwnership failed. Current character is still assigned to the player");
         }
     }
 }
