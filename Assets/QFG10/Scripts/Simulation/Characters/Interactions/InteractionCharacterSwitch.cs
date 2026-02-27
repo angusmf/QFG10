@@ -8,8 +8,6 @@ namespace QFG10.Simulation.Characters.Interactions
 {
     public class InteractionCharacterSwitch : NetworkBehaviour
     {
-        private PlayerInputManager inputManager;
-        private QFGCharacterController controller;
 
         private async void Awake()
         {
@@ -21,9 +19,9 @@ namespace QFG10.Simulation.Characters.Interactions
         {
             if (!gameObject.TryGetComponent<QFGCharacterController>(out QFGCharacterController targetCharacter)) return;
 
-            if (targetCharacter == null || !targetCharacter.IsServer) return;
+            if (targetCharacter == null || targetCharacter.OwnerClientId != 0) return;
 
-            SwitchCharacterRpc(targetCharacter.NetworkObjectId, NetworkObjectId);
+            SwitchCharacterRpc(targetCharacter.NetworkObjectId, NetworkManager.Singleton.LocalClientId);
         }
 
 

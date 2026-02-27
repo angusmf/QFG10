@@ -5,6 +5,7 @@ using System;
 using System.Collections.Generic;
 using Unity.Netcode;
 using System.Linq;
+using UnityEngine;
 
 namespace QFG10.Simulation.Characters
 {
@@ -25,18 +26,19 @@ namespace QFG10.Simulation.Characters
             controllerInput = nPCInputManager;
         }
 
+        protected override void OnOwnershipChanged(ulong previous, ulong current)
+        {
+            Debug.Log("OnOwnershipChanged");
+            SetInputSource(current == NetworkManager.Singleton.LocalClientId);
+        }
+
         public override void OnNetworkSpawn()
         {
             base.OnNetworkSpawn();
 
             SetInputSource();
 
-            if (IsLocalPlayer)
-                CharacterManager.RegisterLocalPlayer(GetComponent<NetworkObject>());
-
             InitAbilities();
-
-            GetComponent<NetworkObject>().SetOwnershipStatus(NetworkObject.OwnershipStatus.Transferable);
         }
 
         public bool HasAbility(Type ability)
@@ -67,6 +69,22 @@ namespace QFG10.Simulation.Characters
                     nPCInputManager.enabled = true;
                     controllerInput = nPCInputManager;
                 }
+            }
+        }
+
+        private void SetInputSource(bool isMine)
+        {
+            if (isMine)
+            {
+                Debug.LogWarning("PLAYER INPUT");
+                nPCInputManager.enabled = true;
+                controllerInput = nPCInputManager;
+            }
+            else
+            {
+                Debug.LogWarning("NPC INPUT");
+                nPCInputManager.enabled = false;
+                controllerInput = PlayerInputManager.Instance;
             }
         }
 

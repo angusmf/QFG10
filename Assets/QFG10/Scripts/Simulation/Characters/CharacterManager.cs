@@ -8,25 +8,34 @@ namespace QFG10.Simulation.Characters
 {
     public static class CharacterManager
     {
-        private static NetworkObject currentCharacter;
-        private static bool initialized;
-
-        public static void RegisterLocalPlayer(NetworkObject currentCharacter)
+        internal static void SwitchCharacters(ulong targetCharacterId, ulong requestingClientId)
         {
-            if (initialized) return;
-            initialized = true;
-            CharacterManager.currentCharacter = currentCharacter;
-        }
-
-        internal static void SwitchCharacters(ulong targetCharacter, ulong previousCharacter)
-        {
-            throw new NotImplementedException();
-
-            //if (targetChar.RequestOwnership() == NetworkObject.OwnershipRequestStatus.RequestSent)
-            //    currentCharacter.RemoveOwnership();
-            //else
-            //    Debug.LogError($"{typeof(CharacterManager)}.{nameof(SwitchChars)}" +
-            //        $" RequestOwnership failed. Current character is still assigned to the player");
+            if (!NetworkManager.Singleton.SpawnManager.SpawnedObjects.TryGetValue(targetCharacterId, out NetworkObject newCharacter))
+            {
+                Debug.LogWarning($"Target character ID {targetCharacterId} not found.");
+                return;
+            }
+            if (newCharacter.OwnerClientId != NetworkManager.ServerClientId)
+            {
+                Debug.LogWarning($"Target character ID {targetCharacterId} is owned by another player.");
+                return;
+            }
+            if (NetworkManager.Singleton.ConnectedClients.Count > 0)
+            {
+                foreach (var ownedObj in NetworkManager.Singleton.ConnectedClients[requestingClientId].OwnedObjects)
+                {
+                    Debug.Log($"TAG {ownedObj.tag}");
+                    if (ownedObj.CompareTag("Character") && !ownedObj.CompareTag("Player"))
+                    {
+                        Debug.Log("removing ownership");
+                        ownedObj.RemoveOwnership();
+                    }                       
+                }
+                Debug.Log("adding ownership");
+                newCharacter.ChangeOwnership(requestingClientId);
+            }
+            else
+                Debug.LogWarning("ConnectedClients doesn't contain any clients");
         }
     }
 }
