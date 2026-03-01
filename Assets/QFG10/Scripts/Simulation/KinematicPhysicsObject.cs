@@ -61,14 +61,19 @@ namespace QFG10.Simulation
         public void SetVelocity(Vector2 velocity)
             => this.velocity = velocity;
         public void SetTargetVelocity(Vector2 targetVelocity)
-            => this.targetVelocity = targetVelocity;
-
+        {
+            //Debug.Log($"SetTargetVelocity targetVelocity:{targetVelocity}");
+            this.targetVelocity = targetVelocity;
+        }
         private void FixedUpdate()
         {
             velocity.y += gravityModifier * Time.deltaTime * Physics2D.gravity.y;
 
             if (grounded)
                 velocity.x = targetVelocity.x;
+
+            if (Mathf.Abs(targetVelocity.x) > 0f)
+                Debug.Log("We have target velocity");
 
             grounded = false;
 

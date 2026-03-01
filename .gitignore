@@ -8,3 +8,5 @@ obj/
 Logs/
 Library/
 builds/
+.vscode/
+*.slnx

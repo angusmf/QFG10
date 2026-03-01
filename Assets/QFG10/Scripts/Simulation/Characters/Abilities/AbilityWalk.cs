@@ -1,4 +1,3 @@
-using QFG10.Simulation.Characters.Abilities;
 using UnityEngine;
 
 namespace QFG10.Simulation.Characters.Abilities
@@ -10,6 +9,15 @@ namespace QFG10.Simulation.Characters.Abilities
         {
             base.UpdateAbility();
             controller.SetTargetVelocity(controllerInput.Movement * maxSpeed);
+            //if(controller.IsOwner)
+            //{
+            //    Debug.Log($"HasAuthority:{HasAuthority}");
+            //}
+            //else
+            //{
+            //    Debug.Log("Not owner");
+            //}
+
         }
     }
 }

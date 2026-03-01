@@ -28,7 +28,6 @@ namespace QFG10.Simulation.Characters
 
         protected override void OnOwnershipChanged(ulong previous, ulong current)
         {
-            Debug.Log("OnOwnershipChanged");
             SetInputSource(current == NetworkManager.Singleton.LocalClientId);
         }
 
@@ -41,10 +40,6 @@ namespace QFG10.Simulation.Characters
             InitAbilities();
         }
 
-        public bool HasAbility(Type ability)
-        {
-            return abilities.Any((a) => ability.IsAssignableFrom(a.GetType())); 
-        }
         private void InitAbilities()
         {
             abilities = GetComponentsInChildren<AbilityBase>().ToList();
@@ -73,18 +68,21 @@ namespace QFG10.Simulation.Characters
         }
 
         private void SetInputSource(bool isMine)
-        {
+        { 
+            if (!IsOwner)
+                Debug.LogWarning("IsOwner false");
+            
             if (isMine)
             {
-                Debug.LogWarning("PLAYER INPUT");
-                nPCInputManager.enabled = true;
-                controllerInput = nPCInputManager;
+                Debug.LogWarning($"PLAYER INPUT - IsLocalPlayer:{IsLocalPlayer} - IsOwner:{IsOwner}");
+                nPCInputManager.enabled = false;
+                controllerInput = PlayerInputManager.Instance;
             }
             else
             {
-                Debug.LogWarning("NPC INPUT");
-                nPCInputManager.enabled = false;
-                controllerInput = PlayerInputManager.Instance;
+                Debug.LogWarning($"NPC INPUT - IsLocalPlayer:{IsLocalPlayer} - IsOwner:{IsOwner}");
+                nPCInputManager.enabled = true;
+                controllerInput = nPCInputManager;
             }
         }
 

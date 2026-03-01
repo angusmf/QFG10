@@ -57,8 +57,8 @@ public class StartMenu : MonoBehaviour
 
     private void StartButtons()
     {
-        if (GUILayout.Button("Host"))
-            GetComponent<HostBootstrap>().enabled = true;
+        //if (GUILayout.Button("Host"))
+          //  GetComponent<HostBootstrap>().enabled = true;
 
         if (GUILayout.Button("Client"))
             GetComponent<ClientBootstrap>().enabled = true;

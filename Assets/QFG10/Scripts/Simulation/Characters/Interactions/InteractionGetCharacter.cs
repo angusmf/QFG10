@@ -1,14 +1,12 @@
-using QFG10.Input;
-using System;
-using Unity.Netcode;
 using UnityEngine;
+using Unity.Netcode;
 using Cysharp.Threading.Tasks;
+using QFG10.Input;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
-    public class InteractionCharacterSwitch : NetworkBehaviour
+    public class InteractionGetCharacter : NetworkBehaviour
     {
-
         private async void Awake()
         {
             await UniTask.WaitWhile(()=> PlayerInputManager.Instance == null);
@@ -21,14 +19,16 @@ namespace QFG10.Simulation.Characters.Interactions
 
             if (targetCharacter == null || targetCharacter.OwnerClientId != 0) return;
 
-            SwitchCharacterRpc(targetCharacter.NetworkObjectId, NetworkManager.Singleton.LocalClientId);
+            GetCharacterRpc(targetCharacter.NetworkObjectId, NetworkManager.Singleton.LocalClientId);
         }
 
 
         [Rpc(SendTo.Server)]
-        public void SwitchCharacterRpc(ulong targetCharacter, ulong prevCharacter)
+        public void GetCharacterRpc(ulong targetCharacter, ulong clientID)
         {
-            CharacterManager.SwitchCharacters(targetCharacter, prevCharacter);
+            //GameManager.Instance.CharacterManager.GetCharacter(targetCharacter, clientID);
+            Debug.Log($"GetCharacterRpc called with targetCharacter: {targetCharacter}, clientID: {clientID}");
+             CharacterManager.SwitchCharacters(targetCharacter, clientID);
         }
     }
 }
