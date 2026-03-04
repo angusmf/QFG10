@@ -16,7 +16,7 @@ namespace QFG10.Simulation.Characters.Abilities
         private void Awake()
         {
             // Get directly — no need to wait for AbilityFlip.Init()
-            controller = GetComponent<QFGCharacterController>();
+            controller = GetComponentInParent<QFGCharacterController>();
         }
 
         // Apply initial synced state when a late-joining client spawns this object
