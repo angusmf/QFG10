@@ -2,6 +2,7 @@ using UnityEngine;
 
 namespace QFG10.Input
 {
+    // No changes needed — this class has no networking concerns.
     public abstract class BaseInputManager : MonoBehaviour
     {
         public Vector2 Movement => _movement;

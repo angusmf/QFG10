@@ -1,14 +1,13 @@
-using QFG10.Simulation.Characters;
 using System;
-using System.Drawing;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace QFG10.Input
 {
-
+    // No networking changes needed — PlayerInputManager is a pure local input reader.
+    // Removed unused `using System.Drawing` and `using QFG10.Simulation.Characters`.
     public class PlayerInputManager : BaseInputManager
-    {        
+    {
         public static PlayerInputManager Instance { get; private set; }
 
         public PlayerInput PlayerInput => playerInput;
@@ -16,8 +15,6 @@ namespace QFG10.Input
 
         private InputAction _moveAction;
         private InputAction _jumpAction;
-        private InputAction _click;
-
 
         public Action<GameObject> ActionClickGameObject;
 
@@ -25,31 +22,22 @@ namespace QFG10.Input
         {
             if (Instance != null && Instance != this)
             {
-                Destroy(this.gameObject);
+                Destroy(gameObject);
                 return;
             }
             Instance = this;
 
-
             playerInput = GetComponent<PlayerInput>();
-
             _moveAction = playerInput.actions["Move"];
             _jumpAction = playerInput.actions["Jump"];
-
         }
 
         private void Update()
         {
-            {
-                _movement = _moveAction.ReadValue<Vector2>();
-
-                _jumpWasPressed = _jumpAction.WasPressedThisFrame();
-
-                _jumpIsHeld = _jumpAction.IsPressed();
-
-                _jumpWasReleased = _jumpAction.WasReleasedThisFrame();
-            }
+            _movement = _moveAction.ReadValue<Vector2>();
+            _jumpWasPressed = _jumpAction.WasPressedThisFrame();
+            _jumpIsHeld = _jumpAction.IsPressed();
+            _jumpWasReleased = _jumpAction.WasReleasedThisFrame();
         }
     }
 }
-

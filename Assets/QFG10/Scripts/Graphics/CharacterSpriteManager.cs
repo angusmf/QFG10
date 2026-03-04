@@ -24,7 +24,7 @@ namespace QFG10.Graphics
         // Update is called once per frame
         void Update()
         {
-            if (controller.IsOwner)
+            if (controller.isOwned)
                 SetAnimationProperties();
         }
 

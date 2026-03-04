@@ -1,34 +1,46 @@
-using UnityEngine;
-using Unity.Netcode;
 using Cysharp.Threading.Tasks;
+using Mirror;
 using QFG10.Input;
+using UnityEngine;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
+    /// <summary>
+    /// Handles the case where a player connection has no active character yet.
+    /// Clicking a server-owned QFGCharacterController assigns it as their character.
+    ///
+    /// Attach to a standalone scene object alongside the other interactions.
+    /// </summary>
     public class InteractionGetCharacter : NetworkBehaviour
     {
         private async void Awake()
         {
-            await UniTask.WaitWhile(()=> PlayerInputManager.Instance == null);
-            PlayerInputManager.Instance.ActionClickGameObject += OnActionClickGameObject;
+            await UniTask.WaitUntil(() => PlayerInputManager.Instance != null);
+            PlayerInputManager.Instance.ActionClickGameObject += OnClickGameObject;
         }
 
-        private void OnActionClickGameObject(GameObject gameObject)
+        private void OnDestroy()
         {
-            if (!gameObject.TryGetComponent<QFGCharacterController>(out QFGCharacterController targetCharacter)) return;
-
-            if (targetCharacter == null || targetCharacter.OwnerClientId != 0) return;
-
-            GetCharacterRpc(targetCharacter.NetworkObjectId, NetworkManager.Singleton.LocalClientId);
+            if (PlayerInputManager.Instance != null)
+                PlayerInputManager.Instance.ActionClickGameObject -= OnClickGameObject;
         }
 
-
-        [Rpc(SendTo.Server)]
-        public void GetCharacterRpc(ulong targetCharacter, ulong clientID)
+        private void OnClickGameObject(GameObject clicked)
         {
-            //GameManager.Instance.CharacterManager.GetCharacter(targetCharacter, clientID);
-            Debug.Log($"GetCharacterRpc called with targetCharacter: {targetCharacter}, clientID: {clientID}");
-             CharacterManager.SwitchCharacters(targetCharacter, clientID);
+            // Only act if the clicked object is a character controller
+            if (!clicked.TryGetComponent<QFGCharacterController>(out _)) return;
+
+            NetworkIdentity targetIdentity = clicked.GetComponent<NetworkIdentity>();
+            if (targetIdentity == null) return;
+
+            CmdGetCharacter(targetIdentity);
+        }
+
+        [Command(requiresAuthority = false)]
+        private void CmdGetCharacter(NetworkIdentity target, NetworkConnectionToClient sender = null)
+        {
+            if (sender == null) return;
+            PossessionManager.Instance.GetCharacter(sender, target);
         }
     }
 }

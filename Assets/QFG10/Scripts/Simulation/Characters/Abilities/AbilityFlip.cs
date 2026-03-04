@@ -1,41 +1,24 @@
-using QFG10.Simulation.Characters.Abilities;
-using QFG10.Graphics;
-using Unity.Netcode;
+using QFG10.Input;
+using Mirror;
 using UnityEngine;
-using Cysharp.Threading;
-using Cysharp.Threading.Tasks;
 
 namespace QFG10.Simulation.Characters.Abilities
 {
+    [RequireComponent(typeof(AbilityFlipNetwork))]
     public class AbilityFlip : AbilityBase
     {
-        private NetworkVariable<bool> flipped = new(false, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Owner);
+        private AbilityFlipNetwork network;
 
-        public async override void OnNetworkSpawn()
+
+        private void Start()
         {
-            base.OnNetworkSpawn();
-
-            await UniTask.WaitUntil(() => controller != null);
-            var characterSpriteManager = controller.GetComponentInChildren<CharacterSpriteManager>();
-            flipped.OnValueChanged += OnFlipped;
-            OnFlipped(false, flipped.Value);
+            network = GetComponent<AbilityFlipNetwork>();
         }
-
-        private void OnFlipped(bool prevVal, bool newVal)
-            => controller.FlipCharacter(newVal);
 
         public override void UpdateAbility()
         {
-            base.UpdateAbility();
-            FlipCharacter(controllerInput.Movement);
-        }
-
-        private void FlipCharacter(Vector2 move)
-        {
-            if (Mathf.Abs(move.x) > .01f)
-            {
-                flipped.Value = move.x < 0;
-            }
+            if (Mathf.Abs(controller.ControllerInput.Movement.x) > .01f)
+                network.SetFlipped(controller.ControllerInput.Movement.x < 0);
         }
     }
 }
