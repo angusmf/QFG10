@@ -15,9 +15,10 @@ namespace QFG10.Input
         private LayerMask layerMask = ~0;
 
         [SerializeField]
-        private PlayerInputManager playerInputManager;
+        private PlayerInput playerInput;
 
         private InputAction click;
+        private bool isClientRunning = false;
 
         private async void Awake()
         {
@@ -28,23 +29,24 @@ namespace QFG10.Input
                     Debug.LogException(new MissingReferenceException("Camera is mising"));
             }
 
-            if (playerInputManager == null)
-            {
-                playerInputManager = GetComponent<PlayerInputManager>();
-                if (playerInputManager == null)
-                    Debug.LogException(new MissingReferenceException($"{typeof(PlayerInputManager)} is mising"));
-                if (playerInputManager.PlayerInput == null)
-                    Debug.LogException(new MissingReferenceException($"{typeof(PlayerInput)} is mising"));
-            }
+            playerInput = GetComponent<PlayerInput>();
 
             if (layerMask == ~0)
                 layerMask = LayerMask.GetMask("Character", "Interactable");
 
-            await UniTask.WaitUntil(() => playerInputManager != null);
+            await UniTask.WaitUntil(() => playerInput != null);
 
-            click = playerInputManager.PlayerInput.actions["click"];
+            click = playerInput.actions["click"];
             click.Enable();
             click.performed += HandleClick;
+
+            SubscribeToClientStarted().Forget();
+        }
+
+        private async UniTask SubscribeToClientStarted()
+        {
+            await UniTask.WaitWhile(()=> ClientManager.Instance == null); 
+                ClientManager.Instance.ClientStarted += () => isClientRunning = true;
         }
 
         private void OnDisable()
@@ -58,6 +60,7 @@ namespace QFG10.Input
 
         private void HandleClick(InputAction.CallbackContext context)
         {
+            if (!isClientRunning) return;
             if (!context.performed || cam == null)
                 return;
 
@@ -69,7 +72,7 @@ namespace QFG10.Input
             if (col != null)
             {
                 Debug.Log("Clicked: " + col.gameObject.name);
-                playerInputManager.ActionClickGameObject(col.gameObject);
+                //playerInput.ActionClickGameObject(col.gameObject);
             }
         }
     }

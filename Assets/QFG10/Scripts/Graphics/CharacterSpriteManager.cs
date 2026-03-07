@@ -1,28 +1,24 @@
-using QFG10.Simulation;
 using QFG10.Simulation.Characters;
-using System;
+using QFG10.Simulation.Characters.Abilities;
 using UnityEngine;
-using UnityEngine.UI;
 
 namespace QFG10.Graphics
 {
-
     public class CharacterSpriteManager : MonoBehaviour
     {
         private SpriteRenderer spriteRenderer;
         private Animator animator;
-
         private QFGCharacterController controller;
 
         private void Awake()
         {
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
             animator = GetComponentInChildren<Animator>();
-            controller = gameObject.GetComponentInParent<QFGCharacterController>();
-            controller.ActionFlip += FlipSprite;
+            controller = GetComponentInParent<QFGCharacterController>();
+            controller.GetComponentInChildren<AbilityFlip>().OnFlipped += FlipSprite;
         }
-        // Update is called once per frame
-        void Update()
+
+        private void Update()
         {
             if (controller.isOwned)
                 SetAnimationProperties();

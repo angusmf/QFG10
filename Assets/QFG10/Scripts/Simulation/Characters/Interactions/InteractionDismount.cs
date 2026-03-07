@@ -63,7 +63,7 @@ namespace QFG10.Simulation.Characters.Interactions
         private void CmdDismount(NetworkConnectionToClient sender = null)
         {
             if (sender == null) return;
-            PossessionManager.Instance.DismountOneLevel(sender);
+            //PossessionManager.Instance.DismountOneLevel(sender);
         }
     }
 }

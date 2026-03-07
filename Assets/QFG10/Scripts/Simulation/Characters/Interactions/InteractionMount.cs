@@ -49,7 +49,7 @@ namespace QFG10.Simulation.Characters.Interactions
         private void CmdMount(NetworkIdentity target, NetworkConnectionToClient sender = null)
         {
             if (sender == null) return;
-            PossessionManager.Instance.Mount(sender, target);
+            //PossessionManager.Instance.Mount(sender, target);
         }
     }
 }

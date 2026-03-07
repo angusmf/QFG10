@@ -1,5 +1,4 @@
-using QFG10.Input;
-using Mirror;
+using System;
 using UnityEngine;
 
 namespace QFG10.Simulation.Characters.Abilities
@@ -9,6 +8,7 @@ namespace QFG10.Simulation.Characters.Abilities
     {
         private AbilityFlipNetwork network;
 
+        public event Action<bool> OnFlipped;
 
         private void Start()
         {
@@ -18,7 +18,11 @@ namespace QFG10.Simulation.Characters.Abilities
         public override void UpdateAbility()
         {
             if (Mathf.Abs(controller.ControllerInput.Movement.x) > .01f)
-                network.SetFlipped(controller.ControllerInput.Movement.x < 0);
+            {
+                bool flipped = controller.ControllerInput.Movement.x < 0;
+                network.SetFlipped(flipped);
+                OnFlipped?.Invoke(flipped);
+            }
         }
     }
 }

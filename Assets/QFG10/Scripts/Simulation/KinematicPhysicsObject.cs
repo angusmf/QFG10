@@ -42,7 +42,9 @@ namespace QFG10.Simulation
 
         private void Update()
         {
-            if (!isOwned && !isServer) return;
+            // skip non-owning clients
+            if (!isServer && !isOwned) return;
+            if (isServer && connectionToClient != null) return;
             DoUpdate();
         }
 
@@ -62,7 +64,8 @@ namespace QFG10.Simulation
 
         private void FixedUpdate()
         {
-            if (!isOwned && !isServer) return;
+            if (!isServer && !isOwned) return;
+            if (isServer && connectionToClient != null) return;
 
             velocity.y += gravityModifier * Time.deltaTime * Physics2D.gravity.y;
 

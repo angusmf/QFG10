@@ -33,14 +33,14 @@ namespace QFG10.Simulation.Characters.Interactions
             NetworkIdentity targetIdentity = clicked.GetComponent<NetworkIdentity>();
             if (targetIdentity == null) return;
 
-            CmdGetCharacter(targetIdentity);
+            CmdGetOrSwitchCharacter(targetIdentity);
         }
 
         [Command(requiresAuthority = false)]
-        private void CmdGetCharacter(NetworkIdentity target, NetworkConnectionToClient sender = null)
+        private void CmdGetOrSwitchCharacter(NetworkIdentity target, NetworkConnectionToClient sender = null)
         {
             if (sender == null) return;
-            PossessionManager.Instance.GetCharacter(sender, target);
+            //PossessionManager.Instance.GetOrSwitchCharacter(sender, target);
         }
     }
 }

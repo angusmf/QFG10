@@ -1,3 +1,4 @@
+using Cysharp.Threading.Tasks;
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -34,6 +35,7 @@ namespace QFG10.Input
 
         private void Update()
         {
+
             _movement = _moveAction.ReadValue<Vector2>();
             _jumpWasPressed = _jumpAction.WasPressedThisFrame();
             _jumpIsHeld = _jumpAction.IsPressed();

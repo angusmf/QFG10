@@ -16,5 +16,11 @@ namespace QFG10.Design
                 Destroy(spawnPoint.gameObject);
             }
         }
+
+        public override void OnStartClient()
+        {
+            foreach (var spawnPoint in FindObjectsByType<CharacterSpawnPoint>(FindObjectsSortMode.None))
+                Destroy(spawnPoint.gameObject);            
+        }
     }
 }
