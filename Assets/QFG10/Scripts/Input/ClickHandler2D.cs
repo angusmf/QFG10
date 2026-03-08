@@ -6,7 +6,7 @@ using UnityEngine.InputSystem;
 
 namespace QFG10.Input
 {
-    [RequireComponent(typeof(PlayerInputManager))]
+    [RequireComponent(typeof(PlayerCharacterInput))]
     public class ClickHandler2D : MonoBehaviour
     {
         [SerializeField] private Camera cam;
@@ -18,7 +18,8 @@ namespace QFG10.Input
         private PlayerInput playerInput;
 
         private InputAction click;
-        private bool isClientRunning = false;
+
+        public Action<GameObject> OnClickedGameObject;
 
         private async void Awake()
         {
@@ -39,16 +40,9 @@ namespace QFG10.Input
             click = playerInput.actions["click"];
             click.Enable();
             click.performed += HandleClick;
-
-            SubscribeToClientStarted().Forget();
         }
 
-        private async UniTask SubscribeToClientStarted()
-        {
-            await UniTask.WaitWhile(()=> ClientManager.Instance == null); 
-                ClientManager.Instance.ClientStarted += () => isClientRunning = true;
-        }
-
+       
         private void OnDisable()
         {
             if (click != null)
@@ -60,7 +54,6 @@ namespace QFG10.Input
 
         private void HandleClick(InputAction.CallbackContext context)
         {
-            if (!isClientRunning) return;
             if (!context.performed || cam == null)
                 return;
 
@@ -72,7 +65,7 @@ namespace QFG10.Input
             if (col != null)
             {
                 Debug.Log("Clicked: " + col.gameObject.name);
-                //playerInput.ActionClickGameObject(col.gameObject);
+                OnClickedGameObject(col.gameObject);
             }
         }
     }
