@@ -1,48 +1,91 @@
-using Unity.Netcode;
-using UnityEngine;
+//using Cysharp.Threading.Tasks;
+//using QFG10.Network;
+//using System;
+//using Mirror;
+//using UnityEngine;
 
-/// <summary>
-/// Add this component to the same GameObject as
-/// the NetworkManager component.
-/// </summary>
-public class StartMenu : MonoBehaviour
-{
-    private NetworkManager m_NetworkManager;
+///// <summary>
+///// Add this component to the same GameObject as
+///// the NetworkManager component.
+///// </summary>
+//public class StartMenu : MonoBehaviour
+//{
+//    ClientBootstrap clientBootstrap;
+//    ServerBootstrap serverBootstrap;
+//    HostBootstrap hostBootstrap;
 
-    private void Awake()
-    {
-        m_NetworkManager = GetComponent<NetworkManager>();
-    }
+//    bool error = false;
 
-    private void OnGUI()
-    {
-        GUILayout.BeginArea(new Rect(10, 10, 300, 300));
-        if (!m_NetworkManager.IsClient && !m_NetworkManager.IsServer)
-        {
-            StartButtons();
-        }
-        else
-        {
-            StatusLabels();
-        }
+//    private void Awake()
+//    {
+//        hostBootstrap = GetComponent<HostBootstrap>();
+//        clientBootstrap = GetComponent<ClientBootstrap>();
+//        serverBootstrap = GetComponent<ServerBootstrap>();
 
-        GUILayout.EndArea();
-    }
 
-    private void StartButtons()
-    {
-        if (GUILayout.Button("Host")) m_NetworkManager.StartHost();
-        if (GUILayout.Button("Client")) m_NetworkManager.StartClient();
-        if (GUILayout.Button("Server")) m_NetworkManager.StartServer();
-    }
+//        if (clientBootstrap == null && serverBootstrap == null && hostBootstrap == null)
+//        {
+//            error = true;
+//            Debug.LogException(new NullReferenceException("Must have client, server or host bootstrap or both"), this);
+//        }
+//    }
 
-    private void StatusLabels()
-    {
-        var mode = m_NetworkManager.IsHost ?
-            "Host" : m_NetworkManager.IsServer ? "Server" : "Client";
+//    private void OnGUI()
+//    {
+//        //both bootstraps are missing
+//        if (error) return;
+        
+//        //client or server should be started by their bootstrap
+//        if (clientBootstrap == null || serverBootstrap == null) return;
 
-        GUILayout.Label("Transport: " +
-            m_NetworkManager.NetworkConfig.NetworkTransport.GetType().Name);
-        GUILayout.Label("Mode: " + mode);
-    }
-}
+//        //Server or client is already started
+//        if (NetworkManager.singleton != null && NetworkManager.singleton.isNetworkActive) return;        
+
+//        GUILayout.BeginArea(new Rect(10, 10, 300, 300));
+
+//        if (NetworkManager.singleton != null && !NetworkManager.singleton.isNetworkActive && !error)
+//        {
+//            StartButtons();
+//        }
+//        else
+//        {
+//            StatusLabels();
+//        }
+
+//        GUILayout.EndArea();
+//    }
+
+//    private void StartButtons()
+//    {
+//        //if (GUILayout.Button("Host"))
+//          //  GetComponent<HostBootstrap>().enabled = true;
+
+//        if (GUILayout.Button("Client"))
+//            GetComponent<ClientBootstrap>().enabled = true;
+        
+//        if (GUILayout.Button("Server"))
+//            GetComponent<ServerBootstrap>().enabled = true;
+        
+//    }
+
+//    private void StatusLabels()
+//    {
+//        if (NetworkManager.singleton == null) return;
+//        string mode = "UNKNOWN";
+//        if (error) mode = "ERROR";
+//        else
+//        {
+//            if (NetworkManager.singleton != null && NetworkManager.singleton.IsHost)
+//                mode = "Host";
+//            else
+//                if (NetworkManager.singleton.IsServer)
+//                    mode = "Server";
+//            else
+//                if (NetworkManager.singleton.IsClient)
+//                    mode = "Client";
+//        }
+//        GUILayout.Label("Transport: " +
+//            NetworkManager.singleton.NetworkConfig.NetworkTransport.GetType().Name);
+//        GUILayout.Label("Mode: " + mode);
+//    }
+//}
