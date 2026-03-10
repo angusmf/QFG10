@@ -15,7 +15,7 @@ namespace QFG10.Graphics
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
             animator = GetComponentInChildren<Animator>();
             controller = GetComponentInParent<QFGCharacterController>();
-            controller.GetComponentInChildren<AbilityFlip>().OnFlipped += FlipSprite;
+            controller.GetComponentInChildren<AbilityFlipNetwork>().OnFlipped += FlipSprite;
         }
 
         private void Update()
