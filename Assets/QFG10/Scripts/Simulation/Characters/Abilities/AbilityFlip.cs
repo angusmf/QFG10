@@ -8,8 +8,6 @@ namespace QFG10.Simulation.Characters.Abilities
     {
         private AbilityFlipNetwork network;
 
-        public event Action<bool> OnFlipped;
-
         private void Start()
         {
             network = GetComponent<AbilityFlipNetwork>();
@@ -21,7 +19,6 @@ namespace QFG10.Simulation.Characters.Abilities
             {
                 bool flipped = controller.ControllerInput.Movement.x < 0;
                 network.SetFlipped(flipped);
-                OnFlipped?.Invoke(flipped);
             }
         }
     }
