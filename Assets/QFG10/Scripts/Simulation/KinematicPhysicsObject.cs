@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
-using Unity.Netcode;
+using Mirror;
 
 namespace QFG10.Simulation
 {
@@ -16,9 +16,8 @@ namespace QFG10.Simulation
         protected Vector2 targetVelocity;
         protected bool grounded;
         protected Vector2 velocity;
-
         public Vector2 Velocity => velocity;
-
+        public bool IsGrounded => grounded;
 
         private Vector2 groundNormal;
         private Rigidbody2D rb2D;
@@ -28,7 +27,6 @@ namespace QFG10.Simulation
 
         private const float minMoveDistance = 0.001f;
         private const float shellRadius = 0.01f;
-
 
         private void OnEnable()
         {
@@ -44,17 +42,31 @@ namespace QFG10.Simulation
 
         private void Update()
         {
-            if (IsOwner)
-                DoUpdate();
+            // skip non-owning clients
+            if (!isServer && !isOwned) return;
+            if (isServer && connectionToClient != null) return;
+            DoUpdate();
         }
 
-        protected virtual void DoUpdate()
-        {
+        protected virtual void DoUpdate() { }
 
-        }
+        public void SetXVelocity(float x)
+            => velocity = new Vector2(x, velocity.y);
+
+        public void SetYVelocity(float y)
+            => velocity = new Vector2(velocity.x, y);
+
+        public void SetVelocity(Vector2 velocity)
+            => this.velocity = velocity;
+
+        public void SetTargetVelocity(Vector2 targetVelocity)
+            => this.targetVelocity = targetVelocity;
 
         private void FixedUpdate()
         {
+            if (!isServer && !isOwned) return;
+            if (isServer && connectionToClient != null) return;
+
             velocity.y += gravityModifier * Time.deltaTime * Physics2D.gravity.y;
 
             if (grounded)
@@ -63,16 +75,10 @@ namespace QFG10.Simulation
             grounded = false;
 
             Vector2 deltaPosition = velocity * Time.deltaTime;
-
             Vector2 moveAlongGround = new Vector2(groundNormal.y, -groundNormal.x);
 
-            Vector2 move = moveAlongGround * deltaPosition.x;
-
-            Movement(move, false);
-
-            move = Vector2.up * deltaPosition.y;
-
-            Movement(move, true);
+            Movement(moveAlongGround * deltaPosition.x, false);
+            Movement(Vector2.up * deltaPosition.y, true);
         }
 
         private void Movement(Vector2 move, bool yMovement)
@@ -84,9 +90,7 @@ namespace QFG10.Simulation
                 int count = rb2D.Cast(move, contactFilter, hitBuffer, distance + shellRadius);
                 hitBufferList.Clear();
                 for (int i = 0; i < count; i++)
-                {
                     hitBufferList.Add(hitBuffer[i]);
-                }
 
                 for (int i = 0; i < hitBufferList.Count; i++)
                 {
@@ -103,13 +107,13 @@ namespace QFG10.Simulation
 
                     float projection = Vector2.Dot(velocity, currentNormal);
                     if (projection < 0)
-                        velocity = velocity - projection * currentNormal;
+                        velocity -= projection * currentNormal;
 
                     float modifiedDistance = hitBufferList[i].distance - shellRadius;
                     distance = modifiedDistance < distance ? modifiedDistance : distance;
                 }
 
-                rb2D.position = rb2D.position + move.normalized * distance;
+                rb2D.position += move.normalized * distance;
             }
         }
     }

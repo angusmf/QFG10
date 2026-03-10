@@ -19,8 +19,10 @@ MonoBehaviour:
     m_StripAudioComponents: 0
     m_CustomComponentsList:
       m_Keys:
-      - m_TypeName: ClientBootstrap, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-          PublicKeyToken=null
-      - m_TypeName: ServerBootstrap, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-          PublicKeyToken=null
-      m_Values: 0100000002000000
+      - m_TypeName: QFG10.Network.ClientBootstrap, Assembly-CSharp, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null
+      - m_TypeName: QFG10.Network.HostBootstrap, Assembly-CSharp, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null
+      - m_TypeName: QFG10.Network.ServerBootstrap, Assembly-CSharp, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null
+      m_Values: 010000000100000002000000
