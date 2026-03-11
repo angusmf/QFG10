@@ -1,6 +1,7 @@
 using Mirror;
 using QFG10.Simulation.Characters;
 using UnityEngine;
+using QFG10.Persistence;
 
 namespace QFG10.Simulation
 {
@@ -8,6 +9,7 @@ namespace QFG10.Simulation
     public class ControllableSpawnPoint : MonoBehaviour
     {
         [SerializeField] private GameObject prefab;
+        [SerializeField] private string prefabKey;
 
         private void OnValidate()
         {
@@ -26,6 +28,9 @@ namespace QFG10.Simulation
         public void Spawn()
         {
             var spawned = Instantiate(prefab, transform.position, transform.rotation);
+            var runtimeId = spawned.GetComponent<RuntimeStableId>();
+            if (runtimeId != null)
+                runtimeId.Initialize(prefabKey);
             var controller = spawned.GetComponent<QFGCharacterController>();
             if (controller != null)
                 controller.playerControllable = true;
