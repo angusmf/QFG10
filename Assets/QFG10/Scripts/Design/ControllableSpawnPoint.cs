@@ -1,4 +1,5 @@
 using Mirror;
+using QFG10.Simulation.Characters;
 using UnityEngine;
 
 namespace QFG10.Simulation
@@ -25,6 +26,9 @@ namespace QFG10.Simulation
         public void Spawn()
         {
             var spawned = Instantiate(prefab, transform.position, transform.rotation);
+            var controller = spawned.GetComponent<QFGCharacterController>();
+            if (controller != null)
+                controller.playerControllable = true;
             NetworkServer.Spawn(spawned);
             Destroy(gameObject);
         }
