@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using Mirror;
@@ -6,12 +7,9 @@ namespace QFG10.Simulation
 {
     public class KinematicPhysicsObject : NetworkBehaviour
     {
-        [SerializeField]
-        private float minGroundNormalY = .65f;
-        [SerializeField]
-        private float gravityModifier = 1f;
-        [SerializeField]
-        private ContactFilter2D contactFilter;
+        [SerializeField] private float minGroundNormalY = .65f;
+        [SerializeField] private float gravityModifier = 1f;
+        [SerializeField] private ContactFilter2D contactFilter;
 
         protected Vector2 targetVelocity;
         protected bool grounded;
@@ -19,6 +17,9 @@ namespace QFG10.Simulation
         public Vector2 Velocity => velocity;
         public bool IsGrounded => grounded;
 
+        public event Action OnLanded;
+
+        private bool wasGrounded;
         private Vector2 groundNormal;
         private Rigidbody2D rb2D;
 
@@ -42,7 +43,6 @@ namespace QFG10.Simulation
 
         private void Update()
         {
-            // skip non-owning clients
             if (!isServer && !isOwned) return;
             if (isServer && connectionToClient != null) return;
             DoUpdate();
@@ -72,6 +72,7 @@ namespace QFG10.Simulation
             if (grounded)
                 velocity.x = targetVelocity.x;
 
+            wasGrounded = grounded;
             grounded = false;
 
             Vector2 deltaPosition = velocity * Time.deltaTime;
@@ -79,6 +80,9 @@ namespace QFG10.Simulation
 
             Movement(moveAlongGround * deltaPosition.x, false);
             Movement(Vector2.up * deltaPosition.y, true);
+
+            if (grounded && !wasGrounded)
+                OnLanded?.Invoke();
         }
 
         private void Movement(Vector2 move, bool yMovement)
