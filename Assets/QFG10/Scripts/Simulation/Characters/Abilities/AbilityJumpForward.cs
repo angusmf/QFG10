@@ -36,22 +36,13 @@ namespace QFG10.Simulation.Characters.Abilities
         public override void UpdateAbility()
         {
             if (controller.ControllerInput.JumpWasPressed)
-            {
-                Debug.Log("JumpWasPressed");
                 TryBeginCharge();
-            }
 
             if (isCharging)
-            {
                 chargeTime += Time.deltaTime;
-                Debug.Log($"Charging: {chargeTime}");
-            }
 
             if (controller.ControllerInput.JumpWasReleased && isCharging)
-            {
-                Debug.Log($"JumpWasReleased, chargeTime: {chargeTime}, isGrounded: {controller.IsGrounded}, hasAirJump: {hasAirJump}, canAirJump: {canAirJump}");
                 ReleaseJump();
-            }
         }
 
         private void TryBeginCharge()
