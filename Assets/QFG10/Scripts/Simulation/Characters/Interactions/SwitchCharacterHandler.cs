@@ -1,5 +1,4 @@
 using Mirror;
-using UnityEngine;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
@@ -7,32 +6,25 @@ namespace QFG10.Simulation.Characters.Interactions
     {
         public bool TryHandle(NetworkIdentity target, NetworkConnectionToClient sender)
         {
-            // Only handle controllable characters that aren't already claimed
-            if (!target.TryGetComponent<QFGCharacterController>(out var controller)) return false;
-            if (!controller.playerControllable) return false;
-            if (controller.connectionToClient != null) return false;
+            // only handle controllable objects that aren't already claimed
+            var controllable = target.GetComponent<IControllable>();
+            if (controllable == null || !controllable.playerControllable) return false;
+            if (target.connectionToClient != null) return false;
 
-            // Only handle if the sender already controls a character
-            QFGCharacterController currentCharacter = null;
+            // only handle if the sender already controls an object
+            NetworkIdentity current = null;
             foreach (var identity in sender.owned)
             {
-                if (identity.TryGetComponent<QFGCharacterController>(out var owned))
+                if (identity.GetComponent<IControllable>() != null)
                 {
-                    currentCharacter = owned;
+                    current = identity;
                     break;
                 }
             }
 
-            if (currentCharacter == null) return false;
+            if (current == null) return false;
 
-            // Removing authority returns the old character to server control, restarting
-            // the server physics loop and reverting it to NpcInput automatically.
-            Debug.Log($"Before Remove currentCharacter.connectionToClient == null: {currentCharacter.connectionToClient == null}");
-            currentCharacter.GetComponent<NetworkIdentity>().RemoveClientAuthority();
-            Debug.Log($"After Remove currentCharacter.connectionToClient == null: {currentCharacter.connectionToClient == null}");
-
-            // Assigning authority to the new character starts the owning client's physics
-            // loop and switches it to PlayerCharacterInput automatically.
+            current.RemoveClientAuthority();
             target.AssignClientAuthority(sender);
             return true;
         }

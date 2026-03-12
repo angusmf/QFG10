@@ -1,3 +1,4 @@
+using QFG10.Simulation;
 using QFG10.Simulation.Characters;
 using QFG10.Simulation.Characters.Abilities;
 using UnityEngine;
@@ -8,25 +9,25 @@ namespace QFG10.Graphics
     {
         private SpriteRenderer spriteRenderer;
         private Animator animator;
-        private QFGCharacterController controller;
+        private KinematicBody body;
 
         private void Awake()
         {
             spriteRenderer = GetComponentInChildren<SpriteRenderer>();
             animator = GetComponentInChildren<Animator>();
-            controller = GetComponentInParent<QFGCharacterController>();
-            controller.GetComponentInChildren<AbilityFlipNetwork>().OnFlipped += FlipSprite;
+            body = GetComponentInParent<KinematicBody>();
+            body.GetComponentInChildren<AbilityFlipNetwork>().OnFlipped += FlipSprite; 
         }
 
         private void Update()
         {
-            if (controller.isOwned)
+            if (body.IsAuthority)
                 SetAnimationProperties();
         }
 
         private void SetAnimationProperties()
         {
-            animator.SetFloat("Speed", Mathf.Abs(controller.Velocity.x));
+            animator.SetFloat("Speed", Mathf.Abs(body.Velocity.x));
         }
 
         private void FlipSprite(bool flipped)

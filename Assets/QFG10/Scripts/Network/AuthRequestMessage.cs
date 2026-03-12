@@ -1,4 +1,5 @@
 using Mirror;
+using QFG10.Network;
 
 namespace QFG10.Network
 {

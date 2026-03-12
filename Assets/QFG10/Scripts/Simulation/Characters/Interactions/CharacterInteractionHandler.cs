@@ -23,17 +23,17 @@ namespace QFG10.Simulation.Characters.Interactions
         {
             var clickHandler = FindFirstObjectByType<ClickHandler2D>();
             if (clickHandler != null)
-                clickHandler.OnClickedGameObject += OnClickedGameObject;
+                clickHandler.OnClickedObject += OnClickedObject;
         }
 
         private void OnDestroy()
         {
             var clickHandler = FindFirstObjectByType<ClickHandler2D>();
             if (clickHandler != null)
-                clickHandler.OnClickedGameObject -= OnClickedGameObject;
+                clickHandler.OnClickedObject -= OnClickedObject;
         }
 
-        private void OnClickedGameObject(GameObject clicked)
+        private void OnClickedObject(GameObject clicked)
         {
             if (!clicked.TryGetComponent<NetworkIdentity>(out var identity)) return;
             CmdHandleClick(identity);

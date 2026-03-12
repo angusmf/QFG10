@@ -1,8 +1,8 @@
+using System;
 using Mirror;
 using Newtonsoft.Json.Linq;
 using QFG10.Persistence;
 using UnityEngine;
-using System;
 
 namespace QFG10.Simulation.Characters.Abilities
 {
@@ -59,10 +59,7 @@ namespace QFG10.Simulation.Characters.Abilities
 
         public JObject Save()
         {
-            return new JObject
-            {
-                ["flipped"] = flipped
-            };
+            return new JObject { ["flipped"] = flipped };
         }
 
         public void Load(JObject data)
