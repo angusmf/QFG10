@@ -1,33 +1,47 @@
 using Mirror;
-using System;
+using Newtonsoft.Json.Linq;
+using QFG10.Persistence;
 using UnityEngine;
+using System;
 
 namespace QFG10.Simulation.Characters.Abilities
 {
-    public class AbilityFlipNetwork : NetworkBehaviour
+    public class AbilityFlipNetwork : NetworkBehaviour, ISaveable
     {
         [SyncVar(hook = nameof(OnFlippedChanged))]
         private bool flipped;
 
         public event Action<bool> OnFlipped;
 
-        // Apply initial synced state when a late-joining client spawns this object
+        public string SaveKey => $"{GetComponentInParent<RuntimeStableId>()?.StableId ?? GetComponentInParent<SceneStableId>()?.StableId}:{GetType().Name}";
+        public string PrefabKey => null;
+
+        public override void OnStartServer()
+        {
+            base.OnStartServer();
+            SaveManager.Instance.Register(this);
+        }
+
+        private void OnDestroy()
+        {
+            SaveManager.Instance.Unregister(this);
+        }
+
         public override void OnStartClient()
         {
             OnFlipped?.Invoke(flipped);
         }
 
-        // Called by AbilityFlip on the owning client or server
         public void SetFlipped(bool value)
         {
             if (isServer)
             {
                 flipped = value;
-                OnFlipped?.Invoke(value); // SyncVar hook does not fire on server
+                OnFlipped?.Invoke(value);
             }
             else
             {
-                OnFlipped?.Invoke(value); // immediate local feedback on owning client
+                OnFlipped?.Invoke(value);
                 CmdSetFlipped(value);
             }
         }
@@ -36,13 +50,24 @@ namespace QFG10.Simulation.Characters.Abilities
         private void CmdSetFlipped(bool value)
         {
             flipped = value;
-            OnFlipped?.Invoke(value); // SyncVar hook does not fire on server
         }
 
         private void OnFlippedChanged(bool oldValue, bool newValue)
         {
-            // Fires on non-owning clients via SyncVar
             OnFlipped?.Invoke(newValue);
+        }
+
+        public JObject Save()
+        {
+            return new JObject
+            {
+                ["flipped"] = flipped
+            };
+        }
+
+        public void Load(JObject data)
+        {
+            SetFlipped(data["flipped"].Value<bool>());
         }
     }
 }
