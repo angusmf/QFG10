@@ -1,4 +1,6 @@
+using System;
 using System.Collections.Generic;
+using System.Linq;
 using Mirror;
 using Newtonsoft.Json.Linq;
 using UnityEngine;
@@ -9,6 +11,9 @@ namespace QFG10.Persistence
     {
         private static SaveManager _instance;
         public static SaveManager Instance => _instance ??= new SaveManager();
+
+        // for unit testing only
+        public static void ResetInstance() => _instance = new SaveManager();
 
         private readonly Dictionary<string, ISaveable> _saveables = new();
         private PrefabRegistry _prefabRegistry;
@@ -52,7 +57,6 @@ namespace QFG10.Persistence
 
         public void SpawnSaveables(JArray snapshot)
         {
-            // track which prefab keys have already been spawned to avoid duplicates
             var spawned = new HashSet<string>();
 
             foreach (var entry in snapshot)
