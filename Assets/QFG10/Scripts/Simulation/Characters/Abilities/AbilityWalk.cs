@@ -4,11 +4,13 @@ namespace QFG10.Simulation.Characters.Abilities
 {
     public class AbilityWalk : AbilityBase
     {
-        public float maxSpeed = 4;
+        public float maxSpeed = 4f;
 
         public override void UpdateAbility()
         {
-            controller.SetTargetVelocity(controller.ControllerInput.Movement * maxSpeed);
+            if (ControllerInput.Movement != Vector2.zero)
+                Debug.Log($"ControllerInput.Movement: {ControllerInput.Movement}");
+            body.SetTargetVelocity(ControllerInput.Movement * maxSpeed);
         }
     }
 }

@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 
 namespace QFG10.Simulation.Characters.Abilities
@@ -15,9 +14,9 @@ namespace QFG10.Simulation.Characters.Abilities
 
         public override void UpdateAbility()
         {
-            if (Mathf.Abs(controller.ControllerInput.Movement.x) > .01f)
+            if (Mathf.Abs(ControllerInput.Movement.x) > .01f)
             {
-                bool flipped = controller.ControllerInput.Movement.x < 0;
+                bool flipped = ControllerInput.Movement.x < 0;
                 network.SetFlipped(flipped);
             }
         }

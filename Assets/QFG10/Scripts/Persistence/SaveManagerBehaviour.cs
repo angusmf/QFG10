@@ -8,22 +8,17 @@ namespace QFG10.Persistence
 {
     public class SaveManagerBehaviour : NetworkBehaviour
     {
-        private const string LastSaveKey = "QFG10 Last Save Key";
         [SerializeField] private PrefabRegistry prefabRegistry;
         [SerializeField] private float autoSaveInterval = 300f;
         [SerializeField] private int maxSnapshots = 20;
         [SerializeField] private string saveDirectory = "Saves";
-        [SerializeField] private string saveDataPath;
-        [SerializeField] private bool loadOnServerStart = true;
 
         private float _autoSaveTimer;
         private ISaveStorage _storage;
 
         public override void OnStartServer()
         {
-            if (string.IsNullOrWhiteSpace(saveDataPath) || !Directory.Exists(saveDataPath))
-                saveDataPath = Application.persistentDataPath;
-            string directory = Path.Combine(saveDataPath, saveDirectory);
+            string directory = Path.Combine(Application.persistentDataPath, saveDirectory);
             _storage = new FileSaveStorage(directory);
 
             SaveManager.Instance.Initialize(
@@ -33,20 +28,6 @@ namespace QFG10.Persistence
             );
 
             LoadConfig();
-
-            if (loadOnServerStart)
-                TriggerLoad(GetLastKey());
-
-        }
-
-        private string GetLastKey()
-        {
-            return PlayerPrefs.GetString(LastSaveKey);
-        }
-
-        private void SaveKey(string key)
-        {
-            PlayerPrefs.SetString(LastSaveKey, key);
         }
 
         private void Update()
@@ -65,9 +46,7 @@ namespace QFG10.Persistence
         {
             string timestamp = DateTime.UtcNow.ToString("yyyy-MM-dd_HH-mm-ss");
             string key = $"save_{timestamp}.json";
-
             SaveManager.Instance.SaveGame(key);
-            SaveKey(key);
             RotateSnapshots();
         }
 
@@ -81,13 +60,8 @@ namespace QFG10.Persistence
             var snapshot = SaveManager.Instance.ReadSave(key);
             if (snapshot == null) return;
 
-            // pass 1: spawn all runtime objects
             SaveManager.Instance.SpawnSaveables(snapshot);
-
-            // wait a frame for Awake/Start to run on spawned objects
             await UniTask.NextFrame();
-
-            // pass 2: restore state for all objects
             SaveManager.Instance.RestoreState(snapshot);
         }
 

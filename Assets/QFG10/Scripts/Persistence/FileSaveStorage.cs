@@ -14,25 +14,10 @@ namespace QFG10.Persistence
             Directory.CreateDirectory(_directory);
         }
 
-        public void Write(string key, string data)
-        {
-            File.WriteAllText(GetPath(key), data);
-        }
-
-        public string Read(string key)
-        {
-            return File.ReadAllText(GetPath(key));
-        }
-
-        public bool Exists(string key)
-        {
-            return File.Exists(GetPath(key));
-        }
-
-        public void Delete(string key)
-        {
-            File.Delete(GetPath(key));
-        }
+        public void Write(string key, string data) => File.WriteAllText(GetPath(key), data);
+        public string Read(string key) => File.ReadAllText(GetPath(key));
+        public bool Exists(string key) => File.Exists(GetPath(key));
+        public void Delete(string key) => File.Delete(GetPath(key));
 
         public string[] List()
         {
@@ -41,9 +26,6 @@ namespace QFG10.Persistence
             return files;
         }
 
-        private string GetPath(string key)
-        {
-            return Path.Combine(_directory, key);
-        }
+        private string GetPath(string key) => Path.Combine(_directory, key);
     }
 }

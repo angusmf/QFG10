@@ -1,6 +1,6 @@
 using Mirror;
 using System.Collections.Generic;
-using QFG10.Simulation.Characters;
+using QFG10.Simulation;
 
 namespace QFG10.Network
 {
@@ -15,6 +15,8 @@ namespace QFG10.Network
     {
         private static PlayerSessionManager _instance;
         public static PlayerSessionManager Instance => _instance ??= new PlayerSessionManager();
+
+        public static void ResetInstance() => _instance = new PlayerSessionManager();
 
         private readonly Dictionary<string, NetworkIdentity> _characterByGuid = new();
         private readonly Dictionary<NetworkConnectionToClient, string> _guidByConnection = new();
@@ -58,11 +60,10 @@ namespace QFG10.Network
         {
             if (!_guidByConnection.TryGetValue(conn, out var guid)) return;
 
-            // copy since RemoveClientAuthority modifies conn.owned
             var owned = new List<NetworkIdentity>(conn.owned);
             foreach (var identity in owned)
             {
-                if (identity.TryGetComponent<QFGCharacterController>(out _))
+                if (identity.GetComponent<IControllable>() != null)
                 {
                     _characterByGuid[guid] = identity;
                     identity.RemoveClientAuthority();
