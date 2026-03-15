@@ -1,7 +1,6 @@
 using Mirror;
-using QFG10.Simulation.Characters;
-using UnityEngine;
 using QFG10.Persistence;
+using UnityEngine;
 
 namespace QFG10.Simulation
 {
@@ -31,9 +30,9 @@ namespace QFG10.Simulation
             var runtimeId = spawned.GetComponent<RuntimeStableId>();
             if (runtimeId != null)
                 runtimeId.Initialize(prefabKey);
-            var controller = spawned.GetComponent<QFGCharacterController>();
-            if (controller != null)
-                controller.playerControllable = true;
+            var controllable = spawned.GetComponent<IControllable>();
+            if (controllable != null)
+                controllable.playerControllable = true;
             NetworkServer.Spawn(spawned);
             Destroy(gameObject);
         }

@@ -1,48 +1,40 @@
-using Cysharp.Threading.Tasks;
-using System;
+using QFG10.Input;
+using Mirror;
 using UnityEngine;
 using UnityEngine.InputSystem;
-
+using System;
 
 namespace QFG10.Input
 {
-    [RequireComponent(typeof(PlayerCharacterInput))]
     public class ClickHandler2D : MonoBehaviour
     {
+        public static ClickHandler2D Instance { get; private set; }
+
         [SerializeField] private Camera cam;
-
-        [SerializeField]
-        private LayerMask layerMask = ~0;
-
-        [SerializeField]
-        private PlayerInput playerInput;
+        [SerializeField] private LayerMask layerMask = ~0;
 
         private InputAction click;
+        private PlayerInput playerInput;
 
-        public Action<GameObject> OnClickedGameObject;
+        public event Action<GameObject> OnClickedObject;
 
-        private async void Awake()
+        private void Awake()
         {
+            Instance = this;
+
             if (cam == null)
-            {
-                cam = GameObject.FindWithTag("MainCamera").GetComponent<Camera>();
-                if (cam == null)
-                    Debug.LogException(new MissingReferenceException("Camera is mising"));
-            }
+                cam = Camera.main;
 
             playerInput = GetComponent<PlayerInput>();
 
             if (layerMask == ~0)
                 layerMask = LayerMask.GetMask("Character", "Interactable");
 
-            await UniTask.WaitUntil(() => playerInput != null);
-
             click = playerInput.actions["click"];
             click.Enable();
             click.performed += HandleClick;
         }
 
-       
         private void OnDisable()
         {
             if (click != null)
@@ -54,19 +46,14 @@ namespace QFG10.Input
 
         private void HandleClick(InputAction.CallbackContext context)
         {
-            if (!context.performed || cam == null)
-                return;
+            if (cam == null) return;
 
             Vector2 screenPos = Mouse.current.position.ReadValue();
             Vector3 worldPos = cam.ScreenToWorldPoint(screenPos);
 
             Collider2D col = Physics2D.OverlapPoint(worldPos, layerMask);
-
             if (col != null)
-            {
-                Debug.Log("Clicked: " + col.gameObject.name);
-                OnClickedGameObject(col.gameObject);
-            }
+                OnClickedObject?.Invoke(col.gameObject);
         }
     }
 }

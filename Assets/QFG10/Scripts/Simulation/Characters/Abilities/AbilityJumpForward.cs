@@ -13,7 +13,7 @@ namespace QFG10.Simulation.Characters.Abilities
         [SerializeField] private float maxCharge = 0.5f;
 
         [Header("Air Jump")]
-        public bool canAirJump = true;
+        public bool canAirJump = false;
         [SerializeField] private float airJumpMinCharge = 0.05f;
         [SerializeField] private float airJumpMaxCharge = 0.3f;
 
@@ -22,55 +22,55 @@ namespace QFG10.Simulation.Characters.Abilities
         private float jumpDirection;
         private bool hasAirJump;
 
+        private GravityComponent gravity;
+
         private void Start()
         {
-            controller.OnLanded += HandleLanded;
+            gravity = GetComponentInParent<GravityComponent>();
+            gravity.OnLanded += HandleLanded;
         }
 
         private void OnDestroy()
         {
-            if (controller != null)
-                controller.OnLanded -= HandleLanded;
+            if (gravity != null)
+                gravity.OnLanded -= HandleLanded;
         }
 
         public override void UpdateAbility()
         {
-            if (controller.ControllerInput.JumpWasPressed)
+            if (ControllerInput.JumpWasPressed)
                 TryBeginCharge();
 
             if (isCharging)
                 chargeTime += Time.deltaTime;
 
-            if (controller.ControllerInput.JumpWasReleased && isCharging)
+            if (ControllerInput.JumpWasReleased && isCharging)
                 ReleaseJump();
         }
 
         private void TryBeginCharge()
         {
-            bool canJump = controller.IsGrounded || (canAirJump && !hasAirJump);
+            bool canJump = gravity.IsGrounded || (canAirJump && !hasAirJump);
             if (!canJump) return;
 
             isCharging = true;
             chargeTime = 0f;
-            jumpDirection = Mathf.Abs(controller.ControllerInput.Movement.x) > 0.01f
-                ? Mathf.Sign(controller.ControllerInput.Movement.x)
+            jumpDirection = Mathf.Abs(ControllerInput.Movement.x) > 0.01f
+                ? Mathf.Sign(ControllerInput.Movement.x)
                 : 0f;
         }
 
         private void ReleaseJump()
         {
-            bool isAirJump = !controller.IsGrounded;
+            bool isAirJump = !gravity.IsGrounded;
             float min = isAirJump ? airJumpMinCharge : minCharge;
             float max = isAirJump ? airJumpMaxCharge : maxCharge;
 
-            // chargeRatio goes from min/max to 1.0 as chargeTime goes from 0 to max
             float chargeRatio = Mathf.Clamp01(chargeTime / max);
             chargeRatio = Mathf.Max(chargeRatio, min / max);
 
-            // X uses SetTargetVelocity so it takes effect while still grounded,
-            // then persists naturally once airborne
-            controller.SetTargetVelocity(new Vector2(jumpForceX * chargeRatio * jumpDirection, 0f));
-            controller.SetYVelocity(jumpForceY * chargeRatio);
+            body.SetTargetVelocity(new Vector2(jumpForceX * chargeRatio * jumpDirection, 0f));
+            body.SetYVelocity(jumpForceY * chargeRatio);
 
             if (isAirJump)
                 hasAirJump = true;
@@ -82,8 +82,7 @@ namespace QFG10.Simulation.Characters.Abilities
 
         private void HandleLanded()
         {
-            // zero out target velocity so the character stops moving horizontally on landing
-            controller.SetTargetVelocity(Vector2.zero);
+            body.SetTargetVelocity(Vector2.zero);
             hasAirJump = false;
         }
     }

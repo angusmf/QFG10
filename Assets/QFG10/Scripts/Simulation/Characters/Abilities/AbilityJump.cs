@@ -2,26 +2,24 @@ using UnityEngine;
 
 namespace QFG10.Simulation.Characters.Abilities
 {
-    // No networking needed. Jump velocity is local state on the authority,
-    // and position is synced by NetworkTransform on the controller.
     public class AbilityJump : AbilityBase
     {
-        [SerializeField]
-        private float jumpForce = 7;
+        [SerializeField] private float jumpForce = 7f;
+
+        private GravityComponent gravity;
+
+        private void Start()
+        {
+            gravity = GetComponentInParent<GravityComponent>();
+        }
 
         public override void UpdateAbility()
         {
-            base.UpdateAbility();
-
-            if (controller.ControllerInput.JumpWasPressed && controller.IsGrounded)
-            {
-                controller.SetYVelocity(jumpForce);
-            }
-            else if (controller.ControllerInput.JumpWasReleased)
-            {
-                if (controller.Velocity.y > 0)
-                    controller.SetYVelocity(0.5f);
-            }
+            if (ControllerInput.JumpWasPressed && gravity.IsGrounded)
+                body.SetYVelocity(jumpForce);
+            else if (ControllerInput.JumpWasReleased)
+                if (body.Velocity.y > 0)
+                    body.SetYVelocity(0.5f);
         }
     }
 }

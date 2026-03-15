@@ -1,13 +1,8 @@
-using Mirror;
 using System.Collections.Generic;
-using UnityEngine;
+using Mirror;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
-    public interface IClickHandler
-    {
-        bool TryHandle(NetworkIdentity target, NetworkConnectionToClient sender);
-    }
     public class ClickHandlerCoordinator
     {
         private readonly List<IClickHandler> _handlers;
@@ -20,11 +15,8 @@ namespace QFG10.Simulation.Characters.Interactions
         public void Handle(NetworkIdentity target, NetworkConnectionToClient sender)
         {
             foreach (var handler in _handlers)
-                if (handler.TryHandle(target, sender)) 
-                {
-                    Debug.Log($"Click handler {handler.GetType()} succeeded");
+                if (handler.TryHandle(target, sender))
                     return;
-                }
         }
     }
 }

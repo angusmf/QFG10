@@ -6,17 +6,15 @@ namespace QFG10.Simulation.Characters.Interactions
     {
         public bool TryHandle(NetworkIdentity target, NetworkConnectionToClient sender)
         {
-            // Only handle controllable characters that aren't already claimed
-            if (!target.TryGetComponent<QFGCharacterController>(out var controller)) return false;
-            if (!controller.playerControllable) return false;
-            if (controller.connectionToClient != null) return false;
+            // only handle controllable objects that aren't already claimed
+            var controllable = target.GetComponent<IControllable>();
+            if (controllable == null || !controllable.playerControllable) return false;
+            if (target.connectionToClient != null) return false;
 
-            // Only handle if the sender doesn't already control a character
+            // only handle if the sender doesn't already control an object
             foreach (var identity in sender.owned)
-                if (identity.TryGetComponent<QFGCharacterController>(out _)) return false;
+                if (identity.GetComponent<IControllable>() != null) return false;
 
-            // Assigning authority causes the owning client's physics loop to start running,
-            // picking up PlayerCharacterInput automatically. The server loop stops for this object.
             target.AssignClientAuthority(sender);
             return true;
         }
