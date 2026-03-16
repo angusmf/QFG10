@@ -3,6 +3,7 @@ using UnityEngine;
 
 namespace QFG10.Simulation.Characters.Abilities
 {
+    [RequireComponent(typeof(AbilityTickerComponent))]
     public abstract class AbilityBase : MonoBehaviour
     {
         protected KinematicBody body;

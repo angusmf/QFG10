@@ -6,7 +6,6 @@ using UnityEngine;
 
 namespace QFG10.Simulation
 {
-    [RequireComponent(typeof(KinematicBody))]
     public class AbilityTickerComponent : MonoBehaviour
     {
         private KinematicBody body;
@@ -16,8 +15,8 @@ namespace QFG10.Simulation
 
         private void Awake()
         {
-            body = GetComponent<KinematicBody>();
-            abilities = GetComponentsInChildren<AbilityBase>().ToList();
+            body = GetComponentInParent<KinematicBody>();
+            abilities = GetComponents<AbilityBase>().ToList();
 
             ControllerInput = body.isServer
                 ? (ICharacterInput)new NpcInput()
