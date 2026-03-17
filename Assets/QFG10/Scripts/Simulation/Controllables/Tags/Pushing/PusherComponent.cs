@@ -3,7 +3,6 @@ using UnityEngine;
 
 namespace QFG10.Simulation
 {
-    [RequireComponent(typeof(KinematicBody))]
     [RequireComponent(typeof(QFGTag))]
     public class PusherComponent : MonoBehaviour
     {
@@ -14,7 +13,7 @@ namespace QFG10.Simulation
 
         private void Awake()
         {
-            body = GetComponent<KinematicBody>();
+            body = GetComponentInParent<KinematicBody>();
             myTag = GetComponent<QFGTag>();
             body.OnCollisionHit += HandleCollisionHit;
         }

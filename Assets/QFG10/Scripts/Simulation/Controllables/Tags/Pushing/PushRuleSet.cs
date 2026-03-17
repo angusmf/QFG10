@@ -8,7 +8,6 @@ namespace QFG10.Simulation
     {
         public List<PushRule> rules = new();
 
-        // returns the first matching rule, or null if none match
         public PushRule GetMatchingRule(QFGTag pusher, QFGTag pushee)
         {
             if (pusher == null || pushee == null) return null;
