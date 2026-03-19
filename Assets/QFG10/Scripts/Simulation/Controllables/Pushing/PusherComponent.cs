@@ -3,18 +3,21 @@ using UnityEngine;
 
 namespace QFG10.Simulation
 {
+    [RequireComponent(typeof(KinematicBody))]
     [RequireComponent(typeof(QFGTag))]
-    public class PusherComponent : MonoBehaviour
+    public class PusherComponent : NetworkBehaviour
     {
         [SerializeField] private PushRuleSet pushRuleSet;
 
         private KinematicBody body;
         private QFGTag myTag;
+        private int groundLayer;
 
         private void Awake()
         {
-            body = GetComponentInParent<KinematicBody>();
+            body = GetComponent<KinematicBody>();
             myTag = GetComponent<QFGTag>();
+            groundLayer = LayerMask.NameToLayer("Ground");
             body.OnCollisionHit += HandleCollisionHit;
         }
 
@@ -32,18 +35,23 @@ namespace QFG10.Simulation
         private void HandleCollisionHit(RaycastHit2D hit, Vector2 delta)
         {
             if (pushRuleSet == null) return;
+            if (hit.collider.gameObject.layer == groundLayer) return;
 
-            var pushable = hit.collider.GetComponent<PushableComponent>();
+            var pushable = PushableComponent.GetByCollider(hit.collider);
             if (pushable == null) return;
 
-            var pusheeTag = hit.collider.GetComponent<QFGTag>();
-            var rule = pushRuleSet.GetMatchingRule(myTag, pusheeTag);
+            var rule = pushRuleSet.GetMatchingRule(myTag, pushable.Tag);
             if (rule == null) return;
 
-            var pusheeBody = hit.collider.GetComponent<KinematicBody>();
-            if (pusheeBody == null) return;
+            CmdPush(pushable.Identity, delta * rule.transferRatio);
+        }
 
-            pusheeBody.Move(delta * rule.transferRatio);
+        [Command]
+        private void CmdPush(NetworkIdentity pushee, Vector2 delta)
+        {
+            var pushable = PushableComponent.GetByIdentity(pushee);
+            if (pushable == null) return;
+            pushable.Body.Move(delta);
         }
     }
 }
