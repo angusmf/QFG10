@@ -18,7 +18,6 @@ namespace QFG10.Simulation
             myTag = GetComponent<QFGTag>();
             groundLayer = LayerMask.NameToLayer("Ground");
             body.OnCollisionHit += HandleCollisionHit;
-            Debug.Log("What aup?");
         }
 
         private void OnDestroy()
