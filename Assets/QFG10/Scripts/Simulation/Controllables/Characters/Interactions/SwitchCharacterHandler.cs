@@ -24,6 +24,11 @@ namespace QFG10.Simulation.Characters.Interactions
 
             if (current == null) return false;
 
+            // proximity check against current character's position
+            var proximity = target.GetComponent<ProximityComponent>();
+            if (proximity == null || !proximity.IsInRange(current.transform.position))
+                return false;
+
             current.RemoveClientAuthority();
             target.AssignClientAuthority(sender);
             return true;
