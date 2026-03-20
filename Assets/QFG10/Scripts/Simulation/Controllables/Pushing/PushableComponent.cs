@@ -4,7 +4,6 @@ using UnityEngine;
 
 namespace QFG10.Simulation
 {
-    [RequireComponent(typeof(KinematicBody))]
     [RequireComponent(typeof(QFGTag))]
     public class PushableComponent : MonoBehaviour
     {
@@ -19,9 +18,9 @@ namespace QFG10.Simulation
         private void Awake()
         {
             Tag = GetComponent<QFGTag>();
-            Identity = GetComponent<NetworkIdentity>();
-            Body = GetComponent<KinematicBody>();
-            Collider = GetComponent<Collider2D>();
+            Identity = GetComponentInParent<NetworkIdentity>();
+            Body = GetComponentInParent<KinematicBody>();
+            Collider = GetComponentInParent<Collider2D>();
 
             if (Collider != null)
                 ColliderRegistry[Collider] = this;
