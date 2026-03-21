@@ -5,8 +5,8 @@ namespace QFG10.Simulation.Characters.Abilities
     public class AbilityJumpForward : AbilityBase
     {
         [Header("Jump Force")]
-        [SerializeField] private float jumpForceX = 50f;
-        [SerializeField] private float jumpForceY = 70f;
+        [SerializeField] private float jumpForceX = 5f;
+        [SerializeField] private float jumpForceY = 7f;
 
         [Header("Charge")]
         [SerializeField] private float minCharge = 0.05f;

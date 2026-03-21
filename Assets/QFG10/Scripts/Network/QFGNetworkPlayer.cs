@@ -1,25 +1,24 @@
-using QFG10.Input;
 using Mirror;
+using System;
 using UnityEngine;
 
-namespace QFG10.Simulation.Characters
+namespace QFG10.Network
 {
     public class QFGNetworkPlayer : NetworkBehaviour
     {
-        public override void OnStartLocalPlayer()
+        [SyncVar(hook = nameof(HandleControlledCharacterSyncVar))]
+        public NetworkIdentity controlledCharacter;
+
+        public static event Action<NetworkIdentity, NetworkIdentity> OnControlledCharacterChanged;
+
+        private void HandleControlledCharacterSyncVar(NetworkIdentity oldValue, NetworkIdentity newValue)
         {
-            ClickHandler2D.Instance.OnClickedObject += HandleClickedObject;
+            OnControlledCharacterChanged?.Invoke(oldValue, newValue);
         }
 
-        private void OnDestroy()
+        public void SetControlledCharacter(NetworkIdentity character)
         {
-            if (ClickHandler2D.Instance != null)
-                ClickHandler2D.Instance.OnClickedObject -= HandleClickedObject;
-        }
-
-        private void HandleClickedObject(GameObject clicked)
-        {
-            // click handling is routed through CharacterInteractionHandler
+            controlledCharacter = character;
         }
     }
 }
