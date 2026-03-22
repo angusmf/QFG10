@@ -1,4 +1,5 @@
 using Mirror;
+using QFG10.Network;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
@@ -6,12 +7,10 @@ namespace QFG10.Simulation.Characters.Interactions
     {
         public bool TryHandle(NetworkIdentity target, NetworkConnectionToClient sender)
         {
-            // only handle controllable objects that aren't already claimed
             var controllable = target.GetComponent<IControllable>();
             if (controllable == null || !controllable.playerControllable) return false;
             if (target.connectionToClient != null) return false;
 
-            // only handle if the sender already controls an object
             NetworkIdentity current = null;
             foreach (var identity in sender.owned)
             {
@@ -24,13 +23,17 @@ namespace QFG10.Simulation.Characters.Interactions
 
             if (current == null) return false;
 
-            // proximity check against current character's position
             var proximity = target.GetComponent<ProximityComponent>();
             if (proximity == null || !proximity.IsInRange(current.transform.position))
                 return false;
 
             current.RemoveClientAuthority();
             target.AssignClientAuthority(sender);
+
+            var playerObject = sender.identity.GetComponent<QFGNetworkPlayer>();
+            if (playerObject != null)
+                playerObject.SetControlledCharacter(target);
+
             return true;
         }
     }
