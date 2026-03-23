@@ -5,8 +5,12 @@ namespace QFG10.Simulation.Characters.Abilities
     public class AbilityJumpForward : AbilityBase
     {
         [Header("Jump Force")]
-        [SerializeField] private float jumpForceX = 5f;
-        [SerializeField] private float jumpForceY = 7f;
+        [SerializeField] private float jumpForceX = 50f;
+        [SerializeField] private float jumpForceY = 70f;
+
+        [Header("Mounted Jump Force")]
+        [SerializeField] private float mountedJumpForceX = 60f;
+        [SerializeField] private float mountedJumpForceY = 80f;
 
         [Header("Charge")]
         [SerializeField] private float minCharge = 0.05f;
@@ -23,10 +27,12 @@ namespace QFG10.Simulation.Characters.Abilities
         private bool hasAirJump;
 
         private GravityComponent gravity;
+        private MountComponent mount;
 
         private void Start()
         {
-            gravity = GetComponentInParent<GravityComponent>();
+            gravity = this.FindComponent<GravityComponent>();
+            mount = this.FindComponent<MountComponent>();
             gravity.OnLanded += HandleLanded;
         }
 
@@ -69,8 +75,12 @@ namespace QFG10.Simulation.Characters.Abilities
             float chargeRatio = Mathf.Clamp01(chargeTime / max);
             chargeRatio = Mathf.Max(chargeRatio, min / max);
 
-            body.SetTargetVelocity(new Vector2(jumpForceX * chargeRatio * jumpDirection, 0f));
-            body.SetYVelocity(jumpForceY * chargeRatio);
+            bool isRidden = mount != null && mount.IsRidden;
+            float forceX = (isRidden ? mountedJumpForceX : jumpForceX) * chargeRatio * jumpDirection;
+            float forceY = (isRidden ? mountedJumpForceY : jumpForceY) * chargeRatio;
+
+            body.SetTargetVelocity(new Vector2(forceX, 0f));
+            body.SetYVelocity(forceY);
 
             if (isAirJump)
                 hasAirJump = true;

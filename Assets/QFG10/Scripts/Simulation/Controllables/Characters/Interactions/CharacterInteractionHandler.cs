@@ -9,13 +9,15 @@ namespace QFG10.Simulation.Characters.Interactions
     {
         private ClickHandlerCoordinator _coordinator;
 
-        private void Start()
+        public override void OnStartServer()
         {
-            if (!isServer) return;
             _coordinator = new ClickHandlerCoordinator(new List<IClickHandler>
             {
+                new DismountHandler(),
+                new MountHandler(),
                 new GetCharacterHandler(),
                 new SwitchCharacterHandler()
+                //new ClaimSecondCharacterHandler() //for testing with two characters
             });
         }
 

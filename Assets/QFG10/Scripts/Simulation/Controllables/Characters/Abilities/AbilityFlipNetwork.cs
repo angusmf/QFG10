@@ -13,7 +13,7 @@ namespace QFG10.Simulation.Characters.Abilities
 
         public event Action<bool> OnFlipped;
 
-        public string SaveKey => $"{GetComponentInParent<RuntimeStableId>()?.StableId ?? GetComponentInParent<SceneStableId>()?.StableId}:{GetType().Name}";
+        public string SaveKey => $"{this.FindComponent<RuntimeStableId>()?.StableId ?? this.FindComponent<SceneStableId>()?.StableId}:{GetType().Name}";
         public string PrefabKey => null;
 
         public override void OnStartServer()

@@ -10,7 +10,7 @@ namespace QFG10.Simulation.Characters.Abilities
 
         private void Start()
         {
-            gravity = GetComponentInParent<GravityComponent>();
+            gravity = this.FindComponent<GravityComponent>();
         }
 
         public override void UpdateAbility()

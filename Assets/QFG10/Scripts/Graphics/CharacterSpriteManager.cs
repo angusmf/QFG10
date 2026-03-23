@@ -2,6 +2,7 @@ using QFG10.Simulation;
 using QFG10.Simulation.Characters;
 using QFG10.Simulation.Characters.Abilities;
 using UnityEngine;
+using QFG10;
 
 namespace QFG10.Graphics
 {
@@ -13,10 +14,10 @@ namespace QFG10.Graphics
 
         private void Awake()
         {
-            spriteRenderer = GetComponentInChildren<SpriteRenderer>();
-            animator = GetComponentInChildren<Animator>();
-            body = GetComponentInParent<KinematicBody>();
-            body.GetComponentInChildren<AbilityFlipNetwork>().OnFlipped += FlipSprite; 
+            spriteRenderer = this.FindComponent<SpriteRenderer>();
+            animator = this.FindComponent<Animator>();
+            body = this.FindComponent<KinematicBody>();
+            body.FindComponent<AbilityFlipNetwork>().OnFlipped += FlipSprite; 
         }
 
         private void Update()

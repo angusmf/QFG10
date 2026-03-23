@@ -15,7 +15,7 @@ namespace QFG10.Simulation
 
         private void Awake()
         {
-            body = GetComponentInParent<KinematicBody>();
+            body = this.FindComponent<KinematicBody>();
             abilities = GetComponents<AbilityBase>().ToList();
 
             ControllerInput = body.isServer
