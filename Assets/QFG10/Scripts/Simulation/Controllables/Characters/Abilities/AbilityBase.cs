@@ -13,8 +13,8 @@ namespace QFG10.Simulation.Characters.Abilities
 
         private void Awake()
         {
-            body = GetComponentInParent<KinematicBody>();
-            ticker = GetComponentInParent<AbilityTickerComponent>();
+            body = this.FindComponent<KinematicBody>();
+            ticker = this.FindComponent<AbilityTickerComponent>();
         }
 
         public virtual void UpdateAbility() { }

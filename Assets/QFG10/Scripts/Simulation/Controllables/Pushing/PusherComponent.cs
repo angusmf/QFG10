@@ -1,4 +1,5 @@
 using Mirror;
+using QFG10.Simulation.Characters;
 using UnityEngine;
 
 namespace QFG10.Simulation
@@ -14,8 +15,8 @@ namespace QFG10.Simulation
 
         private void Awake()
         {
-            body = GetComponentInParent<KinematicBody>();
-            myTag = GetComponent<QFGTag>();
+            body = this.FindComponent<KinematicBody>();
+            myTag = this.FindComponent<QFGTag>();
             groundLayer = LayerMask.NameToLayer("Ground");
             body.OnCollisionHit += HandleCollisionHit;
         }

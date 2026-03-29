@@ -35,6 +35,11 @@ namespace QFG10.Simulation
 
         private void Start()
         {
+            RefreshContactFilter();
+        }
+
+        public void RefreshContactFilter()
+        {
             contactFilter.useTriggers = false;
             contactFilter.SetLayerMask(Physics2D.GetLayerCollisionMask(gameObject.layer));
             contactFilter.useLayerMask = true;

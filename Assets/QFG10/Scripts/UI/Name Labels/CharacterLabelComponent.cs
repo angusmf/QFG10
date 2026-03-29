@@ -21,8 +21,8 @@ namespace QFG10.Graphics
 
         private void Awake()
         {
-            myIdentity = GetComponentInParent<NetworkIdentity>();
-            nameComponent = GetComponent<CharacterNameComponent>();
+            myIdentity = this.FindComponent<NetworkIdentity>();
+            nameComponent = this.FindComponent<CharacterNameComponent>();
             mainCamera = Camera.main;
             CreateLabel();
             labelRoot.SetActive(false);
@@ -57,7 +57,7 @@ namespace QFG10.Graphics
             canvas.renderMode = RenderMode.WorldSpace;
             canvas.worldCamera = mainCamera;
 
-            var canvasRect = labelRoot.GetComponent<RectTransform>();
+            var canvasRect = labelRoot.FindComponent<RectTransform>();
             canvasRect.sizeDelta = new Vector2(400f, 80f);
 
             var textGo = new GameObject("NameText");
@@ -78,7 +78,7 @@ namespace QFG10.Graphics
             nameText.fontMaterial.SetFloat(ShaderUtilities.ID_OutlineWidth, outlineWidth);
             nameText.fontMaterial.SetColor(ShaderUtilities.ID_OutlineColor, Color.black);
 
-            var textRect = textGo.GetComponent<RectTransform>();
+            var textRect = textGo.FindComponent<RectTransform>();
             textRect.anchorMin = Vector2.zero;
             textRect.anchorMax = Vector2.one;
             textRect.offsetMin = Vector2.zero;
@@ -102,7 +102,7 @@ namespace QFG10.Graphics
             string characterName = nameComponent != null ? nameComponent.CharacterName : "Unknown";
 
             bool isLocalPlayer = NetworkClient.localPlayer != null &&
-                NetworkClient.localPlayer.GetComponent<QFGNetworkPlayer>()?.controlledCharacter == myIdentity;
+                NetworkClient.localPlayer.FindComponent<QFGNetworkPlayer>()?.controlledCharacter == myIdentity;
 
             nameText.text = isLocalPlayer ? $"{characterName} *" : characterName;
         }

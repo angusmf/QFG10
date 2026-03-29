@@ -17,10 +17,10 @@ namespace QFG10.Simulation
 
         private void Awake()
         {
-            Tag = GetComponent<QFGTag>();
-            Identity = GetComponentInParent<NetworkIdentity>();
-            Body = GetComponentInParent<KinematicBody>();
-            Collider = GetComponentInParent<Collider2D>();
+            Tag = this.FindComponent<QFGTag>();
+            Identity = this.FindComponent<NetworkIdentity>();
+            Body = this.FindComponent<KinematicBody>();
+            Collider = this.FindComponent<Collider2D>();
 
             if (Collider != null)
                 ColliderRegistry[Collider] = this;
