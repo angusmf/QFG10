@@ -1,3 +1,4 @@
+using QFG10;
 using QFG10.Simulation;
 using QFG10.Simulation.Characters;
 using QFG10.Simulation.Characters.Abilities;
@@ -10,13 +11,15 @@ namespace QFG10.Graphics
         private SpriteRenderer spriteRenderer;
         private Animator animator;
         private KinematicBody body;
+        private RiderComponent rider;
 
         private void Awake()
         {
-            spriteRenderer = GetComponentInChildren<SpriteRenderer>();
-            animator = GetComponentInChildren<Animator>();
-            body = GetComponentInParent<KinematicBody>();
-            body.GetComponentInChildren<AbilityFlipNetwork>().OnFlipped += FlipSprite; 
+            spriteRenderer = this.FindComponent<SpriteRenderer>();
+            animator = this.FindComponent<Animator>();
+            body = this.FindComponent<KinematicBody>();
+            rider = body.FindComponent<RiderComponent>();
+            body.FindComponent<AbilityFlipNetwork>().OnFlipped += FlipSprite; 
         }
 
         private void Update()
@@ -28,6 +31,10 @@ namespace QFG10.Graphics
         private void SetAnimationProperties()
         {
             animator.SetFloat("Speed", Mathf.Abs(body.Velocity.x));
+            if (rider != null)
+            {
+                animator.SetBool("Riding", rider.IsRiding);
+            }
         }
 
         private void FlipSprite(bool flipped)

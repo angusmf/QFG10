@@ -8,25 +8,28 @@ namespace QFG10.Simulation.Characters.Abilities
         [SerializeField] private float jumpForceX = 5f;
         [SerializeField] private float jumpForceY = 7f;
 
-        [Header("Charge")]
-        [SerializeField] private float minCharge = 0.05f;
-        [SerializeField] private float maxCharge = 0.5f;
+        [Header("Mounted Jump Force")]
+        [SerializeField] private float mountedJumpForceX = 6f;
+        [SerializeField] private float mountedJumpForceY = 8f;
+
+        [Header("Jump Cut")]
+        [SerializeField] private float jumpCutFactor = 0.5f;
 
         [Header("Air Jump")]
         public bool canAirJump = false;
-        [SerializeField] private float airJumpMinCharge = 0.05f;
-        [SerializeField] private float airJumpMaxCharge = 0.3f;
+        [SerializeField] private float airJumpForceX = 50f;
+        [SerializeField] private float airJumpForceY = 50f;
 
-        private bool isCharging;
-        private float chargeTime;
-        private float jumpDirection;
         private bool hasAirJump;
+        private float jumpDirection;
 
         private GravityComponent gravity;
+        private MountComponent mount;
 
         private void Start()
         {
-            gravity = GetComponentInParent<GravityComponent>();
+            gravity = this.FindComponent<GravityComponent>();
+            mount = this.FindComponent<MountComponent>();
             gravity.OnLanded += HandleLanded;
         }
 
@@ -39,45 +42,38 @@ namespace QFG10.Simulation.Characters.Abilities
         public override void UpdateAbility()
         {
             if (ControllerInput.JumpWasPressed)
-                TryBeginCharge();
+                TryJump();
 
-            if (isCharging)
-                chargeTime += Time.deltaTime;
-
-            if (ControllerInput.JumpWasReleased && isCharging)
-                ReleaseJump();
+            if (ControllerInput.JumpWasReleased)
+                CutJump();
         }
 
-        private void TryBeginCharge()
+        private void TryJump()
         {
-            bool canJump = gravity.IsGrounded || (canAirJump && !hasAirJump);
-            if (!canJump) return;
+            bool isGrounded = gravity.IsGrounded;
+            bool canAir = canAirJump && !hasAirJump;
 
-            isCharging = true;
-            chargeTime = 0f;
+            if (!isGrounded && !canAir) return;
+
             jumpDirection = Mathf.Abs(ControllerInput.Movement.x) > 0.01f
                 ? Mathf.Sign(ControllerInput.Movement.x)
                 : 0f;
+
+            bool isRidden = mount != null && mount.IsRidden;
+            float forceX = isRidden ? mountedJumpForceX : (canAir ? airJumpForceX : jumpForceX);
+            float forceY = isRidden ? mountedJumpForceY : (canAir ? airJumpForceY : jumpForceY);
+
+            body.SetTargetVelocity(new Vector2(forceX * jumpDirection, 0f));
+            body.SetYVelocity(forceY);
+
+            if (!isGrounded)
+                hasAirJump = true;
         }
 
-        private void ReleaseJump()
+        private void CutJump()
         {
-            bool isAirJump = !gravity.IsGrounded;
-            float min = isAirJump ? airJumpMinCharge : minCharge;
-            float max = isAirJump ? airJumpMaxCharge : maxCharge;
-
-            float chargeRatio = Mathf.Clamp01(chargeTime / max);
-            chargeRatio = Mathf.Max(chargeRatio, min / max);
-
-            body.SetTargetVelocity(new Vector2(jumpForceX * chargeRatio * jumpDirection, 0f));
-            body.SetYVelocity(jumpForceY * chargeRatio);
-
-            if (isAirJump)
-                hasAirJump = true;
-
-            isCharging = false;
-            chargeTime = 0f;
-            jumpDirection = 0f;
+            if (body.Velocity.y > 0)
+                body.SetYVelocity(body.Velocity.y * jumpCutFactor);
         }
 
         private void HandleLanded()

@@ -12,13 +12,14 @@ namespace QFG10.Simulation
         [SerializeField] private string prefabKey;
         [SerializeField] private NameGeneratorBase nameGenerator;
         [SerializeField] private string overrideName;
+        [SerializeField] private bool solid;
 
         private void OnValidate()
         {
-            var spriteRenderer = GetComponent<SpriteRenderer>();
+            var spriteRenderer = this.FindComponent<SpriteRenderer>();
             if (prefab != null)
             {
-                var prefabSprite = prefab.GetComponentInChildren<SpriteRenderer>();
+                var prefabSprite = prefab.FindComponent<SpriteRenderer>();
                 if (prefabSprite != null)
                 {
                     spriteRenderer.sprite = prefabSprite.sprite;
@@ -31,7 +32,7 @@ namespace QFG10.Simulation
         {
             var spawned = Instantiate(prefab, transform.position, transform.rotation);
 
-            var runtimeId = spawned.GetComponent<RuntimeStableId>();
+            var runtimeId = spawned.FindComponent<RuntimeStableId>();
             if (runtimeId != null)
                 runtimeId.Initialize(prefabKey);
 
@@ -39,7 +40,7 @@ namespace QFG10.Simulation
             if (controllable != null)
                 controllable.playerControllable = true;
 
-            var nameNetwork = spawned.GetComponentInChildren<CharacterNameNetwork>();
+            var nameNetwork = spawned.FindComponent<CharacterNameNetwork>();
             if (nameNetwork != null)
             {
                 string name = !string.IsNullOrEmpty(overrideName)
@@ -47,9 +48,12 @@ namespace QFG10.Simulation
                     : nameGenerator != null
                         ? nameGenerator.GenerateName()
                         : "Unnamed";
-                Debug.Log($"name: {name}");
                 nameNetwork.SetName(name);
             }
+
+            var controllableCollision = spawned.FindComponent<ControllableCollisionComponent>();
+            if (controllableCollision != null)
+                controllableCollision.SetSolid(solid);
 
             NetworkServer.Spawn(spawned);
             Destroy(gameObject);

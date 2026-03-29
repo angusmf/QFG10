@@ -12,6 +12,7 @@ namespace QFG10.Persistence
         public static void ResetInstance() => _instance = new SaveManager();
 
         private readonly Dictionary<string, ISaveable> _saveables = new();
+        private readonly Dictionary<ISaveable, string> _saveableKeys = new();
         private PrefabRegistry _prefabRegistry;
         private ISaveSerializer _serializer;
         private ISaveStorage _storage;
@@ -25,12 +26,18 @@ namespace QFG10.Persistence
 
         public void Register(ISaveable saveable)
         {
-            _saveables[saveable.SaveKey] = saveable;
+            var key = saveable.SaveKey;
+            _saveables[key] = saveable;
+            _saveableKeys[saveable] = key;
         }
 
         public void Unregister(ISaveable saveable)
         {
-            _saveables.Remove(saveable.SaveKey);
+            if (_saveableKeys.TryGetValue(saveable, out var key))
+            {
+                _saveables.Remove(key);
+                _saveableKeys.Remove(saveable);
+            }
         }
 
         public void SaveGame(string key)

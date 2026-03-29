@@ -28,7 +28,7 @@ namespace QFG10.Input
             playerInput = GetComponent<PlayerInput>();
 
             if (layerMask == ~0)
-                layerMask = LayerMask.GetMask("Character", "Interactable");
+                layerMask = LayerMask.GetMask("Controllable", "ControllableSolid", "Interactable", "Character");
 
             click = playerInput.actions["click"];
             click.Enable();

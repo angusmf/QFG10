@@ -10,7 +10,7 @@ namespace QFG10.Simulation.Characters
 
         public string CharacterName { get; private set; }
 
-        public string SaveKey => $"{GetComponentInParent<RuntimeStableId>()?.StableId ?? GetComponentInParent<SceneStableId>()?.StableId}:{GetType().Name}";
+        public string SaveKey => $"{this.FindComponent<RuntimeStableId>()?.StableId ?? this.FindComponent<SceneStableId>()?.StableId}:{GetType().Name}";
         public string PrefabKey => null;
 
         private void Start()
