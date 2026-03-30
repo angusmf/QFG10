@@ -6,15 +6,18 @@ namespace QFG10.Simulation.Characters
 {
     public class CharacterNameComponent : MonoBehaviour, ISaveable
     {
-
-
         public string CharacterName { get; private set; }
 
-        public string SaveKey => $"{this.FindComponent<RuntimeStableId>()?.StableId ?? this.FindComponent<SceneStableId>()?.StableId}:{GetType().Name}";
+        private string _saveKey;
+
+        public string SaveKey => _saveKey;
         public string PrefabKey => null;
 
         private void Start()
         {
+            var stableId = this.FindComponent<RuntimeStableId>()?.StableId
+                        ?? this.FindComponent<SceneStableId>()?.StableId;
+            _saveKey = $"{stableId}:{GetType().Name}";
             SaveManager.Instance.Register(this);
         }
 

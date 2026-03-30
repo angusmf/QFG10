@@ -6,11 +6,23 @@ namespace QFG10.Simulation
 {
     public class PositionSaveComponent : MonoBehaviour, ISaveable
     {
-        public string SaveKey => $"{GetComponent<RuntimeStableId>()?.StableId ?? GetComponent<SceneStableId>()?.StableId}:{GetType().Name}";
-        public string PrefabKey => GetComponent<RuntimeStableId>()?.PrefabKey;
+        private string _saveKey;
+        private string _prefabKey;
+
+        public string SaveKey => _saveKey;
+        public string PrefabKey => _prefabKey;
+
+        private void Awake()
+        {
+            _prefabKey = GetComponent<RuntimeStableId>()?.PrefabKey;
+        }
 
         private void Start()
         {
+            var stableId = GetComponent<RuntimeStableId>()?.StableId
+                        ?? GetComponent<SceneStableId>()?.StableId;
+            _saveKey = $"{stableId}:{GetType().Name}";
+            _prefabKey = GetComponent<RuntimeStableId>()?.PrefabKey;
             SaveManager.Instance.Register(this);
         }
 
