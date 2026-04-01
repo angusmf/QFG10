@@ -294,6 +294,7 @@ Transform:
   - {fileID: 7170373192890684881}
   - {fileID: 2674886828670440802}
   - {fileID: 6274225643764288204}
+  - {fileID: 5719388471341393211}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &6585158692920349223
@@ -694,6 +695,53 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0.57}
   m_Size: {x: 0.96, y: 2.5}
   m_Direction: 0
+--- !u!1 &7986478078665383687
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5719388471341393211}
+  - component: {fileID: 1147180382859337821}
+  m_Layer: 7
+  m_Name: Relationships
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5719388471341393211
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7986478078665383687}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6930624663146826091}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1147180382859337821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7986478078665383687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d519ee4393529704f8155c218a311cf8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: QFG10::QFG10.Simulation.Relationships.RelationshipNode
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
 --- !u!1 &8427970878451714775
 GameObject:
   m_ObjectHideFlags: 0

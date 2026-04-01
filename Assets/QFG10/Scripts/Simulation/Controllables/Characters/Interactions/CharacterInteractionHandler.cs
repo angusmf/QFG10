@@ -2,11 +2,14 @@ using Mirror;
 using System.Collections.Generic;
 using UnityEngine;
 using QFG10.Input;
+using QFG10.Simulation.Relationships;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
     public class CharacterInteractionHandler : NetworkBehaviour
     {
+        [SerializeField] private RelationshipType mountedRelationshipType;
+
         private ClickHandlerCoordinator _coordinator;
 
         public override void OnStartServer()
@@ -14,10 +17,9 @@ namespace QFG10.Simulation.Characters.Interactions
             _coordinator = new ClickHandlerCoordinator(new List<IClickHandler>
             {
                 new DismountHandler(),
-                new MountHandler(),
+                new MountHandler(mountedRelationshipType),
                 new GetCharacterHandler(),
                 new SwitchCharacterHandler()
-                //new ClaimSecondCharacterHandler() //for testing with two characters
             });
         }
 

@@ -1,40 +1,41 @@
 using Mirror;
 using QFG10.Network;
 using QFG10.Simulation.Characters;
+using QFG10.Simulation.Relationships;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
     public class MountHandler : IClickHandler
     {
+        private readonly RelationshipType _mountedType;
+
+        public MountHandler(RelationshipType mountedType)
+        {
+            _mountedType = mountedType;
+        }
+
         public bool TryHandle(NetworkIdentity target, NetworkConnectionToClient sender)
         {
             var mountComponent = target.FindComponent<MountComponent>();
             if (mountComponent == null || mountComponent.IsRidden) return false;
 
-            NetworkIdentity riderIdentity = null;
-            RiderComponent riderComponent = null;
-            foreach (var identity in sender.owned)
-            {
-                var rc = identity.FindComponent<RiderComponent>();
-                if (rc != null)
-                {
-                    riderIdentity = identity;
-                    riderComponent = rc;
-                    break;
-                }
-            }
+            var networkPlayer = sender.identity.FindComponent<QFGNetworkPlayer>();
+            if (networkPlayer == null) return false;
 
-            if (riderIdentity == null) return false;
-            if (riderComponent.IsRiding) return false;
+            var controlledCharacter = networkPlayer.controlledCharacter;
+            if (controlledCharacter == null) return false;
+
+            var riderComponent = controlledCharacter.FindComponent<RiderComponent>();
+            if (riderComponent == null || riderComponent.IsRiding) return false;
 
             var proximity = target.FindComponent<ProximityComponent>();
-            if (proximity == null || !proximity.IsInRange(riderIdentity.transform.position)) return false;
+            if (proximity == null || !proximity.IsInRange(controlledCharacter.transform.position)) return false;
 
-            target.AssignClientAuthority(sender);
+            // mount is parent (root), rider is child
+            RelationshipManager.Instance.Link(target, controlledCharacter, _mountedType);
+            AuthorityManager.Instance.AssignSubtreeAuthority(target, sender);
 
-            mountComponent.Mount(riderIdentity, sender);
-            var networkPlayer = sender.identity.FindComponent<QFGNetworkPlayer>();
-            networkPlayer?.SetControlledCharacter(target);
+            networkPlayer.SetControlledCharacter(target);
             return true;
         }
     }
