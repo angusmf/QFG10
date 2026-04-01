@@ -202,6 +202,87 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 3721610583035493112}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1201108174
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1201108175}
+  - component: {fileID: 1201108178}
+  - component: {fileID: 1201108177}
+  - component: {fileID: 1201108176}
+  m_Layer: 0
+  m_Name: RelationshipManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1201108175
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1201108174}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1782938290}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1201108176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1201108174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 683e934d89fd14840a1836035369f417, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: QFG10::QFG10.Simulation.Relationships.RelationshipTypeRegistrar
+  relationshipTypes:
+  - {fileID: 11400000, guid: 1018b4024492176419e003e3488f9873, type: 2}
+  - {fileID: 11400000, guid: f852d0e85705a914492aa92965684153, type: 2}
+--- !u!114 &1201108177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1201108174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0caf0397dcb89214e999d216ab3ca6d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: QFG10::QFG10.Simulation.Relationships.RelationshipManagerBehaviour
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+--- !u!114 &1201108178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1201108174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b91ecbcc199f4492b9a91e820070131, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mirror::Mirror.NetworkIdentity
+  sceneId: 1611705894
+  _assetId: 0
+  serverOnly: 0
+  visibility: 0
+  hasSpawned: 0
 --- !u!1 &1268847626
 GameObject:
   m_ObjectHideFlags: 0
@@ -267,6 +348,8 @@ MonoBehaviour:
   syncDirection: 0
   syncMode: 0
   syncInterval: 0
+  mountedRelationshipType: {fileID: 11400000, guid: f852d0e85705a914492aa92965684153,
+    type: 2}
 --- !u!1 &1309538757
 GameObject:
   m_ObjectHideFlags: 0
@@ -676,6 +759,7 @@ Transform:
   - {fileID: 1026727899}
   - {fileID: 1824300580}
   - {fileID: 1309538758}
+  - {fileID: 1201108175}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1824300579

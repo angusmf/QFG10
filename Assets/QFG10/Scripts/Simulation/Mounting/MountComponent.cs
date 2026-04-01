@@ -1,5 +1,6 @@
 using Mirror;
 using UnityEngine;
+using QFG10.Simulation.Relationships;
 
 namespace QFG10.Simulation.Characters
 {
@@ -7,32 +8,22 @@ namespace QFG10.Simulation.Characters
     {
         [SerializeField] private Transform seatTransform;
 
-        [SyncVar] public NetworkIdentity rider;
-
-        public bool IsRidden => rider != null;
+        public bool IsRidden => GetRider() != null;
         public Transform SeatTransform => seatTransform;
 
-        public void Mount(NetworkIdentity newRider, NetworkConnectionToClient conn)
-        {
-            rider = newRider;
-            var riderComponent = newRider.FindComponent<RiderComponent>();
-            if (riderComponent != null)
-                riderComponent.OnMounted(netIdentity, seatTransform, conn);
-        }
+        public NetworkIdentity rider => GetRider();
 
-        public void Dismount(NetworkConnectionToClient conn)
+        private NetworkIdentity GetRider()
         {
-            if (rider == null) return;
+            var node = this.FindComponent<RelationshipNode>();
+            if (node == null) return null;
 
-            var riderComponent = rider.FindComponent<RiderComponent>();
-            if (riderComponent != null)
+            foreach (var child in node.Children)
             {
-                var kb = this.FindComponent<KinematicBody>();
-                bool facingLeft = kb != null && kb.velocity.x < 0;
-                riderComponent.OnDismounted(transform, facingLeft, conn);
+                if (child != null && child.FindComponent<RiderComponent>() != null)
+                    return child;
             }
-
-            rider = null;
+            return null;
         }
 
         private void OnDrawGizmos()

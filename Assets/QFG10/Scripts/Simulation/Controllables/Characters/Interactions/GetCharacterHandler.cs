@@ -1,5 +1,6 @@
 using Mirror;
 using QFG10.Network;
+using QFG10.Simulation.Relationships;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
@@ -11,15 +12,13 @@ namespace QFG10.Simulation.Characters.Interactions
             if (controllable == null || !controllable.playerControllable) return false;
             if (target.connectionToClient != null) return false;
 
-            foreach (var identity in sender.owned)
-                if (identity.GetComponent<IControllable>() != null) return false;
+            var networkPlayer = sender.identity.GetComponent<QFGNetworkPlayer>();
+            if (networkPlayer == null) return false;
 
-            target.AssignClientAuthority(sender);
+            if (networkPlayer.controlledCharacter != null) return false;
 
-            var playerObject = sender.identity.GetComponent<QFGNetworkPlayer>();
-            if (playerObject != null)
-                playerObject.SetControlledCharacter(target);
-
+            AuthorityManager.Instance.AssignSubtreeAuthority(target, sender);
+            networkPlayer.SetControlledCharacter(target);
             return true;
         }
     }

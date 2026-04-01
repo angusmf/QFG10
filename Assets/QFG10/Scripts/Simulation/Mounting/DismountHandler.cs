@@ -1,6 +1,7 @@
 using Mirror;
 using QFG10.Network;
 using QFG10.Simulation.Characters;
+using QFG10.Simulation.Relationships;
 
 namespace QFG10.Simulation.Characters.Interactions
 {
@@ -8,31 +9,26 @@ namespace QFG10.Simulation.Characters.Interactions
     {
         public bool TryHandle(NetworkIdentity target, NetworkConnectionToClient sender)
         {
-            RiderComponent riderComponent = null;
-            NetworkIdentity riderIdentity = null;
-            foreach (var identity in sender.owned)
-            {
-                var rc = identity.FindComponent<RiderComponent>();
-                if (rc != null && rc.IsRiding)
-                {
-                    riderComponent = rc;
-                    riderIdentity = identity;
-                    break;
-                }
-            }
-
-            if (riderComponent == null) return false;
-            if (riderComponent.CurrentMount != target) return false;
-
-            var mountComponent = target.FindComponent<MountComponent>();
-            if (mountComponent == null) return false;
-
-            mountComponent.Dismount(sender);
-
-            target.RemoveClientAuthority();
             var networkPlayer = sender.identity.FindComponent<QFGNetworkPlayer>();
-            networkPlayer?.SetControlledCharacter(riderIdentity);
+            if (networkPlayer == null) return false;
 
+            var controlledCharacter = networkPlayer.controlledCharacter;
+            if (controlledCharacter == null) return false;
+
+            // Player controls the mount — must be clicking it to dismount
+            if (controlledCharacter != target) return false;
+
+            var mountComponent = controlledCharacter.FindComponent<MountComponent>();
+            if (mountComponent == null || !mountComponent.IsRidden) return false;
+
+            var riderIdentity = mountComponent.rider;
+
+            // Unlink the rider (child) from the mount (parent)
+            RelationshipManager.Instance.Unlink(riderIdentity);
+            AuthorityManager.Instance.ReleaseAuthority(target);
+            AuthorityManager.Instance.AssignAuthority(riderIdentity, sender);
+
+            networkPlayer.SetControlledCharacter(riderIdentity);
             return true;
         }
     }
