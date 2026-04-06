@@ -5,6 +5,7 @@ using UnityEngine;
 
 namespace QFG10.Simulation
 {
+    [RequireComponent(typeof(Rigidbody2D))]
     public class KinematicBody : NetworkBehaviour
     {
         [SerializeField] private ContactFilter2D contactFilter;
@@ -31,6 +32,7 @@ namespace QFG10.Simulation
         private void OnEnable()
         {
             rb2D = GetComponent<Rigidbody2D>();
+            rb2D.bodyType = RigidbodyType2D.Kinematic;
         }
 
         private void Start()

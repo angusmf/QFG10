@@ -9,8 +9,8 @@ namespace QFG10.Tests
     {
         private GameObject _pusherGo;
         private GameObject _pusheeGo;
-        private QFGTag _pusherTag;
-        private QFGTag _pusheeTag;
+        private QFGTags _pusherTag;
+        private QFGTags _pusheeTag;
         private PushRuleSet _ruleSet;
         private QFGTagDefinition _goatTag;
         private QFGTagDefinition _rockTag;
@@ -23,8 +23,8 @@ namespace QFG10.Tests
         {
             _pusherGo = new GameObject();
             _pusheeGo = new GameObject();
-            _pusherTag = _pusherGo.AddComponent<QFGTag>();
-            _pusheeTag = _pusheeGo.AddComponent<QFGTag>();
+            _pusherTag = _pusherGo.AddComponent<QFGTags>();
+            _pusheeTag = _pusheeGo.AddComponent<QFGTags>();
             _ruleSet = ScriptableObject.CreateInstance<PushRuleSet>();
             _goatTag = ScriptableObject.CreateInstance<QFGTagDefinition>();
             _rockTag = ScriptableObject.CreateInstance<QFGTagDefinition>();

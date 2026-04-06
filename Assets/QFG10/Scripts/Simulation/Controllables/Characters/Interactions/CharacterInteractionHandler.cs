@@ -47,6 +47,8 @@ namespace QFG10.Simulation.Characters.Interactions
         private void CmdHandleClick(NetworkIdentity target, NetworkConnectionToClient sender = null)
         {
             if (sender == null) return;
+            if (target.FindComponent<IControllable>() == null)
+                return;
             _coordinator.Handle(target, sender);
         }
     }

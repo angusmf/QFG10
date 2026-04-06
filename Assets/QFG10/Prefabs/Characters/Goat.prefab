@@ -774,9 +774,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2674886828670440802}
-  - component: {fileID: 5630752632890190155}
   - component: {fileID: 1458769043821055576}
   - component: {fileID: 7649623360864356931}
+  - component: {fileID: 7606896305182618933}
   m_Layer: 7
   m_Name: Push
   m_TagString: Untagged
@@ -799,20 +799,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6930624663146826091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5630752632890190155
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8427970878451714775}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6fb728b0a00bc81409bd55a71956e37b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: QFG10::QFG10.Simulation.QFGTag
-  tags:
-  - {fileID: 11400000, guid: a32af169d08716d4b96a9a927d9be4a4, type: 2}
 --- !u!114 &1458769043821055576
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -841,3 +827,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8cc18851ddfb5142b34511f431ca27c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: QFG10::QFG10.Simulation.PushableComponent
+--- !u!114 &7606896305182618933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8427970878451714775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34401ec96a3528640825e344703cb0be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: QFG10::QFG10.Simulation.QFGTags
+  tags:
+  - {fileID: 11400000, guid: a32af169d08716d4b96a9a927d9be4a4, type: 2}

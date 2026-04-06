@@ -8,7 +8,7 @@ namespace QFG10.Tests
     public class QFGTagTests
     {
         private GameObject _go;
-        private QFGTag _tag;
+        private QFGTags _tag;
         private QFGTagDefinition _goatTag;
         private QFGTagDefinition _rockTag;
 
@@ -16,7 +16,7 @@ namespace QFG10.Tests
         public void SetUp()
         {
             _go = new GameObject();
-            _tag = _go.AddComponent<QFGTag>();
+            _tag = _go.AddComponent<QFGTags>();
             _goatTag = ScriptableObject.CreateInstance<QFGTagDefinition>();
             _rockTag = ScriptableObject.CreateInstance<QFGTagDefinition>();
         }

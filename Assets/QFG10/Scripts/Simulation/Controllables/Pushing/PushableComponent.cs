@@ -4,20 +4,20 @@ using UnityEngine;
 
 namespace QFG10.Simulation
 {
-    [RequireComponent(typeof(QFGTag))]
+    [RequireComponent(typeof(QFGTags))]
     public class PushableComponent : MonoBehaviour
     {
         private static readonly Dictionary<Collider2D, PushableComponent> ColliderRegistry = new();
         private static readonly Dictionary<NetworkIdentity, PushableComponent> IdentityRegistry = new();
 
-        public QFGTag Tag { get; private set; }
+        public QFGTags Tag { get; private set; }
         public NetworkIdentity Identity { get; private set; }
         public KinematicBody Body { get; private set; }
         public Collider2D Collider { get; private set; }
 
         private void Awake()
         {
-            Tag = this.FindComponent<QFGTag>();
+            Tag = this.FindComponent<QFGTags>();
             Identity = this.FindComponent<NetworkIdentity>();
             Body = this.FindComponent<KinematicBody>();
             Collider = this.FindComponent<Collider2D>();
