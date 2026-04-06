@@ -10,6 +10,7 @@ namespace QFG10.Simulation.Characters.Abilities
     {
         [SyncVar(hook = nameof(OnFlippedChanged))]
         private bool flipped;
+        public bool Flipped => flipped;
 
         public event Action<bool> OnFlipped;
 

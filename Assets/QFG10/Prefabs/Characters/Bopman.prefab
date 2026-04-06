@@ -249,6 +249,37 @@ MonoBehaviour:
   syncInterval: 0
   clientAuthority: 1
   animator: {fileID: 3283890921283505164}
+--- !u!1 &1613861401758162022
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5124398794045620026}
+  m_Layer: 7
+  m_Name: Attach point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5124398794045620026
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1613861401758162022}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.54, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5719388471341393211}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3228674735734713948
 GameObject:
   m_ObjectHideFlags: 0
@@ -705,6 +736,8 @@ GameObject:
   m_Component:
   - component: {fileID: 5719388471341393211}
   - component: {fileID: 1147180382859337821}
+  - component: {fileID: 2810132912416576203}
+  - component: {fileID: 2403310128092888488}
   m_Layer: 7
   m_Name: Relationships
   m_TagString: Untagged
@@ -724,7 +757,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 5124398794045620026}
   m_Father: {fileID: 6930624663146826091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1147180382859337821
@@ -742,6 +776,36 @@ MonoBehaviour:
   syncDirection: 0
   syncMode: 0
   syncInterval: 0
+--- !u!114 &2810132912416576203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7986478078665383687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc1634846869e6f4086a9e3460223c6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: QFG10::QFG10.Simulation.Carrying.CarrierComponent
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  attachPoint: {fileID: 5124398794045620026}
+--- !u!114 &2403310128092888488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7986478078665383687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34401ec96a3528640825e344703cb0be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: QFG10::QFG10.Simulation.QFGTag
+  tags:
+  - {fileID: 11400000, guid: 737f815888d90ac408a03147ba442624, type: 2}
 --- !u!1 &8427970878451714775
 GameObject:
   m_ObjectHideFlags: 0
@@ -751,9 +815,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2674886828670440802}
-  - component: {fileID: 5630752632890190155}
   - component: {fileID: 1458769043821055576}
   - component: {fileID: 7649623360864356931}
+  - component: {fileID: 7606896305182618933}
   m_Layer: 7
   m_Name: Push
   m_TagString: Untagged
@@ -776,20 +840,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6930624663146826091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5630752632890190155
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8427970878451714775}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6fb728b0a00bc81409bd55a71956e37b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: QFG10::QFG10.Simulation.QFGTag
-  tags:
-  - {fileID: 11400000, guid: a7385925977bf0743a6cae9aaf1256b5, type: 2}
 --- !u!114 &1458769043821055576
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -818,3 +868,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8cc18851ddfb5142b34511f431ca27c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: QFG10::QFG10.Simulation.PushableComponent
+--- !u!114 &7606896305182618933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8427970878451714775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34401ec96a3528640825e344703cb0be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: QFG10::QFG10.Simulation.QFGTags
+  tags:
+  - {fileID: 11400000, guid: a7385925977bf0743a6cae9aaf1256b5, type: 2}

@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace QFG10.Simulation
 {
-    public class QFGTag : MonoBehaviour
+    public class QFGTags : MonoBehaviour
     {
         [SerializeField] private List<QFGTagDefinition> tags = new();
 
@@ -19,6 +19,18 @@ namespace QFG10.Simulation
         }
 
         public bool HasTag(QFGTagDefinition tag) => tags.Contains(tag);
+
+        public bool AnyHasAnyTag(IEnumerable<QFGTagDefinition> tagsToCheck)
+        {
+            var foundTags = this.FindComponents<QFGTags>();
+
+            foreach (var foundTag in foundTags)
+            {
+                if (foundTag.HasAnyTag(tagsToCheck))
+                    return true;
+            }
+            return false;
+        }
 
         public bool HasAnyTag(IEnumerable<QFGTagDefinition> tagsToCheck)
         {

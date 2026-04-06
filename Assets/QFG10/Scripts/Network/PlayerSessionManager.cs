@@ -1,6 +1,7 @@
 using Mirror;
 using System.Collections.Generic;
 using QFG10.Simulation;
+using UnityEngine;
 
 namespace QFG10.Network
 {
@@ -63,7 +64,7 @@ namespace QFG10.Network
             var owned = new List<NetworkIdentity>(conn.owned);
             foreach (var identity in owned)
             {
-                if (identity.GetComponent<IControllable>() != null)
+                if (identity.FindComponent<IControllable>() != null)
                 {
                     _characterByGuid[guid] = identity;
                     identity.RemoveClientAuthority();

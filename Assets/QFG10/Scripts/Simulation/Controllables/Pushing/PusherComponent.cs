@@ -4,19 +4,19 @@ using UnityEngine;
 
 namespace QFG10.Simulation
 {
-    [RequireComponent(typeof(QFGTag))]
+    [RequireComponent(typeof(QFGTags))]
     public class PusherComponent : NetworkBehaviour
     {
         [SerializeField] private PushRuleSet pushRuleSet;
 
         private KinematicBody body;
-        private QFGTag myTag;
+        private QFGTags myTag;
         private int groundLayer;
 
         private void Awake()
         {
             body = this.FindComponent<KinematicBody>();
-            myTag = this.FindComponent<QFGTag>();
+            myTag = this.FindComponent<QFGTags>();
             groundLayer = LayerMask.NameToLayer("Ground");
             body.OnCollisionHit += HandleCollisionHit;
         }
