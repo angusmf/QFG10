@@ -9,7 +9,7 @@ namespace QFG10.Tests
         [Test]
         public void DefaultValues_AreZeroAndFalse()
         {
-            var input = new NpcInput();
+            var input = new NpcInput(null);
             Assert.AreEqual(Vector2.zero, input.Movement);
             Assert.IsFalse(input.JumpWasPressed);
             Assert.IsFalse(input.JumpIsHeld);
@@ -19,7 +19,7 @@ namespace QFG10.Tests
         [Test]
         public void SetMovement_UpdatesMovement()
         {
-            var input = new NpcInput();
+            var input = new NpcInput(null);
             input.SetMovement(new Vector2(1f, 0f));
             Assert.AreEqual(new Vector2(1f, 0f), input.Movement);
         }
@@ -27,7 +27,7 @@ namespace QFG10.Tests
         [Test]
         public void SetJumpPressed_SetsJumpWasPressed()
         {
-            var input = new NpcInput();
+            var input = new NpcInput(null);
             input.SetJumpPressed();
             Assert.IsTrue(input.JumpWasPressed);
         }
@@ -35,7 +35,7 @@ namespace QFG10.Tests
         [Test]
         public void SetJumpHeld_SetsJumpIsHeld()
         {
-            var input = new NpcInput();
+            var input = new NpcInput(null);
             input.SetJumpHeld();
             Assert.IsTrue(input.JumpIsHeld);
         }
@@ -43,7 +43,7 @@ namespace QFG10.Tests
         [Test]
         public void SetJumpReleased_SetsJumpWasReleased()
         {
-            var input = new NpcInput();
+            var input = new NpcInput(null);
             input.SetJumpReleased();
             Assert.IsTrue(input.JumpWasReleased);
         }
@@ -51,7 +51,7 @@ namespace QFG10.Tests
         [Test]
         public void Movement_CanBeSetDirectly()
         {
-            var input = new NpcInput();
+            var input = new NpcInput(null);
             input.Movement = new Vector2(-1f, 0.5f);
             Assert.AreEqual(new Vector2(-1f, 0.5f), input.Movement);
         }
