@@ -98,7 +98,7 @@ namespace QFG10.Input
                 }
 
                 // Click a character — attempt transfer
-                var controllable = identity.FindComponent<IControllable>();
+                var controllable = identity.GetComponent<IControllable>();
                 if (controllable != null)
                 {
                     _networkHandler.CmdAttemptTransfer(_selectedItem, identity);

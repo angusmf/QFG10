@@ -206,7 +206,7 @@ PrefabInstance:
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
@@ -811,7 +811,7 @@ PrefabInstance:
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
@@ -1163,7 +1163,7 @@ PrefabInstance:
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6798552204248684260, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
@@ -1754,7 +1754,7 @@ PrefabInstance:
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6798552204248684260, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}

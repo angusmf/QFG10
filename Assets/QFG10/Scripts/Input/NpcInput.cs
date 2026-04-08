@@ -27,7 +27,6 @@ namespace QFG10.Input
         /// </summary>
         public void Clear()
         {
-            Debug.Log($"name:{go.transform.root.name} f:{Time.frameCount} 5 NpcInput Clear JumpWasPressed:{JumpWasPressed}");
             JumpWasPressed = false;
             JumpIsHeld = false;
             JumpWasReleased = false;

@@ -5,9 +5,8 @@ namespace QFG10
 {
     public static class ComponentExtensions
     {
-        public static T FindComponent<T>(this GameObject go) where T : class
+        public static T FindComponent<T>(this GameObject go) where T : Component
         {
-            //return go.transform.root.GetComponentInChildren<T>();
             T retval;
             retval = go.GetComponent<T>();
             if (retval == null)
@@ -20,9 +19,8 @@ namespace QFG10
             return retval;
         }
 
-        public static T FindComponent<T>(this Component component) where T : class
+        public static T FindComponent<T>(this Component component) where T : Component
         {
-            //return component.transform.root.GetComponentInChildren<T>();
             T retval;
             retval = component.GetComponent<T>();
             if (retval == null)
@@ -33,16 +31,6 @@ namespace QFG10
                 retval = component.transform.parent.GetComponentInChildren<T>();
 
             return retval;
-        }
-
-        public static T[] FindComponents<T>(this Component component) where T : class
-        {
-            return component.transform.root.GetComponentsInChildren<T>();
-        }
-
-        public static T[] FindComponents<T>(this GameObject go) where T : class
-        {
-            return go.transform.root.GetComponentsInChildren<T>();
         }
     }
 }

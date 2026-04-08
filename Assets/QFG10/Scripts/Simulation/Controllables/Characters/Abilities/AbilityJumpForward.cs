@@ -41,10 +41,8 @@ namespace QFG10.Simulation.Characters.Abilities
 
         public override void UpdateAbility()
         {
-            Debug.Log($"name:{gameObject.transform.root.name} f:{Time.frameCount} 4 AbilityJumpForward UpdateAbility");
             if (ControllerInput.JumpWasPressed)
             {
-                Debug.Log($"name:{gameObject.transform.root.name} f:{Time.frameCount} 4.1 AbilityJumpForward JumpWasPressed");
                 TryJump();
             }
 

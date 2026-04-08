@@ -6,6 +6,12 @@ namespace QFG10.Simulation
     public class QFGTags : MonoBehaviour
     {
         [SerializeField] private List<QFGTagDefinition> tags = new();
+        private KinematicBody body;
+
+        private void Awake()
+        {
+            body = GetComponentInParent<KinematicBody>();
+        }
 
         public void AddTag(QFGTagDefinition tag)
         {
@@ -22,7 +28,7 @@ namespace QFG10.Simulation
 
         public bool AnyHasAnyTag(IEnumerable<QFGTagDefinition> tagsToCheck)
         {
-            var foundTags = this.FindComponents<QFGTags>();
+            var foundTags = body.GetComponentsInChildren<QFGTags>();
 
             foreach (var foundTag in foundTags)
             {
