@@ -9,7 +9,7 @@ namespace QFG10.Simulation.Characters.Abilities
         protected KinematicBody body;
         protected ICharacterInput ControllerInput => ticker.ControllerInput;
 
-        private AbilityTickerComponent ticker;
+        protected AbilityTickerComponent ticker;
 
         private void Awake()
         {

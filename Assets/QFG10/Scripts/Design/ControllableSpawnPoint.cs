@@ -31,6 +31,7 @@ namespace QFG10.Simulation
         public void Spawn()
         {
             var spawned = Instantiate(prefab, transform.position, transform.rotation);
+            spawned.transform.localScale = transform.localScale;
 
             var runtimeId = spawned.FindComponent<RuntimeStableId>();
             if (runtimeId != null)

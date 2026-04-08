@@ -64,7 +64,7 @@ namespace QFG10.Network
             var owned = new List<NetworkIdentity>(conn.owned);
             foreach (var identity in owned)
             {
-                if (identity.FindComponent<IControllable>() != null)
+                if (identity.GetComponent<IControllable>() != null)
                 {
                     _characterByGuid[guid] = identity;
                     identity.RemoveClientAuthority();

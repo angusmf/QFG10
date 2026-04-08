@@ -77,6 +77,37 @@ MonoBehaviour:
   syncDirection: 0
   syncMode: 0
   syncInterval: 0
+--- !u!1 &953138263815628653
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5135132575986288238}
+  m_Layer: 7
+  m_Name: NPC
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &5135132575986288238
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 953138263815628653}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7170373192890684881}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1531497558917147493
 GameObject:
   m_ObjectHideFlags: 0
@@ -90,6 +121,7 @@ GameObject:
   - component: {fileID: 7853083949866785242}
   - component: {fileID: 8956075033116023255}
   - component: {fileID: 5211724637358790117}
+  - component: {fileID: 2595517457165623206}
   m_Layer: 7
   m_Name: Abilities
   m_TagString: Untagged
@@ -109,7 +141,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 5135132575986288238}
   m_Father: {fileID: 6930624663146826091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &6526758201387395660
@@ -174,6 +207,22 @@ MonoBehaviour:
   canAirJump: 1
   airJumpForceX: 5
   airJumpForceY: 5
+--- !u!114 &2595517457165623206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1531497558917147493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd8b0bc1a2bd9164791b0b1b493f858e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: QFG10::QFG10.Simulation.Characters.Abilities.RandomJumpForwardAI
+  minJumpInterval: 0.5
+  maxJumpInterval: 2
+  minJumpHoldTime: 0.05
+  maxJumpHoldTime: 0.3
 --- !u!1 &1609746351137068570
 GameObject:
   m_ObjectHideFlags: 0

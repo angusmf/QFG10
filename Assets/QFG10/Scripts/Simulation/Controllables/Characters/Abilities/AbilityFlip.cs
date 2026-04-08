@@ -20,7 +20,8 @@ namespace QFG10.Simulation.Characters.Abilities
             if (Mathf.Abs(ControllerInput.Movement.x) > .01f)
             {
                 flipped = ControllerInput.Movement.x < 0;
-                network.SetFlipped(flipped);
+                if (network != null)
+                    network.SetFlipped(flipped);
             }
         }
     }
