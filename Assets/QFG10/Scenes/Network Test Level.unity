@@ -130,12 +130,12 @@ PrefabInstance:
     - target: {fileID: 550181510485458399, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.4
+      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 550181510485458399, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.4
+      value: 0.25
       objectReference: {fileID: 0}
     - target: {fileID: 550181510485458399, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
@@ -695,7 +695,7 @@ PrefabInstance:
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6798552204248684260, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
@@ -811,7 +811,7 @@ PrefabInstance:
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3572799917937986020, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
@@ -1261,6 +1261,7 @@ MonoBehaviour:
   transferRuleSet: {fileID: 11400000, guid: 53aa6fa39de40e1478c9fff9d3413127, type: 2}
   carriedRelationshipType: {fileID: 11400000, guid: 2bd6e66ba9cb0814c92711559e38e3ad,
     type: 2}
+  pickupBehindTolerance: 0.5
 --- !u!1 &2113308876
 GameObject:
   m_ObjectHideFlags: 0
@@ -1684,6 +1685,16 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 550181510485458399, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 550181510485458399, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 550181510485458399, guid: 6b9c90c35cd8c9548aa6bd3202b47c5c,
         type: 3}
       propertyPath: m_LocalPosition.x

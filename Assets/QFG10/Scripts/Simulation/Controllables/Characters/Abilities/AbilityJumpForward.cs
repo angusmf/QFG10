@@ -42,7 +42,9 @@ namespace QFG10.Simulation.Characters.Abilities
         public override void UpdateAbility()
         {
             if (ControllerInput.JumpWasPressed)
+            {
                 TryJump();
+            }
 
             if (ControllerInput.JumpWasReleased)
                 CutJump();
@@ -50,6 +52,7 @@ namespace QFG10.Simulation.Characters.Abilities
 
         private void TryJump()
         {
+            if (gravity == null) return;
             bool isGrounded = gravity.IsGrounded;
             bool canAir = canAirJump && !hasAirJump;
 

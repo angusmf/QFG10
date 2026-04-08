@@ -11,6 +11,7 @@ namespace QFG10.Simulation
     {
         private KinematicBody body;
         private List<AbilityBase> abilities;
+        private List<NpcAbilityBase> npcAbilities;
 
         public ICharacterInput ControllerInput { get; private set; }
         private NpcInput _npcInput;
@@ -20,13 +21,16 @@ namespace QFG10.Simulation
         private void Awake()
         {
             body = this.FindComponent<KinematicBody>();
-            abilities = GetComponents<AbilityBase>().ToList();
+            abilities = GetComponents<AbilityBase>()
+                .Where(a => a is not NpcAbilityBase)
+                .ToList();
+            npcAbilities = GetComponents<NpcAbilityBase>().ToList();
         }
 
         public void Freeze()
         {
             _frozen = true;
-            _frozenInput ??= new NpcInput();
+            _frozenInput ??= new NpcInput(gameObject);
             ControllerInput = _frozenInput;
         }
 
@@ -38,18 +42,29 @@ namespace QFG10.Simulation
         private void Update()
         {
             if (!body.IsAuthority) return;
-            if (abilities == null) return;
 
             if (!_frozen)
             {
                 if (isOwned)
                     ControllerInput = PlayerCharacterInput.Instance;
                 else
-                    ControllerInput = _npcInput ??= new NpcInput();
+                    ControllerInput = _npcInput ??= new NpcInput(gameObject);
             }
+
+            // NPC abilities only run when not player-controlled
+            if (!isOwned)
+                foreach (var ability in npcAbilities)
+                    ability.UpdateAbility();
 
             foreach (var ability in abilities)
                 ability.UpdateAbility();
+
+ 
+
+
+            // Clear momentary NpcInput values after all abilities have read them
+            if (ControllerInput is NpcInput npc)
+                npc.Clear();
         }
     }
 }
